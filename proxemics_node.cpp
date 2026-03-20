@@ -35,7 +35,7 @@ class SubscriberNode : public rclcpp::Node {
 
 	private:
 
-	void odom_callback(const nav_msgs::msg::Odometry::SharedPtr msg) {
+		void odom_callback(const nav_msgs::msg::Odometry::SharedPtr msg) {
 		
 			auto q = msg->pose.pose.orientation;
 			double yaw = tf2::getYaw(q);
@@ -94,7 +94,6 @@ class SubscriberNode : public rclcpp::Node {
 
 		if(!angles.empty()){
 			for(size_t j = 0; j < angles.size(); j++){
-
 				W_theta += alfas[j] * angles[j] * (distance_errors[j] / ranges[j]);
 				W_d += alfas[j] * (distance_errors[j] / ranges[j]);
 			}
@@ -123,60 +122,18 @@ class SubscriberNode : public rclcpp::Node {
 	}
 
 
-void publish_data(){
-	
-	auto message = geometry_msgs::msg::Vector3();
-	message.x = this->theta_obstaculo;
-	message.y = this->theta_desejado;
-	message.z = this->theta_erro;
-	
-	//RCLCPP_INFO(this->get_logger(), "Enviando: theta_desejado: %f (graus), theta_obstaculo:%f (graus), theta_erro: %f\n", this->theta_desejado * 180.0 / M_PI, this->theta_obstaculo * 180.0 / M_PI, this->theta_erro);
-	
-	pub_resultado_->publish(message);
+	void publish_data(){
+		
+		auto message = geometry_msgs::msg::Vector3();
+		message.x = this->theta_obstaculo;
+		message.y = this->theta_desejado;
+		message.z = this->theta_erro;
+		
+		RCLCPP_INFO(this->get_logger(), "Enviando: theta_desejado: %f (graus), theta_obstaculo:%f (graus), theta_erro: %f\n", this->theta_desejado * 180.0 / M_PI, this->theta_obstaculo * 180.0 / M_PI, this->theta_erro);
+		
+		pub_resultado_->publish(message);
 
-	// --- SETA 1: DIREÇÃO DESEJADA (VERDE) ---
-    auto marker_desejado = visualization_msgs::msg::Marker();
-    marker_desejado.header.frame_id = "odom";
-    marker_desejado.header.stamp = this->now();
-    marker_desejado.ns = "desejado";
-    marker_desejado.id = 0; // ID ZERO
-    marker_desejado.type = visualization_msgs::msg::Marker::ARROW;
-    marker_desejado.action = visualization_msgs::msg::Marker::ADD;
-    
-    marker_desejado.pose.orientation.z = sin(this->theta_desejado / 2.0);
-    marker_desejado.pose.orientation.w = cos(this->theta_desejado / 2.0);
-    
-    marker_desejado.scale.x = 0.8; // Comprimento
-    marker_desejado.scale.y = 0.04; // Largura
-    marker_desejado.scale.z = 0.04;
-    marker_desejado.color.a = 1.0;
-    marker_desejado.color.g = 1.0; // VERDE
-
-    // --- SETA 2: OBSTÁCULO (LARANJA) ---
-    auto marker_obs = visualization_msgs::msg::Marker();
-    marker_obs.header.frame_id = "odom";
-    marker_obs.header.stamp = this->now();
-    marker_obs.ns = "obstaculo";
-    marker_obs.id = 1; // ID UM (Diferente para não apagar a outra)
-    marker_obs.type = visualization_msgs::msg::Marker::ARROW;
-    marker_obs.action = visualization_msgs::msg::Marker::ADD;
-    
-    marker_obs.pose.orientation.z = sin(this->theta_obstaculo / 2.0);
-    marker_obs.pose.orientation.w = cos(this->theta_obstaculo / 2.0);
-    
-    marker_obs.scale.x = 0.6; // Um pouco menor para diferenciar
-    marker_obs.scale.y = 0.04;
-    marker_obs.scale.z = 0.04;
-    marker_obs.color.a = 1.0;
-    marker_obs.color.r = 1.0; // LARANJA (R:1.0, G:0.5)
-    marker_obs.color.g = 0.5;
-
-    // Publica ambas no mesmo tópico de visualização
-    pub_markers_->publish(marker_desejado);
-    pub_markers_->publish(marker_obs);
-
-}
-
+	}
 
 	double theta_desejado;
 	double theta_obstaculo;
@@ -192,20 +149,15 @@ void publish_data(){
 	rclcpp::Subscription<sensor_msgs::msg::LaserScan>::SharedPtr sub_scan;
 	rclcpp::Subscription<nav_msgs::msg::Odometry>::SharedPtr sub_odom_;
 	rclcpp::Publisher<geometry_msgs::msg::Vector3>::SharedPtr pub_resultado_;
-	rclcpp::Publisher<visualization_msgs::msg::Marker>::SharedPtr pub_markers_;
+	//rclcpp::Publisher<visualization_msgs::msg::Marker>::SharedPtr pub_markers_;
 	rclcpp::TimerBase::SharedPtr timer_;
 
 	};
 
 
-	int main(int argc, char * argv[]) {
-
+int main(int argc, char * argv[]) {
 	rclcpp::init(argc, argv);
-
 	rclcpp::spin(std::make_shared<SubscriberNode>());
-
 	rclcpp::shutdown();
-
 	return 0;
-
 } 
