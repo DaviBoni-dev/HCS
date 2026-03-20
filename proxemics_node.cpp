@@ -8,8 +8,8 @@
 #include <cmath>
 
 
-#define A 1.5
-#define B 1.0
+#define A 1.2
+#define B 0.8
 #define Gaussian 0.7
 
 class SubscriberNode : public rclcpp::Node {
@@ -23,7 +23,7 @@ class SubscriberNode : public rclcpp::Node {
 			"/scan", 10, std::bind(&SubscriberNode::topic_callback, this, std::placeholders::_1));
 
 			sub_odom_ = this->create_subscription<nav_msgs::msg::Odometry>(
-            "/odom", 10, std::bind(&SubscriberNode::odom_callback, this, std::placeholders::_1));
+            "/odom_fusion", 10, std::bind(&SubscriberNode::odom_callback, this, std::placeholders::_1));
 
 			pub_resultado_ = this->create_publisher<geometry_msgs::msg::Vector3>("orientation_correction", 10);
 
@@ -52,8 +52,10 @@ class SubscriberNode : public rclcpp::Node {
 			this->alfas.clear();
 			this->theta_desejado = 0.0;
 			this->theta_obstaculo = 0.0;
+			this->has_obstacle = 0.0;
 			double W_theta = 0.0;
 			double W_d = 0.0;
+
 			
 			for(size_t i = 0; i < msg->ranges.size(); ++i){
 
@@ -84,6 +86,7 @@ class SubscriberNode : public rclcpp::Node {
 						this->ranges.push_back(range);
 						this->distance_errors.push_back(dist);
 						this->alfas.push_back(alfa);
+						this->has_obstacle = 1.0;
 					}
 				
 				}
@@ -104,6 +107,7 @@ class SubscriberNode : public rclcpp::Node {
 			this->theta_obstaculo = 0.0;
 		}else{
 			this->theta_obstaculo = W_theta / W_d;
+		}
 		
 
 		if(this->theta_obstaculo < 0){
@@ -115,9 +119,8 @@ class SubscriberNode : public rclcpp::Node {
 			this->theta_desejado = M_PI / 2.0;
 		}
 
-		}
 
-		theta_erro = this->theta_desejado - this->angulo_atual;
+		this->theta_erro = this->theta_desejado - this->angulo_atual;
 
 	}
 
@@ -125,11 +128,11 @@ class SubscriberNode : public rclcpp::Node {
 	void publish_data(){
 		
 		auto message = geometry_msgs::msg::Vector3();
-		message.x = this->theta_obstaculo;
+		message.x = this->has_obstacle;
 		message.y = this->theta_desejado;
 		message.z = this->theta_erro;
 		
-		RCLCPP_INFO(this->get_logger(), "Enviando: theta_desejado: %f (graus), theta_obstaculo:%f (graus), theta_erro: %f\n", this->theta_desejado * 180.0 / M_PI, this->theta_obstaculo * 180.0 / M_PI, this->theta_erro);
+		RCLCPP_INFO(this->get_logger(), "Enviando: theta_desejado: %f (graus), has obstacle: %f, theta_erro: %f\n", this->theta_desejado * 180.0 / M_PI, this->has_obstacle, this->theta_erro);
 		
 		pub_resultado_->publish(message);
 
@@ -140,6 +143,7 @@ class SubscriberNode : public rclcpp::Node {
 	double theta_erro;
 	double dv;
 	double angulo_atual;
+	double has_obstacle;
 	
 	std::vector<double> angles;
 	std::vector<double> ranges;
