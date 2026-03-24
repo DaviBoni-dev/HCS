@@ -1,0 +1,42 @@
+[0.017s] Invoking command in '/home/hcs/ros2_ws/build/vwalker_hri': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/hcs/ros2_ws/build/vwalker_hri -- -j12 -l12
+[0.082s] [35m[1mConsolidate compiler generated dependencies of target param_generator[0m
+[0.098s] [ 50%] Built target superviser_node
+[0.098s] [ 50%] Built target virtual_trail_admittance_controller_node
+[0.099s] [ 50%] Built target admittance_controller_node
+[0.099s] [ 66%] Built target path_following
+[0.099s] [ 83%] Built target force_filter_node
+[0.101s] [ 91%] [32mBuilding CXX object CMakeFiles/param_generator.dir/src/dv_dw_generators.cpp.o[0m
+[36.706s] [100%] [32m[1mLinking CXX executable param_generator[0m
+[37.467s] [100%] Built target param_generator
+[37.483s] Invoked command in '/home/hcs/ros2_ws/build/vwalker_hri' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/hcs/ros2_ws/build/vwalker_hri -- -j12 -l12
+[37.508s] Invoking command in '/home/hcs/ros2_ws/build/vwalker_hri': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/hcs/ros2_ws/build/vwalker_hri
+[37.527s] -- Install configuration: ""
+[37.529s] -- Execute custom install script
+[37.530s] -- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/lib/vwalker_hri/force_filter_node
+[37.531s] -- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/lib/vwalker_hri/admittance_controller_node
+[37.531s] -- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/lib/vwalker_hri/superviser_node
+[37.532s] -- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/lib/vwalker_hri/param_generator
+[37.532s] -- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/lib/vwalker_hri/virtual_trail_admittance_controller_node
+[37.532s] -- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/lib/vwalker_hri/path_following
+[37.533s] -- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/launch/__pycache__/hri.launch.cpython-310.pyc
+[37.533s] -- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/launch/hri_launch.py
+[37.534s] -- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/launch/virtual_trail_hri_launch.py
+[37.534s] -- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/param/admittance_controller_node.yaml
+[37.535s] -- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/param/force_filter_node.yaml
+[37.535s] -- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/param/superviser_node.yaml
+[37.535s] -- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/ament_index/resource_index/package_run_dependencies/vwalker_hri
+[37.536s] -- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/ament_index/resource_index/parent_prefix_path/vwalker_hri
+[37.536s] -- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/environment/ament_prefix_path.sh
+[37.537s] -- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/environment/ament_prefix_path.dsv
+[37.537s] -- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/environment/path.sh
+[37.538s] -- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/environment/path.dsv
+[37.538s] -- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/local_setup.bash
+[37.538s] -- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/local_setup.sh
+[37.538s] -- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/local_setup.zsh
+[37.539s] -- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/local_setup.dsv
+[37.539s] -- Symlinking: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/package.dsv
+[37.552s] -- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/ament_index/resource_index/packages/vwalker_hri
+[37.553s] -- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/cmake/vwalker_hriConfig.cmake
+[37.553s] -- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/cmake/vwalker_hriConfig-version.cmake
+[37.554s] -- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/package.xml
+[37.560s] Invoked command in '/home/hcs/ros2_ws/build/vwalker_hri' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/hcs/ros2_ws/build/vwalker_hri

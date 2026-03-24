@@ -1,0 +1,2 @@
+Invoking command in '/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics -- -j12 -l12
+Invoked command in '/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics -- -j12 -l12

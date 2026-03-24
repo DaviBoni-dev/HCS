@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall/proxemics" "TARGETS" "proxemics" "DESTINATION" "lib/obstacle_path_virtual_wall")

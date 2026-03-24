@@ -1,0 +1,26 @@
+[0.016s] Invoking command in '/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics -- -j12 -l12
+[0.103s] [ 50%] [32mBuilding CXX object CMakeFiles/proxemics.dir/src/proxemics_node.cpp.o[0m
+[16.685s] [100%] [32m[1mLinking CXX executable proxemics[0m
+[17.581s] [100%] Built target proxemics
+[17.607s] Invoked command in '/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics -- -j12 -l12
+[17.624s] Invoking command in '/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics
+[17.639s] -- Install configuration: ""
+[17.640s] -- Execute custom install script
+[17.641s] -- Up-to-date symlink: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/lib/vwalker_proxemics/proxemics
+[17.641s] -- Up-to-date symlink: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/launch/proxemics_launch.py
+[17.641s] -- Up-to-date symlink: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/ament_index/resource_index/package_run_dependencies/vwalker_proxemics
+[17.642s] -- Up-to-date symlink: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/ament_index/resource_index/parent_prefix_path/vwalker_proxemics
+[17.642s] -- Up-to-date symlink: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/environment/ament_prefix_path.sh
+[17.642s] -- Up-to-date symlink: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/environment/ament_prefix_path.dsv
+[17.642s] -- Up-to-date symlink: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/environment/path.sh
+[17.643s] -- Up-to-date symlink: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/environment/path.dsv
+[17.643s] -- Up-to-date symlink: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/local_setup.bash
+[17.643s] -- Up-to-date symlink: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/local_setup.sh
+[17.643s] -- Up-to-date symlink: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/local_setup.zsh
+[17.643s] -- Up-to-date symlink: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/local_setup.dsv
+[17.644s] -- Symlinking: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/package.dsv
+[17.658s] -- Up-to-date symlink: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/ament_index/resource_index/packages/vwalker_proxemics
+[17.658s] -- Up-to-date symlink: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/cmake/vwalker_proxemicsConfig.cmake
+[17.659s] -- Up-to-date symlink: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/cmake/vwalker_proxemicsConfig-version.cmake
+[17.659s] -- Up-to-date symlink: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/package.xml
+[17.663s] Invoked command in '/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics

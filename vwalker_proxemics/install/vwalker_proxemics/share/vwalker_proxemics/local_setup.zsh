@@ -1,0 +1,1 @@
+/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics/ament_cmake_environment_hooks/local_setup.zsh

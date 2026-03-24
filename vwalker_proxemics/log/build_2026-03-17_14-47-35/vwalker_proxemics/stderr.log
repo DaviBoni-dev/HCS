@@ -1,0 +1,8 @@
+[01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:[m[K In member function ‘[01m[Kvoid SubscriberNode::envia_dados()[m[K’:
+[01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:98:25:[m[K [01;31m[Kerror: [m[K‘[01m[Kpub_resultado_[m[K’ was not declared in this scope
+   98 |                   [01;31m[Kpub_resultado_[m[K->publish(message);
+      |                   [01;31m[K^~~~~~~~~~~~~~[m[K
+
+gmake[2]: *** [CMakeFiles/proxemics.dir/build.make:76: CMakeFiles/proxemics.dir/src/proxemics_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/proxemics.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

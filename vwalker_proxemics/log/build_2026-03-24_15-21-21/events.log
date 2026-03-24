@@ -1,0 +1,139 @@
+[0.000000] (-) TimerEvent: {}
+[0.000548] (vwalker_proxemics) JobQueued: {'identifier': 'vwalker_proxemics', 'dependencies': OrderedDict()}
+[0.000847] (vwalker_proxemics) JobStarted: {'identifier': 'vwalker_proxemics'}
+[0.015092] (vwalker_proxemics) JobProgress: {'identifier': 'vwalker_proxemics', 'progress': 'cmake'}
+[0.015863] (vwalker_proxemics) JobProgress: {'identifier': 'vwalker_proxemics', 'progress': 'build'}
+[0.016731] (vwalker_proxemics) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics', '--', '-j12', '-l12'], 'cwd': '/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'hcs'), ('LC_TIME', 'pt_BR.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/hcs'), ('OLDPWD', '/home/hcs'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'pt_BR.UTF-8'), ('MANAGERPID', '1730'), ('LC_CTYPE', 'pt_BR.UTF-8'), ('SYSTEMD_EXEC_PID', '2090'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '2616'), ('_colcon_cd_root', '/opt/ros/humble/'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hcs'), ('JOURNAL_STREAM', '8:17899'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'hcs'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', ':/opt/ros/humble/share/turtlebot3_gazebo/models'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/lib/dotnet/dotnet:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/hcs/.dotnet/tools'), ('SESSION_MANAGER', 'local/hcs-MacPro1:@/tmp/.ICE-unix/1875,unix/hcs-MacPro1:/tmp/.ICE-unix/1875'), ('INVOCATION_ID', 'd9deaf8c0e4e45b08e126bcb9f7fdf78'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'pt_BR.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('DOTNET_BUNDLE_EXTRACT_BASE_DIR', '/home/hcs/.cache/dotnet_bundle_extract'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'pt_BR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.VI7OM3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'pt_BR.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:cdc91db5-4b63-4812-8026-e541c571b337'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'pt_BR.UTF-8'), ('LC_IDENTIFICATION', 'pt_BR.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics'), ('TURTLEBOT3_MODEL', 'burger'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'pt_BR.UTF-8'), ('LC_PAPER', 'pt_BR.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.094414] (vwalker_proxemics) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target proxemics\x1b[0m\n'}
+[0.099771] (-) TimerEvent: {}
+[0.129193] (vwalker_proxemics) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/proxemics.dir/src/proxemics_node.cpp.o\x1b[0m\n'}
+[0.199896] (-) TimerEvent: {}
+[0.300357] (-) TimerEvent: {}
+[0.400994] (-) TimerEvent: {}
+[0.501338] (-) TimerEvent: {}
+[0.601674] (-) TimerEvent: {}
+[0.702015] (-) TimerEvent: {}
+[0.802359] (-) TimerEvent: {}
+[0.902796] (-) TimerEvent: {}
+[1.003436] (-) TimerEvent: {}
+[1.103948] (-) TimerEvent: {}
+[1.204283] (-) TimerEvent: {}
+[1.304750] (-) TimerEvent: {}
+[1.405637] (-) TimerEvent: {}
+[1.506281] (-) TimerEvent: {}
+[1.606950] (-) TimerEvent: {}
+[1.707296] (-) TimerEvent: {}
+[1.807663] (-) TimerEvent: {}
+[1.907991] (-) TimerEvent: {}
+[2.008332] (-) TimerEvent: {}
+[2.108668] (-) TimerEvent: {}
+[2.209017] (-) TimerEvent: {}
+[2.309373] (-) TimerEvent: {}
+[2.409708] (-) TimerEvent: {}
+[2.510047] (-) TimerEvent: {}
+[2.610399] (-) TimerEvent: {}
+[2.710742] (-) TimerEvent: {}
+[2.811082] (-) TimerEvent: {}
+[2.911437] (-) TimerEvent: {}
+[3.011782] (-) TimerEvent: {}
+[3.112214] (-) TimerEvent: {}
+[3.212768] (-) TimerEvent: {}
+[3.313219] (-) TimerEvent: {}
+[3.413638] (-) TimerEvent: {}
+[3.513980] (-) TimerEvent: {}
+[3.614336] (-) TimerEvent: {}
+[3.714681] (-) TimerEvent: {}
+[3.815126] (-) TimerEvent: {}
+[3.915531] (-) TimerEvent: {}
+[4.015880] (-) TimerEvent: {}
+[4.116179] (-) TimerEvent: {}
+[4.216589] (-) TimerEvent: {}
+[4.317142] (-) TimerEvent: {}
+[4.417479] (-) TimerEvent: {}
+[4.434272] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid SubscriberNode::topic_callback(sensor_msgs::msg::LaserScan_<std::allocator<void> >::SharedPtr)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.434703] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:112:42:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<double, std::allocator<double> >::size_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[4.434930] (vwalker_proxemics) StderrLine: {'line': b'  112 |             for(int i = 0; \x1b[01;35m\x1b[Ki < this->ranges.size()\x1b[m\x1b[K; i++){\n'}
+[4.435146] (vwalker_proxemics) StderrLine: {'line': b'      |                            \x1b[01;35m\x1b[K~~^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.435370] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.444629] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:116:33:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kdoubole\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kdouble\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[4.445215] (vwalker_proxemics) StderrLine: {'line': b'  116 |                              \x1b[01;31m\x1b[Kdoubole\x1b[m\x1b[K next_angle = 0.0;\n'}
+[4.445529] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[4.445798] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[32m\x1b[Kdouble\x1b[m\x1b[K\n'}
+[4.446056] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:122:38:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<double, std::allocator<double> >::size_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[4.446375] (vwalker_proxemics) StderrLine: {'line': b'  122 |                         if(\x1b[01;35m\x1b[Ki == this->ranges.size() - 1\x1b[m\x1b[K){\n'}
+[4.446642] (vwalker_proxemics) StderrLine: {'line': b'      |                            \x1b[01;35m\x1b[K~~^~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.446896] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.456335] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:124:49:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Knext_angle\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Knext_range\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[4.456787] (vwalker_proxemics) StderrLine: {'line': b'  124 |                              \x1b[01;31m\x1b[Knext_angle\x1b[m\x1b[K = this->angles[0];\n'}
+[4.457065] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.457373] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[32m\x1b[Knext_range\x1b[m\x1b[K\n'}
+[4.464514] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:127:49:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Knext_angle\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Knext_range\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[4.464705] (vwalker_proxemics) StderrLine: {'line': b'  127 |                              \x1b[01;31m\x1b[Knext_angle\x1b[m\x1b[K = this->angles[i + 1];\n'}
+[4.464795] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.464881] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[32m\x1b[Knext_range\x1b[m\x1b[K\n'}
+[4.470286] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:132:49:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Knext_angle\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Knext_range\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[4.470416] (vwalker_proxemics) StderrLine: {'line': b'  132 |                              \x1b[01;31m\x1b[Knext_angle\x1b[m\x1b[K = angle; // Mesmo para o \xc3\xa2ngulo\n'}
+[4.470508] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.470594] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[32m\x1b[Knext_range\x1b[m\x1b[K\n'}
+[4.475292] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:135:111:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Knext_angle\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Knext_range\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[4.475419] (vwalker_proxemics) StderrLine: {'line': b'  135 | ement) && this->angles[i] != \x1b[01;31m\x1b[Knext_angle\x1b[m\x1b[K - msg->angle_increment){ {\n'}
+[4.475510] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.475605] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[32m\x1b[Knext_range\x1b[m\x1b[K\n'}
+[4.517592] (-) TimerEvent: {}
+[4.617930] (-) TimerEvent: {}
+[4.718281] (-) TimerEvent: {}
+[4.818595] (-) TimerEvent: {}
+[4.918917] (-) TimerEvent: {}
+[5.019250] (-) TimerEvent: {}
+[5.119586] (-) TimerEvent: {}
+[5.219913] (-) TimerEvent: {}
+[5.320245] (-) TimerEvent: {}
+[5.420636] (-) TimerEvent: {}
+[5.521034] (-) TimerEvent: {}
+[5.621391] (-) TimerEvent: {}
+[5.721723] (-) TimerEvent: {}
+[5.822060] (-) TimerEvent: {}
+[5.922406] (-) TimerEvent: {}
+[6.022724] (-) TimerEvent: {}
+[6.123046] (-) TimerEvent: {}
+[6.223378] (-) TimerEvent: {}
+[6.323705] (-) TimerEvent: {}
+[6.424118] (-) TimerEvent: {}
+[6.524437] (-) TimerEvent: {}
+[6.624780] (-) TimerEvent: {}
+[6.725115] (-) TimerEvent: {}
+[6.825438] (-) TimerEvent: {}
+[6.925851] (-) TimerEvent: {}
+[7.026237] (-) TimerEvent: {}
+[7.126577] (-) TimerEvent: {}
+[7.226899] (-) TimerEvent: {}
+[7.327256] (-) TimerEvent: {}
+[7.427582] (-) TimerEvent: {}
+[7.527903] (-) TimerEvent: {}
+[7.628288] (-) TimerEvent: {}
+[7.728852] (-) TimerEvent: {}
+[7.829279] (-) TimerEvent: {}
+[7.929833] (-) TimerEvent: {}
+[8.030169] (-) TimerEvent: {}
+[8.130502] (-) TimerEvent: {}
+[8.230841] (-) TimerEvent: {}
+[8.331249] (-) TimerEvent: {}
+[8.431833] (-) TimerEvent: {}
+[8.532181] (-) TimerEvent: {}
+[8.632515] (-) TimerEvent: {}
+[8.732849] (-) TimerEvent: {}
+[8.833177] (-) TimerEvent: {}
+[8.933504] (-) TimerEvent: {}
+[9.033836] (-) TimerEvent: {}
+[9.134179] (-) TimerEvent: {}
+[9.234675] (-) TimerEvent: {}
+[9.335184] (-) TimerEvent: {}
+[9.435517] (-) TimerEvent: {}
+[9.535875] (-) TimerEvent: {}
+[9.602851] (vwalker_proxemics) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/proxemics.dir/build.make:76: CMakeFiles/proxemics.dir/src/proxemics_node.cpp.o] Error 1\n'}
+[9.603347] (vwalker_proxemics) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/proxemics.dir/all] Error 2\n'}
+[9.603682] (vwalker_proxemics) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[9.606013] (vwalker_proxemics) CommandEnded: {'returncode': 2}
+[9.637400] (-) TimerEvent: {}
+[9.641227] (vwalker_proxemics) JobEnded: {'identifier': 'vwalker_proxemics', 'rc': 2}
+[9.652389] (-) EventReactorShutdown: {}

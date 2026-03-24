@@ -1,0 +1,124 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-66b27cbb38b6a950a047.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "vwalker_hri",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "admittance_controller_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-admittance_controller_node-c60e23c0de963819dce6.json",
+					"name" : "admittance_controller_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "force_filter_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-force_filter_node-997ee2cfdd47af2c7828.json",
+					"name" : "force_filter_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "param_generator::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-param_generator-abb6026abc2de7d342c5.json",
+					"name" : "param_generator",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "path_following::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-path_following-095c44f18c66e0a03e43.json",
+					"name" : "path_following",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "superviser_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-superviser_node-dd8f418cbd60def85cfb.json",
+					"name" : "superviser_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-c7bb231c831fe38897fd.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "virtual_trail_admittance_controller_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-virtual_trail_admittance_controller_node-8b015ba39af8b982384f.json",
+					"name" : "virtual_trail_admittance_controller_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "vwalker_hri_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-vwalker_hri_uninstall-0f17e266f9287e9390d4.json",
+					"name" : "vwalker_hri_uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/hcs/ros2_ws/build/vwalker_hri",
+		"source" : "/home/hcs/ros2_ws/src/vwalker_hri"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

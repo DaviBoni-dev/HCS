@@ -1,0 +1,32 @@
+[35m[1mConsolidate compiler generated dependencies of target proxemics[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/proxemics.dir/src/proxemics_node.cpp.o[0m
+[01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:[m[K In member function ‘[01m[Kvoid SubscriberNode::topic_callback(sensor_msgs::msg::LaserScan_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:125:42:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<float>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  125 |             for(int i = 0; [01;35m[Ki < msg->ranges.size()[m[K; i++){
+      |                            [01;35m[K~~^~~~~~~~~~~~~~~~~~~~[m[K
+
+[01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:134:47:[m[K [01;35m[Kwarning: [m[K‘[01m[Knext_range[m[K’ may be used uninitialized [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmaybe-uninitialized-Wmaybe-uninitialized]8;;[m[K]
+  134 |        if ([01;35m[Kis_traversable_gap(range, next_range, msg->angle_increment)[m[K) {
+      |            [01;35m[K~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+
+[100%] [32m[1mLinking CXX executable proxemics[0m
+[100%] Built target proxemics
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/lib/vwalker_proxemics/proxemics
+-- Up-to-date symlink: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/launch/proxemics_launch.py
+-- Up-to-date symlink: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/ament_index/resource_index/package_run_dependencies/vwalker_proxemics
+-- Up-to-date symlink: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/ament_index/resource_index/parent_prefix_path/vwalker_proxemics
+-- Up-to-date symlink: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/environment/path.sh
+-- Up-to-date symlink: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/environment/path.dsv
+-- Up-to-date symlink: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/local_setup.bash
+-- Up-to-date symlink: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/local_setup.sh
+-- Up-to-date symlink: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/local_setup.zsh
+-- Up-to-date symlink: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/local_setup.dsv
+-- Symlinking: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/package.dsv
+-- Up-to-date symlink: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/ament_index/resource_index/packages/vwalker_proxemics
+-- Up-to-date symlink: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/cmake/vwalker_proxemicsConfig.cmake
+-- Up-to-date symlink: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/cmake/vwalker_proxemicsConfig-version.cmake
+-- Up-to-date symlink: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/package.xml

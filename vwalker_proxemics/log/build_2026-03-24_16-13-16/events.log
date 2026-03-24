@@ -1,0 +1,392 @@
+[0.000000] (-) TimerEvent: {}
+[0.000672] (vwalker_proxemics) JobQueued: {'identifier': 'vwalker_proxemics', 'dependencies': OrderedDict()}
+[0.000729] (vwalker_proxemics) JobStarted: {'identifier': 'vwalker_proxemics'}
+[0.013041] (vwalker_proxemics) JobProgress: {'identifier': 'vwalker_proxemics', 'progress': 'cmake'}
+[0.014058] (vwalker_proxemics) JobProgress: {'identifier': 'vwalker_proxemics', 'progress': 'build'}
+[0.015385] (vwalker_proxemics) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics', '--', '-j12', '-l12'], 'cwd': '/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'hcs'), ('LC_TIME', 'pt_BR.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/hcs'), ('OLDPWD', '/home/hcs/Davi'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'pt_BR.UTF-8'), ('MANAGERPID', '1730'), ('LC_CTYPE', 'pt_BR.UTF-8'), ('SYSTEMD_EXEC_PID', '2090'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '2616'), ('_colcon_cd_root', '/opt/ros/humble/'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/hcs/Davi/vwalker_proxemics/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hcs'), ('JOURNAL_STREAM', '8:17899'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'hcs'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', ':/opt/ros/humble/share/turtlebot3_gazebo/models'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/lib/dotnet/dotnet:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/hcs/.dotnet/tools'), ('SESSION_MANAGER', 'local/hcs-MacPro1:@/tmp/.ICE-unix/1875,unix/hcs-MacPro1:/tmp/.ICE-unix/1875'), ('INVOCATION_ID', 'd9deaf8c0e4e45b08e126bcb9f7fdf78'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'pt_BR.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('DOTNET_BUNDLE_EXTRACT_BASE_DIR', '/home/hcs/.cache/dotnet_bundle_extract'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'pt_BR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.VI7OM3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '2'), ('AMENT_PREFIX_PATH', '/home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'pt_BR.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:6182e890-cbab-4d63-8e6f-b99b3e73d554'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'pt_BR.UTF-8'), ('LC_IDENTIFICATION', 'pt_BR.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics'), ('TURTLEBOT3_MODEL', 'burger'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'pt_BR.UTF-8'), ('LC_PAPER', 'pt_BR.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics:/opt/ros/humble')]), 'shell': False}
+[0.099408] (-) TimerEvent: {}
+[0.109403] (vwalker_proxemics) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target proxemics\x1b[0m\n'}
+[0.140539] (vwalker_proxemics) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/proxemics.dir/src/proxemics_node.cpp.o\x1b[0m\n'}
+[0.199580] (-) TimerEvent: {}
+[0.300354] (-) TimerEvent: {}
+[0.401157] (-) TimerEvent: {}
+[0.501861] (-) TimerEvent: {}
+[0.602243] (-) TimerEvent: {}
+[0.702630] (-) TimerEvent: {}
+[0.803045] (-) TimerEvent: {}
+[0.903530] (-) TimerEvent: {}
+[1.004000] (-) TimerEvent: {}
+[1.104394] (-) TimerEvent: {}
+[1.204791] (-) TimerEvent: {}
+[1.305192] (-) TimerEvent: {}
+[1.405588] (-) TimerEvent: {}
+[1.505999] (-) TimerEvent: {}
+[1.606390] (-) TimerEvent: {}
+[1.706763] (-) TimerEvent: {}
+[1.807169] (-) TimerEvent: {}
+[1.907550] (-) TimerEvent: {}
+[2.007919] (-) TimerEvent: {}
+[2.108297] (-) TimerEvent: {}
+[2.208676] (-) TimerEvent: {}
+[2.309077] (-) TimerEvent: {}
+[2.409534] (-) TimerEvent: {}
+[2.510375] (-) TimerEvent: {}
+[2.610878] (-) TimerEvent: {}
+[2.711246] (-) TimerEvent: {}
+[2.811569] (-) TimerEvent: {}
+[2.911978] (-) TimerEvent: {}
+[3.012711] (-) TimerEvent: {}
+[3.113401] (-) TimerEvent: {}
+[3.214131] (-) TimerEvent: {}
+[3.314740] (-) TimerEvent: {}
+[3.415523] (-) TimerEvent: {}
+[3.516145] (-) TimerEvent: {}
+[3.616492] (-) TimerEvent: {}
+[3.716959] (-) TimerEvent: {}
+[3.817572] (-) TimerEvent: {}
+[3.917990] (-) TimerEvent: {}
+[4.018566] (-) TimerEvent: {}
+[4.118973] (-) TimerEvent: {}
+[4.205760] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:253:2:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected \xe2\x80\x98\x1b[01m\x1b[K}\x1b[m\x1b[K\xe2\x80\x99 at end of input\n'}
+[4.206086] (vwalker_proxemics) StderrLine: {'line': b'  253 | }\n'}
+[4.206464] (vwalker_proxemics) StderrLine: {'line': b'      |  \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[4.206764] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:15:44:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kto match this \xe2\x80\x98\x1b[01m\x1b[K{\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.207100] (vwalker_proxemics) StderrLine: {'line': b'   15 | s SubscriberNode : public rclcpp::Node \x1b[01;36m\x1b[K{\x1b[m\x1b[K\n'}
+[4.207380] (vwalker_proxemics) StderrLine: {'line': b'      |                                        \x1b[01;36m\x1b[K^\x1b[m\x1b[K\n'}
+[4.207741] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.208068] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[KSubscriberNode::SubscriberNode()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.208372] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:19:61:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kclass \xe2\x80\x98\x1b[01m\x1b[KSubscriberNode\x1b[m\x1b[K\xe2\x80\x99 does not have any field named \xe2\x80\x98\x1b[01m\x1b[Ktheta_desejado\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.208645] (vwalker_proxemics) StderrLine: {'line': b'   19 | ) : Node("proxemics_node") , \x1b[01;31m\x1b[Ktheta_desejado\x1b[m\x1b[K(0.0), theta_obstaculo(0.0), theta_erro(0.0), dv(0.0) {\n'}
+[4.209022] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.209299] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.209564] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:19:82:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kclass \xe2\x80\x98\x1b[01m\x1b[KSubscriberNode\x1b[m\x1b[K\xe2\x80\x99 does not have any field named \xe2\x80\x98\x1b[01m\x1b[Ktheta_obstaculo\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.209851] (vwalker_proxemics) StderrLine: {'line': b'   19 | ode") , theta_desejado(0.0), \x1b[01;31m\x1b[Ktheta_obstaculo\x1b[m\x1b[K(0.0), theta_erro(0.0), dv(0.0) {\n'}
+[4.210143] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.210409] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.210672] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:19:104:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kclass \xe2\x80\x98\x1b[01m\x1b[KSubscriberNode\x1b[m\x1b[K\xe2\x80\x99 does not have any field named \xe2\x80\x98\x1b[01m\x1b[Ktheta_erro\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.211051] (vwalker_proxemics) StderrLine: {'line': b'   19 | (0.0), theta_obstaculo(0.0), \x1b[01;31m\x1b[Ktheta_erro\x1b[m\x1b[K(0.0), dv(0.0) {\n'}
+[4.211326] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.211589] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.211866] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:19:121:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kclass \xe2\x80\x98\x1b[01m\x1b[KSubscriberNode\x1b[m\x1b[K\xe2\x80\x99 does not have any field named \xe2\x80\x98\x1b[01m\x1b[Kdv\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.212155] (vwalker_proxemics) StderrLine: {'line': b'   19 | staculo(0.0), theta_erro(0.0), \x1b[01;31m\x1b[Kdv\x1b[m\x1b[K(0.0) {\n'}
+[4.212420] (vwalker_proxemics) StderrLine: {'line': b'      |                                \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[4.212689] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.219135] (-) TimerEvent: {}
+[4.219594] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:21:25:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Ksub_scan\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.219948] (vwalker_proxemics) StderrLine: {'line': b'   21 |                         \x1b[01;31m\x1b[Ksub_scan\x1b[m\x1b[K = this->create_subscription<sensor_msgs::msg::LaserScan>(\n'}
+[4.220211] (vwalker_proxemics) StderrLine: {'line': b'      |                         \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[4.316067] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:25:25:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Ksub_odom_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.316559] (vwalker_proxemics) StderrLine: {'line': b'   25 |                         \x1b[01;31m\x1b[Ksub_odom_\x1b[m\x1b[K = this->create_subscription<nav_msgs::msg::Odometry>(\n'}
+[4.316906] (vwalker_proxemics) StderrLine: {'line': b'      |                         \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[4.319201] (-) TimerEvent: {}
+[4.390216] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:28:25:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kpub_resultado_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.390709] (vwalker_proxemics) StderrLine: {'line': b'   28 |                         \x1b[01;31m\x1b[Kpub_resultado_\x1b[m\x1b[K = this->create_publisher<geometry_msgs::msg::Vector3>("orientation_correction", 10);\n'}
+[4.391053] (vwalker_proxemics) StderrLine: {'line': b'      |                         \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.401990] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:30:25:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kpub_markers_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.402186] (vwalker_proxemics) StderrLine: {'line': b'   30 |                         \x1b[01;31m\x1b[Kpub_markers_\x1b[m\x1b[K = this->create_publisher<visualization_msgs::msg::Marker>("direction_marker", 10);\n'}
+[4.402304] (vwalker_proxemics) StderrLine: {'line': b'      |                         \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.410054] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:32:25:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Ktimer_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Ktimer_t\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[4.410252] (vwalker_proxemics) StderrLine: {'line': b'   32 |                         \x1b[01;31m\x1b[Ktimer_\x1b[m\x1b[K = this->create_wall_timer(std::chrono::milliseconds(500), std::bind(&SubscriberNode::publish_data, this));\n'}
+[4.410351] (vwalker_proxemics) StderrLine: {'line': b'      |                         \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.410444] (vwalker_proxemics) StderrLine: {'line': b'      |                         \x1b[32m\x1b[Ktimer_t\x1b[m\x1b[K\n'}
+[4.419295] (-) TimerEvent: {}
+[4.432890] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid SubscriberNode::odom_callback(nav_msgs::msg::Odometry_<std::allocator<void> >::SharedPtr)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.433460] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:42:31:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Kangulo_atual\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.433746] (vwalker_proxemics) StderrLine: {'line': b'   42 |                        this->\x1b[01;31m\x1b[Kangulo_atual\x1b[m\x1b[K = yaw;\n'}
+[4.434054] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.434318] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.437371] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid SubscriberNode::topic_callback(sensor_msgs::msg::LaserScan_<std::allocator<void> >::SharedPtr)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.438198] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:62:31:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Kangles\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.438686] (vwalker_proxemics) StderrLine: {'line': b'   62 |                        this->\x1b[01;31m\x1b[Kangles\x1b[m\x1b[K.clear();\n'}
+[4.439134] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.439316] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.439416] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:63:31:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Kranges\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.439506] (vwalker_proxemics) StderrLine: {'line': b'   63 |                        this->\x1b[01;31m\x1b[Kranges\x1b[m\x1b[K.clear();\n'}
+[4.439591] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.439677] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.439785] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:64:31:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Kdistance_errors\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.440299] (vwalker_proxemics) StderrLine: {'line': b'   64 |                        this->\x1b[01;31m\x1b[Kdistance_errors\x1b[m\x1b[K.clear();\n'}
+[4.440604] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.441300] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.441407] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:65:31:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Kalfas\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.441495] (vwalker_proxemics) StderrLine: {'line': b'   65 |                        this->\x1b[01;31m\x1b[Kalfas\x1b[m\x1b[K.clear();\n'}
+[4.441580] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[4.441665] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.441749] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:66:31:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Ktheta_desejado\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.441856] (vwalker_proxemics) StderrLine: {'line': b'   66 |                        this->\x1b[01;31m\x1b[Ktheta_desejado\x1b[m\x1b[K = 0.0;\n'}
+[4.441949] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.442034] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.442119] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:67:31:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Ktheta_obstaculo\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.442224] (vwalker_proxemics) StderrLine: {'line': b'   67 |                        this->\x1b[01;31m\x1b[Ktheta_obstaculo\x1b[m\x1b[K = 0.0;\n'}
+[4.442380] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.442543] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.442628] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:68:31:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Khas_obstacle\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.442715] (vwalker_proxemics) StderrLine: {'line': b'   68 |                        this->\x1b[01;31m\x1b[Khas_obstacle\x1b[m\x1b[K = 0.0;\n'}
+[4.442878] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.442972] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.443056] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:97:55:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Kangles\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.443162] (vwalker_proxemics) StderrLine: {'line': b'   97 |                        this->\x1b[01;31m\x1b[Kangles\x1b[m\x1b[K.push_back(angle);\n'}
+[4.443321] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.443434] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.443528] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:98:55:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Kranges\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.443664] (vwalker_proxemics) StderrLine: {'line': b'   98 |                        this->\x1b[01;31m\x1b[Kranges\x1b[m\x1b[K.push_back(range);\n'}
+[4.443821] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.443921] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.444006] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:99:55:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Kdistance_errors\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.444093] (vwalker_proxemics) StderrLine: {'line': b'   99 |                        this->\x1b[01;31m\x1b[Kdistance_errors\x1b[m\x1b[K.push_back(dist);\n'}
+[4.444178] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.444274] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.444358] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:100:55:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Kalfas\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.444452] (vwalker_proxemics) StderrLine: {'line': b'  100 |                        this->\x1b[01;31m\x1b[Kalfas\x1b[m\x1b[K.push_back(alfa);\n'}
+[4.444537] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[4.444621] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.444705] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:101:55:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Khas_obstacle\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.444792] (vwalker_proxemics) StderrLine: {'line': b'  101 |                        this->\x1b[01;31m\x1b[Khas_obstacle\x1b[m\x1b[K = 1.0;\n'}
+[4.444898] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.444986] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.445070] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:107:52:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Kranges\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.445156] (vwalker_proxemics) StderrLine: {'line': b'  107 |   int tamanho_ranges = this->\x1b[01;31m\x1b[Kranges\x1b[m\x1b[K.size();\n'}
+[4.445241] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.445325] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.445438] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:115:54:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Kangles\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.445532] (vwalker_proxemics) StderrLine: {'line': b'  115 |          double angle = this->\x1b[01;31m\x1b[Kangles\x1b[m\x1b[K[i];\n'}
+[4.445617] (vwalker_proxemics) StderrLine: {'line': b'      |                               \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.445701] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.445784] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:116:59:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Kangles\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.445892] (vwalker_proxemics) StderrLine: {'line': b'  116 |    double next_angle = this->\x1b[01;31m\x1b[Kangles\x1b[m\x1b[K[i+1];\n'}
+[4.445981] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.446066] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.446150] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:117:54:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Kranges\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.446235] (vwalker_proxemics) StderrLine: {'line': b'  117 |          double range = this->\x1b[01;31m\x1b[Kranges\x1b[m\x1b[K[i];\n'}
+[4.446319] (vwalker_proxemics) StderrLine: {'line': b'      |                               \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.446405] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.446488] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:118:59:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Kranges\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.446573] (vwalker_proxemics) StderrLine: {'line': b'  118 |    double next_range = this->\x1b[01;31m\x1b[Kranges\x1b[m\x1b[K[i+1];\n'}
+[4.446657] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.446741] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.446838] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:134:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Kangles\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.446933] (vwalker_proxemics) StderrLine: {'line': b'  134 | this->\x1b[01;31m\x1b[Kangles\x1b[m\x1b[K.insert(this->angles.end(), fake_angles.begin(), fake_angles.end());\n'}
+[4.447019] (vwalker_proxemics) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.447103] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:134:27:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Kangles\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.447195] (vwalker_proxemics) StderrLine: {'line': b'  134 | this->angles.insert(this->\x1b[01;31m\x1b[Kangles\x1b[m\x1b[K.end(), fake_angles.begin(), fake_angles.end());\n'}
+[4.447281] (vwalker_proxemics) StderrLine: {'line': b'      |                           \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.447365] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:135:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Kranges\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.447481] (vwalker_proxemics) StderrLine: {'line': b'  135 | this->\x1b[01;31m\x1b[Kranges\x1b[m\x1b[K.insert(this->ranges.end(), fake_ranges.begin(), fake_ranges.end());\n'}
+[4.447566] (vwalker_proxemics) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.447650] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:135:27:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Kranges\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.447735] (vwalker_proxemics) StderrLine: {'line': b'  135 | this->ranges.insert(this->\x1b[01;31m\x1b[Kranges\x1b[m\x1b[K.end(), fake_ranges.begin(), fake_ranges.end());\n'}
+[4.447829] (vwalker_proxemics) StderrLine: {'line': b'      |                           \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.447922] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:136:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Kdistance_errors\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.448009] (vwalker_proxemics) StderrLine: {'line': b'  136 | this->\x1b[01;31m\x1b[Kdistance_errors\x1b[m\x1b[K.insert(this->distance_errors.end(), fake_errors.begin(), fake_errors.end());\n'}
+[4.448093] (vwalker_proxemics) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.448177] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:136:36:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Kdistance_errors\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.448271] (vwalker_proxemics) StderrLine: {'line': b'  136 | distance_errors.insert(this->\x1b[01;31m\x1b[Kdistance_errors\x1b[m\x1b[K.end(), fake_errors.begin(), fake_errors.end());\n'}
+[4.448363] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.448448] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.448532] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:137:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Kalfas\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.448617] (vwalker_proxemics) StderrLine: {'line': b'  137 | this->\x1b[01;31m\x1b[Kalfas\x1b[m\x1b[K.insert(this->alfas.end(), fake_alfas.begin(), fake_alfas.end());\n'}
+[4.448701] (vwalker_proxemics) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[4.448784] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:137:26:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Kalfas\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.448883] (vwalker_proxemics) StderrLine: {'line': b'  137 | this->alfas.insert(this->\x1b[01;31m\x1b[Kalfas\x1b[m\x1b[K.end(), fake_alfas.begin(), fake_alfas.end());\n'}
+[4.448971] (vwalker_proxemics) StderrLine: {'line': b'      |                          \x1b[01;31m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[4.449460] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:141:21:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kangles\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.449553] (vwalker_proxemics) StderrLine: {'line': b'  141 |                 if(!\x1b[01;31m\x1b[Kangles\x1b[m\x1b[K.empty()){\n'}
+[4.449637] (vwalker_proxemics) StderrLine: {'line': b'      |                     \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.453970] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:143:44:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kalfas\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.454106] (vwalker_proxemics) StderrLine: {'line': b'  143 |                   W_theta += \x1b[01;31m\x1b[Kalfas\x1b[m\x1b[K[j] * angles[j] * (distance_errors[j] / ranges[j]);\n'}
+[4.454200] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[4.454287] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.461993] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:143:68:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kdistance_errors\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.462171] (vwalker_proxemics) StderrLine: {'line': b'  143 | a += alfas[j] * angles[j] * (\x1b[01;31m\x1b[Kdistance_errors\x1b[m\x1b[K[j] / ranges[j]);\n'}
+[4.462263] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.462351] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.466890] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:143:89:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kranges\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.467085] (vwalker_proxemics) StderrLine: {'line': b'  143 | s[j] * (distance_errors[j] / \x1b[01;31m\x1b[Kranges\x1b[m\x1b[K[j]);\n'}
+[4.467187] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.467332] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.467461] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:150:31:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Ktheta_obstaculo\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.467618] (vwalker_proxemics) StderrLine: {'line': b'  150 |                        this->\x1b[01;31m\x1b[Ktheta_obstaculo\x1b[m\x1b[K = 0.0;\n'}
+[4.467778] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.467919] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.468015] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:152:31:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Ktheta_obstaculo\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.468171] (vwalker_proxemics) StderrLine: {'line': b'  152 |                        this->\x1b[01;31m\x1b[Ktheta_obstaculo\x1b[m\x1b[K = W_theta / W_d;\n'}
+[4.468328] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.468414] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.468498] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:156:26:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Ktheta_obstaculo\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.468584] (vwalker_proxemics) StderrLine: {'line': b'  156 |                 if(this->\x1b[01;31m\x1b[Ktheta_obstaculo\x1b[m\x1b[K < 0){\n'}
+[4.468668] (vwalker_proxemics) StderrLine: {'line': b'      |                          \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.468810] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:157:31:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Ktheta_desejado\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.468978] (vwalker_proxemics) StderrLine: {'line': b'  157 |                        this->\x1b[01;31m\x1b[Ktheta_desejado\x1b[m\x1b[K = this->theta_obstaculo + (M_PI / 2.0);\n'}
+[4.469066] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.469150] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.469234] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:157:54:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Ktheta_obstaculo\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.469320] (vwalker_proxemics) StderrLine: {'line': b'  157 | this->theta_desejado = this->\x1b[01;31m\x1b[Ktheta_obstaculo\x1b[m\x1b[K + (M_PI / 2.0);\n'}
+[4.469404] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.469488] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.469571] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:159:32:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Ktheta_obstaculo\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.469821] (vwalker_proxemics) StderrLine: {'line': b'  159 |               }else if(this->\x1b[01;31m\x1b[Ktheta_obstaculo\x1b[m\x1b[K > 0 ){\n'}
+[4.469931] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.470017] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.470100] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:160:31:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Ktheta_desejado\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.470186] (vwalker_proxemics) StderrLine: {'line': b'  160 |                        this->\x1b[01;31m\x1b[Ktheta_desejado\x1b[m\x1b[K = this->theta_obstaculo - (M_PI / 2.0);\n'}
+[4.470271] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.470355] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.470438] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:160:54:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Ktheta_obstaculo\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.470523] (vwalker_proxemics) StderrLine: {'line': b'  160 | this->theta_desejado = this->\x1b[01;31m\x1b[Ktheta_obstaculo\x1b[m\x1b[K - (M_PI / 2.0);\n'}
+[4.470607] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.470691] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.470774] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:162:31:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Ktheta_desejado\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.470878] (vwalker_proxemics) StderrLine: {'line': b'  162 |                        this->\x1b[01;31m\x1b[Ktheta_desejado\x1b[m\x1b[K = M_PI / 2.0;\n'}
+[4.470967] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.471051] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.471134] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:166:23:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Ktheta_erro\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.471228] (vwalker_proxemics) StderrLine: {'line': b'  166 |                 this->\x1b[01;31m\x1b[Ktheta_erro\x1b[m\x1b[K = this->theta_desejado - this->angulo_atual;\n'}
+[4.471313] (vwalker_proxemics) StderrLine: {'line': b'      |                       \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.471397] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:166:42:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Ktheta_desejado\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.471482] (vwalker_proxemics) StderrLine: {'line': b'  166 |     this->theta_erro = this->\x1b[01;31m\x1b[Ktheta_desejado\x1b[m\x1b[K - this->angulo_atual;\n'}
+[4.471693] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.472069] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.472369] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:166:65:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Kangulo_atual\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.472666] (vwalker_proxemics) StderrLine: {'line': b'  166 | this->theta_desejado - this->\x1b[01;31m\x1b[Kangulo_atual\x1b[m\x1b[K;\n'}
+[4.472959] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.473223] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.473468] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid SubscriberNode::publish_data()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.473719] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:174:35:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Khas_obstacle\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.473984] (vwalker_proxemics) StderrLine: {'line': b'  174 |            message.x = this->\x1b[01;31m\x1b[Khas_obstacle\x1b[m\x1b[K;\n'}
+[4.474074] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.474158] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.474242] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:175:35:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Ktheta_desejado\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.474329] (vwalker_proxemics) StderrLine: {'line': b'  175 |            message.y = this->\x1b[01;31m\x1b[Ktheta_desejado\x1b[m\x1b[K;\n'}
+[4.474413] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.474497] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.474580] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:176:35:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Ktheta_erro\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.474665] (vwalker_proxemics) StderrLine: {'line': b'  176 |            message.z = this->\x1b[01;31m\x1b[Ktheta_erro\x1b[m\x1b[K;\n'}
+[4.474749] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.474856] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.474947] (vwalker_proxemics) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24\x1b[m\x1b[K,\n'}
+[4.475033] (vwalker_proxemics) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40\x1b[m\x1b[K,\n'}
+[4.475117] (vwalker_proxemics) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[4.475202] (vwalker_proxemics) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[4.475286] (vwalker_proxemics) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[4.475371] (vwalker_proxemics) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[4.475455] (vwalker_proxemics) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[4.475549] (vwalker_proxemics) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[4.475642] (vwalker_proxemics) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[4.475727] (vwalker_proxemics) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[4.475818] (vwalker_proxemics) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[4.476162] (vwalker_proxemics) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:1\x1b[m\x1b[K:\n'}
+[4.476394] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:178:131:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Ktheta_desejado\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.476627] (vwalker_proxemics) StderrLine: {'line': b'  178 | %f, theta_erro: %f\\n", this->\x1b[01;31m\x1b[Ktheta_desejado\x1b[m\x1b[K * 180.0 / M_PI, this->has_obstacle, this->theta_erro);\n'}
+[4.476877] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.477128] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.477354] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:178:168:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Khas_obstacle\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.477585] (vwalker_proxemics) StderrLine: {'line': b'  178 | sejado * 180.0 / M_PI, this->\x1b[01;31m\x1b[Khas_obstacle\x1b[m\x1b[K, this->theta_erro);\n'}
+[4.477828] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.478128] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.478382] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:178:188:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Ktheta_erro\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.478617] (vwalker_proxemics) StderrLine: {'line': b'  178 | I, this->has_obstacle, this->\x1b[01;31m\x1b[Ktheta_erro\x1b[m\x1b[K);\n'}
+[4.478879] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.479144] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.485505] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:180:17:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kpub_resultado_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.485669] (vwalker_proxemics) StderrLine: {'line': b'  180 |                 \x1b[01;31m\x1b[Kpub_resultado_\x1b[m\x1b[K->publish(message);\n'}
+[4.485762] (vwalker_proxemics) StderrLine: {'line': b'      |                 \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.486018] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:191:52:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Ktheta_desejado\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.486121] (vwalker_proxemics) StderrLine: {'line': b'  191 | se.orientation.z = sin(this->\x1b[01;31m\x1b[Ktheta_desejado\x1b[m\x1b[K / 2.0);\n'}
+[4.486216] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.486369] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.486458] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:192:52:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Ktheta_desejado\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.486547] (vwalker_proxemics) StderrLine: {'line': b'  192 | se.orientation.w = cos(this->\x1b[01;31m\x1b[Ktheta_desejado\x1b[m\x1b[K / 2.0);\n'}
+[4.486675] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.486805] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.487237] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:209:47:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Ktheta_obstaculo\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.487504] (vwalker_proxemics) StderrLine: {'line': b'  209 | se.orientation.z = sin(this->\x1b[01;31m\x1b[Ktheta_obstaculo\x1b[m\x1b[K / 2.0);\n'}
+[4.487754] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.488065] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.488324] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:210:47:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Ktheta_obstaculo\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.488487] (vwalker_proxemics) StderrLine: {'line': b'  210 | se.orientation.w = cos(this->\x1b[01;31m\x1b[Ktheta_obstaculo\x1b[m\x1b[K / 2.0);\n'}
+[4.488573] (vwalker_proxemics) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.488657] (vwalker_proxemics) StderrLine: {'line': b'\n'}
+[4.488751] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:220:18:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass SubscriberNode\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Khas_obstacle\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.488866] (vwalker_proxemics) StderrLine: {'line': b'  220 |         if(this->\x1b[01;31m\x1b[Khas_obstacle\x1b[m\x1b[K > 0){\n'}
+[4.488965] (vwalker_proxemics) StderrLine: {'line': b'      |                  \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.496166] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:221:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kpub_markers_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.496295] (vwalker_proxemics) StderrLine: {'line': b'  221 |     \x1b[01;31m\x1b[Kpub_markers_\x1b[m\x1b[K->publish(marker_desejado);\n'}
+[4.496381] (vwalker_proxemics) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.501670] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:226:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Ktheta_desejado\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[4.502455] (vwalker_proxemics) StderrLine: {'line': b'  226 |         double \x1b[01;35m\x1b[Ktheta_desejado\x1b[m\x1b[K;\n'}
+[4.502853] (vwalker_proxemics) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.503183] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:227:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Ktheta_obstaculo\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[4.503459] (vwalker_proxemics) StderrLine: {'line': b'  227 |         double \x1b[01;35m\x1b[Ktheta_obstaculo\x1b[m\x1b[K;\n'}
+[4.503716] (vwalker_proxemics) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.504019] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:228:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Ktheta_erro\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[4.504294] (vwalker_proxemics) StderrLine: {'line': b'  228 |         double \x1b[01;35m\x1b[Ktheta_erro\x1b[m\x1b[K;\n'}
+[4.504543] (vwalker_proxemics) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.504876] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:229:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kdv\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[4.505184] (vwalker_proxemics) StderrLine: {'line': b'  229 |         double \x1b[01;35m\x1b[Kdv\x1b[m\x1b[K;\n'}
+[4.505434] (vwalker_proxemics) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^~\x1b[m\x1b[K\n'}
+[4.505679] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:230:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kangulo_atual\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[4.505992] (vwalker_proxemics) StderrLine: {'line': b'  230 |         double \x1b[01;35m\x1b[Kangulo_atual\x1b[m\x1b[K;\n'}
+[4.506260] (vwalker_proxemics) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.506507] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:231:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Khas_obstacle\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[4.506783] (vwalker_proxemics) StderrLine: {'line': b'  231 |         double \x1b[01;35m\x1b[Khas_obstacle\x1b[m\x1b[K;\n'}
+[4.507144] (vwalker_proxemics) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.507395] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:232:14:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kfake_wall\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[4.507671] (vwalker_proxemics) StderrLine: {'line': b'  232 |         bool \x1b[01;35m\x1b[Kfake_wall\x1b[m\x1b[K;\n'}
+[4.507970] (vwalker_proxemics) StderrLine: {'line': b'      |              \x1b[01;35m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[4.515740] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:\x1b[m\x1b[K At global scope:\n'}
+[4.516161] (vwalker_proxemics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:253:2:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected unqualified-id at end of input\n'}
+[4.516448] (vwalker_proxemics) StderrLine: {'line': b'  253 | }\n'}
+[4.516545] (vwalker_proxemics) StderrLine: {'line': b'      |  \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[4.519375] (-) TimerEvent: {}
+[4.619652] (-) TimerEvent: {}
+[4.720003] (-) TimerEvent: {}
+[4.820337] (-) TimerEvent: {}
+[4.920664] (-) TimerEvent: {}
+[5.021008] (-) TimerEvent: {}
+[5.121340] (-) TimerEvent: {}
+[5.221673] (-) TimerEvent: {}
+[5.322014] (-) TimerEvent: {}
+[5.422426] (-) TimerEvent: {}
+[5.523085] (-) TimerEvent: {}
+[5.623525] (-) TimerEvent: {}
+[5.723957] (-) TimerEvent: {}
+[5.824504] (-) TimerEvent: {}
+[5.924844] (-) TimerEvent: {}
+[6.025176] (-) TimerEvent: {}
+[6.125511] (-) TimerEvent: {}
+[6.225954] (-) TimerEvent: {}
+[6.326521] (-) TimerEvent: {}
+[6.426872] (-) TimerEvent: {}
+[6.527206] (-) TimerEvent: {}
+[6.627560] (-) TimerEvent: {}
+[6.727896] (-) TimerEvent: {}
+[6.828233] (-) TimerEvent: {}
+[6.928580] (-) TimerEvent: {}
+[7.028943] (-) TimerEvent: {}
+[7.129359] (-) TimerEvent: {}
+[7.229916] (-) TimerEvent: {}
+[7.330265] (-) TimerEvent: {}
+[7.430600] (-) TimerEvent: {}
+[7.530947] (-) TimerEvent: {}
+[7.631287] (-) TimerEvent: {}
+[7.731616] (-) TimerEvent: {}
+[7.831963] (-) TimerEvent: {}
+[7.932299] (-) TimerEvent: {}
+[8.032716] (-) TimerEvent: {}
+[8.133384] (-) TimerEvent: {}
+[8.234016] (-) TimerEvent: {}
+[8.334369] (-) TimerEvent: {}
+[8.434698] (-) TimerEvent: {}
+[8.535050] (-) TimerEvent: {}
+[8.635402] (-) TimerEvent: {}
+[8.735736] (-) TimerEvent: {}
+[8.836084] (-) TimerEvent: {}
+[8.936419] (-) TimerEvent: {}
+[9.036749] (-) TimerEvent: {}
+[9.104580] (vwalker_proxemics) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/proxemics.dir/build.make:76: CMakeFiles/proxemics.dir/src/proxemics_node.cpp.o] Error 1\n'}
+[9.104968] (vwalker_proxemics) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/proxemics.dir/all] Error 2\n'}
+[9.105191] (vwalker_proxemics) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[9.108044] (vwalker_proxemics) CommandEnded: {'returncode': 2}
+[9.128824] (vwalker_proxemics) JobEnded: {'identifier': 'vwalker_proxemics', 'rc': 2}
+[9.136891] (-) TimerEvent: {}
+[9.140271] (-) EventReactorShutdown: {}

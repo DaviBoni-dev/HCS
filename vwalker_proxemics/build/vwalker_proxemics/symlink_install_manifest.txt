@@ -1,0 +1,17 @@
+/home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/lib/vwalker_proxemics/proxemics
+/home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/launch/proxemics_launch.py
+/home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/ament_index/resource_index/package_run_dependencies/vwalker_proxemics
+/home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/ament_index/resource_index/parent_prefix_path/vwalker_proxemics
+/home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/environment/ament_prefix_path.sh
+/home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/environment/ament_prefix_path.dsv
+/home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/environment/path.sh
+/home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/environment/path.dsv
+/home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/local_setup.bash
+/home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/local_setup.sh
+/home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/local_setup.zsh
+/home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/local_setup.dsv
+/home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/package.dsv
+/home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/ament_index/resource_index/packages/vwalker_proxemics
+/home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/cmake/vwalker_proxemicsConfig.cmake
+/home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/cmake/vwalker_proxemicsConfig-version.cmake
+/home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/package.xml

@@ -1,0 +1,106 @@
+[0.021s] Invoking command in '/home/hcs/ros2_ws/build/vwalker_hri': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hcs/turtlebot3_ws/install/turtlebot3_teleop:/home/hcs/turtlebot3_ws/install/turtlebot3_navigation2:/home/hcs/turtlebot3_ws/install/turtlebot3_example:/home/hcs/turtlebot3_ws/install/turtlebot3_description:/home/hcs/turtlebot3_ws/install/turtlebot3_cartographer:/opt/ros/humble /usr/bin/cmake --build /home/hcs/ros2_ws/build/vwalker_hri -- -j12 -l12
+[0.091s] [35m[1mConsolidate compiler generated dependencies of target param_generator[0m
+[0.110s] [ 50%] Built target virtual_trail_admittance_controller_node
+[0.110s] [ 50%] Built target force_filter_node
+[0.111s] [ 50%] Built target admittance_controller_node
+[0.111s] [ 66%] Built target superviser_node
+[0.111s] [ 83%] Built target path_following
+[0.115s] [ 91%] [32mBuilding CXX object CMakeFiles/param_generator.dir/src/dv_dw_generators.cpp.o[0m
+[3.839s] [01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:73:38:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat32[m[K’ is not a member of ‘[01m[Kstd_msgs::msg[m[K’
+[3.839s]    73 |     rclcpp::Publisher<std_msgs::msg::[01;31m[KFloat32[m[K>::SharedPtr dv_Pub;
+[3.839s]       |                                      [01;31m[K^~~~~~~[m[K
+[3.839s] [01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:73:45:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[3.839s]    73 |     rclcpp::Publisher<std_msgs::msg::Float32[01;31m[K>[m[K::SharedPtr dv_Pub;
+[3.840s]       |                                             [01;31m[K^[m[K
+[3.840s] [01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:73:48:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+[3.840s]    73 |     rclcpp::Publisher<std_msgs::msg::Float32>::[01;31m[KSharedPtr[m[K dv_Pub;
+[3.840s]       |                                                [01;31m[K^~~~~~~~~[m[K
+[3.840s]       |                                                         [32m[K;[m[K
+[3.841s] [01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:73:58:[m[K [01;31m[Kerror: [m[K‘[01m[Kdv_Pub[m[K’ does not name a type
+[3.841s]    73 |     rclcpp::Publisher<std_msgs::msg::Float32>::SharedPtr [01;31m[Kdv_Pub[m[K;
+[3.841s]       |                                                          [01;31m[K^~~~~~[m[K
+[3.841s] [01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:74:38:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat32[m[K’ is not a member of ‘[01m[Kstd_msgs::msg[m[K’
+[3.842s]    74 |     rclcpp::Publisher<std_msgs::msg::[01;31m[KFloat32[m[K>::SharedPtr dw_Pub;
+[3.842s]       |                                      [01;31m[K^~~~~~~[m[K
+[3.842s] [01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:74:45:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[3.842s]    74 |     rclcpp::Publisher<std_msgs::msg::Float32[01;31m[K>[m[K::SharedPtr dw_Pub;
+[3.842s]       |                                             [01;31m[K^[m[K
+[3.842s] [01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:74:48:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+[3.843s]    74 |     rclcpp::Publisher<std_msgs::msg::Float32>::[01;31m[KSharedPtr[m[K dw_Pub;
+[3.843s]       |                                                [01;31m[K^~~~~~~~~[m[K
+[3.843s]       |                                                         [32m[K;[m[K
+[3.843s] [01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:74:48:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kint ParamGenerators::SharedPtr[m[K’
+[3.843s] [01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:73:48:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Kint ParamGenerators::SharedPtr[m[K’
+[3.843s]    73 |     rclcpp::Publisher<std_msgs::msg::Float32>::[01;36m[KSharedPtr[m[K dv_Pub;
+[3.844s]       |                                                [01;36m[K^~~~~~~~~[m[K
+[3.844s] [01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:74:58:[m[K [01;31m[Kerror: [m[K‘[01m[Kdw_Pub[m[K’ does not name a type
+[3.844s]    74 |     rclcpp::Publisher<std_msgs::msg::Float32>::SharedPtr [01;31m[Kdw_Pub[m[K;
+[3.845s]       |                                                          [01;31m[K^~~~~~[m[K
+[3.954s] [01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:[m[K In constructor ‘[01m[KParamGenerators::ParamGenerators()[m[K’:
+[3.954s] [01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:19:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kdv_Pub[m[K’ was not declared in this scope
+[3.954s]    19 |         [01;31m[Kdv_Pub[m[K = this->create_publisher<std_msgs::msg::Float32>(
+[3.954s]       |         [01;31m[K^~~~~~[m[K
+[3.954s] [01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:19:56:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat32[m[K’ is not a member of ‘[01m[Kstd_msgs::msg[m[K’
+[3.955s]    19 |         dv_Pub = this->create_publisher<std_msgs::msg::[01;31m[KFloat32[m[K>(
+[3.955s]       |                                                        [01;31m[K^~~~~~~[m[K
+[3.955s] [01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:19:64:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KParamGenerators::create_publisher<<expression error> >(const char [35], int)[m[K’
+[3.955s]    19 |         dv_Pub = [01;31m[Kthis->create_publisher<std_msgs::msg::Float32>([m[K
+[3.955s]       |                  [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+[3.955s]    20 | [01;31m[K      "admittance_modulator/dv_admittance", 100)[m[K;
+[3.955s]       |       [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K                
+[3.955s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:1321[m[K,
+[3.955s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[3.955s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+[3.955s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[3.956s]                  from [01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:1[m[K:
+[3.956s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_impl.hpp:73:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MessageT, class AllocatorT, class PublisherT> std::shared_ptr<PublisherT> rclcpp::Node::create_publisher(const string&, const rclcpp::QoS&, const rclcpp::PublisherOptionsWithAllocator<AllocatorT>&)[m[K’
+[3.956s]    73 | [01;36m[KNode[m[K::create_publisher(
+[3.956s]       | [01;36m[K^~~~[m[K
+[3.956s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_impl.hpp:73:1:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.956s] [01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:19:64:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[3.956s]    19 |         dv_Pub = [01;31m[Kthis->create_publisher<std_msgs::msg::Float32>([m[K
+[3.956s]       |                  [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+[3.956s]    20 | [01;31m[K      "admittance_modulator/dv_admittance", 100)[m[K;
+[3.956s]       |       [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K                
+[3.959s] [01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:22:7:[m[K [01;31m[Kerror: [m[K‘[01m[Kdw_Pub[m[K’ was not declared in this scope
+[3.959s]    22 |       [01;31m[Kdw_Pub[m[K = this->create_publisher<std_msgs::msg::Float32>(
+[3.959s]       |       [01;31m[K^~~~~~[m[K
+[3.959s] [01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:22:54:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat32[m[K’ is not a member of ‘[01m[Kstd_msgs::msg[m[K’
+[3.959s]    22 |       dw_Pub = this->create_publisher<std_msgs::msg::[01;31m[KFloat32[m[K>(
+[3.959s]       |                                                      [01;31m[K^~~~~~~[m[K
+[3.959s] [01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:22:62:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KParamGenerators::create_publisher<<expression error> >(const char [35], int)[m[K’
+[3.959s]    22 |       dw_Pub = [01;31m[Kthis->create_publisher<std_msgs::msg::Float32>([m[K
+[3.959s]       |                [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+[3.959s]    23 | [01;31m[K      "admittance_modulator/dw_admittance", 100)[m[K;
+[3.960s]       |       [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K              
+[3.960s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:1321[m[K,
+[3.960s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[3.960s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+[3.960s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[3.960s]                  from [01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:1[m[K:
+[3.960s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_impl.hpp:73:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MessageT, class AllocatorT, class PublisherT> std::shared_ptr<PublisherT> rclcpp::Node::create_publisher(const string&, const rclcpp::QoS&, const rclcpp::PublisherOptionsWithAllocator<AllocatorT>&)[m[K’
+[3.960s]    73 | [01;36m[KNode[m[K::create_publisher(
+[3.960s]       | [01;36m[K^~~~[m[K
+[3.960s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_impl.hpp:73:1:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.960s] [01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:22:62:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[3.960s]    22 |       dw_Pub = [01;31m[Kthis->create_publisher<std_msgs::msg::Float32>([m[K
+[3.961s]       |                [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+[3.961s]    23 | [01;31m[K      "admittance_modulator/dw_admittance", 100)[m[K;
+[3.961s]       |       [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K              
+[3.986s] [01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:[m[K In member function ‘[01m[Kvoid ParamGenerators::timer_callback()[m[K’:
+[3.986s] [01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:55:42:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat32[m[K’ is not a member of ‘[01m[Kstd_msgs::msg[m[K’
+[3.986s]    55 |         auto message_dv = std_msgs::msg::[01;31m[KFloat32[m[K();
+[3.986s]       |                                          [01;31m[K^~~~~~~[m[K
+[3.991s] [01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:57:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kdv_Pub[m[K’ was not declared in this scope
+[3.991s]    57 |         [01;31m[Kdv_Pub[m[K->publish(message_dv);
+[3.991s]       |         [01;31m[K^~~~~~[m[K
+[3.991s] [01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:59:42:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat32[m[K’ is not a member of ‘[01m[Kstd_msgs::msg[m[K’
+[3.991s]    59 |         auto message_dw = std_msgs::msg::[01;31m[KFloat32[m[K();
+[3.991s]       |                                          [01;31m[K^~~~~~~[m[K
+[3.995s] [01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:61:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kdw_Pub[m[K’ was not declared in this scope
+[3.995s]    61 |         [01;31m[Kdw_Pub[m[K->publish(message_dw);
+[3.995s]       |         [01;31m[K^~~~~~[m[K
+[10.143s] gmake[2]: *** [CMakeFiles/param_generator.dir/build.make:76: CMakeFiles/param_generator.dir/src/dv_dw_generators.cpp.o] Error 1
+[10.143s] gmake[1]: *** [CMakeFiles/Makefile2:225: CMakeFiles/param_generator.dir/all] Error 2
+[10.144s] gmake: *** [Makefile:146: all] Error 2
+[10.147s] Invoked command in '/home/hcs/ros2_ws/build/vwalker_hri' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hcs/turtlebot3_ws/install/turtlebot3_teleop:/home/hcs/turtlebot3_ws/install/turtlebot3_navigation2:/home/hcs/turtlebot3_ws/install/turtlebot3_example:/home/hcs/turtlebot3_ws/install/turtlebot3_description:/home/hcs/turtlebot3_ws/install/turtlebot3_cartographer:/opt/ros/humble /usr/bin/cmake --build /home/hcs/ros2_ws/build/vwalker_hri -- -j12 -l12

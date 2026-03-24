@@ -1,0 +1,207 @@
+[0.000000] (-) TimerEvent: {}
+[0.001307] (vwalker_proxemics) JobQueued: {'identifier': 'vwalker_proxemics', 'dependencies': OrderedDict()}
+[0.002106] (vwalker_proxemics) JobStarted: {'identifier': 'vwalker_proxemics'}
+[0.019301] (vwalker_proxemics) JobProgress: {'identifier': 'vwalker_proxemics', 'progress': 'cmake'}
+[0.020341] (vwalker_proxemics) JobProgress: {'identifier': 'vwalker_proxemics', 'progress': 'build'}
+[0.021541] (vwalker_proxemics) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics', '--', '-j12', '-l12'], 'cwd': '/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'hcs'), ('LC_TIME', 'pt_BR.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/hcs/turtlebot3_ws/install/turtlebot3_msgs/lib:/home/hcs/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces/lib:/home/hcs/turtlebot3_ws/install/dynamixel_sdk/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/hcs'), ('OLDPWD', '/home/hcs'), ('DESKTOP_SESSION', 'ubuntu'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'pt_BR.UTF-8'), ('MANAGERPID', '1649'), ('LC_CTYPE', 'pt_BR.UTF-8'), ('SYSTEMD_EXEC_PID', '1991'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '8671'), ('_colcon_cd_root', '/opt/ros/humble/'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/hcs/Davi/vwalker_proxemics/install:/home/hcs/turtlebot3_ws/install:/home/hcs/Davi/Codes/vwalker_proxemics/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hcs'), ('JOURNAL_STREAM', '8:16757'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'hcs'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models::/opt/ros/humble/share/turtlebot3_gazebo/models'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/opt/ros/humble/bin:/usr/lib/dotnet/dotnet:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/hcs/.dotnet/tools'), ('SESSION_MANAGER', 'local/hcs-MacPro1:@/tmp/.ICE-unix/1774,unix/hcs-MacPro1:/tmp/.ICE-unix/1774'), ('INVOCATION_ID', 'c9309bb995954bc8b2390971243dc8f0'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'pt_BR.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('DOTNET_BUNDLE_EXTRACT_BASE_DIR', '/home/hcs/.cache/dotnet_bundle_extract'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'pt_BR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.8RM9L3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '2'), ('AMENT_PREFIX_PATH', '/home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics:/home/hcs/Davi/Codes/vwalker_proxemics/install/vwalker_proxemics:/home/hcs/turtlebot3_ws/install/turtlebot3:/home/hcs/turtlebot3_ws/install/turtlebot3_teleop:/home/hcs/turtlebot3_ws/install/turtlebot3_bringup:/home/hcs/turtlebot3_ws/install/turtlebot3_node:/home/hcs/turtlebot3_ws/install/turtlebot3_navigation2:/home/hcs/turtlebot3_ws/install/turtlebot3_example:/home/hcs/turtlebot3_ws/install/turtlebot3_msgs:/home/hcs/turtlebot3_ws/install/turtlebot3_description:/home/hcs/turtlebot3_ws/install/turtlebot3_cartographer:/home/hcs/turtlebot3_ws/install/dynamixel_sdk_examples:/home/hcs/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces:/home/hcs/turtlebot3_ws/install/dynamixel_sdk:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'pt_BR.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:06caebac-1047-40de-85d3-47b1397cf2c6'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('IGN_GAZEBO_RESOURCE_PATH', ':/home/hcs/Davi/Gazebo'), ('LC_MEASUREMENT', 'pt_BR.UTF-8'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:'), ('LC_IDENTIFICATION', 'pt_BR.UTF-8'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics'), ('TURTLEBOT3_MODEL', 'burger'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/hcs/turtlebot3_ws/build/turtlebot3_teleop:/home/hcs/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.10/site-packages:/home/hcs/turtlebot3_ws/build/turtlebot3_example:/home/hcs/turtlebot3_ws/install/turtlebot3_example/lib/python3.10/site-packages:/home/hcs/turtlebot3_ws/install/turtlebot3_msgs/local/lib/python3.10/dist-packages:/home/hcs/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces/local/lib/python3.10/dist-packages:/home/hcs/turtlebot3_ws/install/dynamixel_sdk/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'pt_BR.UTF-8'), ('LC_PAPER', 'pt_BR.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics:/home/hcs/Davi/Codes/vwalker_proxemics/install/vwalker_proxemics:/home/hcs/turtlebot3_ws/install/turtlebot3:/home/hcs/turtlebot3_ws/install/turtlebot3_bringup:/home/hcs/turtlebot3_ws/install/turtlebot3_node:/home/hcs/turtlebot3_ws/install/turtlebot3_msgs:/home/hcs/turtlebot3_ws/install/dynamixel_sdk_examples:/home/hcs/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces:/home/hcs/turtlebot3_ws/install/dynamixel_sdk:/home/hcs/turtlebot3_ws/install/turtlebot3_teleop:/home/hcs/turtlebot3_ws/install/turtlebot3_navigation2:/home/hcs/turtlebot3_ws/install/turtlebot3_example:/home/hcs/turtlebot3_ws/install/turtlebot3_description:/home/hcs/turtlebot3_ws/install/turtlebot3_cartographer:/opt/ros/humble')]), 'shell': False}
+[0.099928] (-) TimerEvent: {}
+[0.110555] (vwalker_proxemics) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target proxemics\x1b[0m\n'}
+[0.148245] (vwalker_proxemics) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/proxemics.dir/src/proxemics_node.cpp.o\x1b[0m\n'}
+[0.200118] (-) TimerEvent: {}
+[0.300689] (-) TimerEvent: {}
+[0.401028] (-) TimerEvent: {}
+[0.501434] (-) TimerEvent: {}
+[0.601985] (-) TimerEvent: {}
+[0.702328] (-) TimerEvent: {}
+[0.802665] (-) TimerEvent: {}
+[0.902998] (-) TimerEvent: {}
+[1.003344] (-) TimerEvent: {}
+[1.103680] (-) TimerEvent: {}
+[1.204014] (-) TimerEvent: {}
+[1.304361] (-) TimerEvent: {}
+[1.404706] (-) TimerEvent: {}
+[1.505144] (-) TimerEvent: {}
+[1.605695] (-) TimerEvent: {}
+[1.706040] (-) TimerEvent: {}
+[1.806377] (-) TimerEvent: {}
+[1.906714] (-) TimerEvent: {}
+[2.007062] (-) TimerEvent: {}
+[2.107401] (-) TimerEvent: {}
+[2.207737] (-) TimerEvent: {}
+[2.308082] (-) TimerEvent: {}
+[2.408405] (-) TimerEvent: {}
+[2.508725] (-) TimerEvent: {}
+[2.609060] (-) TimerEvent: {}
+[2.709385] (-) TimerEvent: {}
+[2.809714] (-) TimerEvent: {}
+[2.910068] (-) TimerEvent: {}
+[3.010387] (-) TimerEvent: {}
+[3.110715] (-) TimerEvent: {}
+[3.211054] (-) TimerEvent: {}
+[3.311378] (-) TimerEvent: {}
+[3.411780] (-) TimerEvent: {}
+[3.512341] (-) TimerEvent: {}
+[3.612661] (-) TimerEvent: {}
+[3.712978] (-) TimerEvent: {}
+[3.813311] (-) TimerEvent: {}
+[3.913630] (-) TimerEvent: {}
+[4.013949] (-) TimerEvent: {}
+[4.114281] (-) TimerEvent: {}
+[4.214601] (-) TimerEvent: {}
+[4.314922] (-) TimerEvent: {}
+[4.415255] (-) TimerEvent: {}
+[4.515580] (-) TimerEvent: {}
+[4.615899] (-) TimerEvent: {}
+[4.716225] (-) TimerEvent: {}
+[4.816543] (-) TimerEvent: {}
+[4.916876] (-) TimerEvent: {}
+[5.017216] (-) TimerEvent: {}
+[5.117536] (-) TimerEvent: {}
+[5.217858] (-) TimerEvent: {}
+[5.318201] (-) TimerEvent: {}
+[5.418629] (-) TimerEvent: {}
+[5.519215] (-) TimerEvent: {}
+[5.619539] (-) TimerEvent: {}
+[5.719859] (-) TimerEvent: {}
+[5.820189] (-) TimerEvent: {}
+[5.920594] (-) TimerEvent: {}
+[6.021132] (-) TimerEvent: {}
+[6.121444] (-) TimerEvent: {}
+[6.221764] (-) TimerEvent: {}
+[6.322098] (-) TimerEvent: {}
+[6.422423] (-) TimerEvent: {}
+[6.522746] (-) TimerEvent: {}
+[6.623077] (-) TimerEvent: {}
+[6.723394] (-) TimerEvent: {}
+[6.823717] (-) TimerEvent: {}
+[6.924149] (-) TimerEvent: {}
+[7.024682] (-) TimerEvent: {}
+[7.124996] (-) TimerEvent: {}
+[7.225325] (-) TimerEvent: {}
+[7.325679] (-) TimerEvent: {}
+[7.426003] (-) TimerEvent: {}
+[7.526339] (-) TimerEvent: {}
+[7.626657] (-) TimerEvent: {}
+[7.726977] (-) TimerEvent: {}
+[7.827312] (-) TimerEvent: {}
+[7.927653] (-) TimerEvent: {}
+[8.027980] (-) TimerEvent: {}
+[8.128339] (-) TimerEvent: {}
+[8.228667] (-) TimerEvent: {}
+[8.328994] (-) TimerEvent: {}
+[8.429339] (-) TimerEvent: {}
+[8.529677] (-) TimerEvent: {}
+[8.630089] (-) TimerEvent: {}
+[8.730687] (-) TimerEvent: {}
+[8.831314] (-) TimerEvent: {}
+[8.931868] (-) TimerEvent: {}
+[9.032204] (-) TimerEvent: {}
+[9.132528] (-) TimerEvent: {}
+[9.232852] (-) TimerEvent: {}
+[9.333190] (-) TimerEvent: {}
+[9.433514] (-) TimerEvent: {}
+[9.533838] (-) TimerEvent: {}
+[9.634173] (-) TimerEvent: {}
+[9.734494] (-) TimerEvent: {}
+[9.834815] (-) TimerEvent: {}
+[9.935135] (-) TimerEvent: {}
+[10.035480] (-) TimerEvent: {}
+[10.135868] (-) TimerEvent: {}
+[10.236425] (-) TimerEvent: {}
+[10.336749] (-) TimerEvent: {}
+[10.437089] (-) TimerEvent: {}
+[10.537414] (-) TimerEvent: {}
+[10.637737] (-) TimerEvent: {}
+[10.738056] (-) TimerEvent: {}
+[10.838363] (-) TimerEvent: {}
+[10.938670] (-) TimerEvent: {}
+[11.038975] (-) TimerEvent: {}
+[11.139292] (-) TimerEvent: {}
+[11.239599] (-) TimerEvent: {}
+[11.339979] (-) TimerEvent: {}
+[11.440594] (-) TimerEvent: {}
+[11.541137] (-) TimerEvent: {}
+[11.641542] (-) TimerEvent: {}
+[11.742178] (-) TimerEvent: {}
+[11.842734] (-) TimerEvent: {}
+[11.943080] (-) TimerEvent: {}
+[12.043499] (-) TimerEvent: {}
+[12.144069] (-) TimerEvent: {}
+[12.244393] (-) TimerEvent: {}
+[12.344717] (-) TimerEvent: {}
+[12.445055] (-) TimerEvent: {}
+[12.545378] (-) TimerEvent: {}
+[12.645792] (-) TimerEvent: {}
+[12.746456] (-) TimerEvent: {}
+[12.847100] (-) TimerEvent: {}
+[12.947624] (-) TimerEvent: {}
+[13.048065] (-) TimerEvent: {}
+[13.148681] (-) TimerEvent: {}
+[13.249246] (-) TimerEvent: {}
+[13.349569] (-) TimerEvent: {}
+[13.449889] (-) TimerEvent: {}
+[13.550223] (-) TimerEvent: {}
+[13.650567] (-) TimerEvent: {}
+[13.750922] (-) TimerEvent: {}
+[13.851431] (-) TimerEvent: {}
+[13.952052] (-) TimerEvent: {}
+[14.052573] (-) TimerEvent: {}
+[14.152884] (-) TimerEvent: {}
+[14.253211] (-) TimerEvent: {}
+[14.353533] (-) TimerEvent: {}
+[14.453857] (-) TimerEvent: {}
+[14.554271] (-) TimerEvent: {}
+[14.654805] (-) TimerEvent: {}
+[14.755178] (-) TimerEvent: {}
+[14.855660] (-) TimerEvent: {}
+[14.955982] (-) TimerEvent: {}
+[15.056317] (-) TimerEvent: {}
+[15.156734] (-) TimerEvent: {}
+[15.257316] (-) TimerEvent: {}
+[15.357650] (-) TimerEvent: {}
+[15.457982] (-) TimerEvent: {}
+[15.558326] (-) TimerEvent: {}
+[15.658702] (-) TimerEvent: {}
+[15.759201] (-) TimerEvent: {}
+[15.859547] (-) TimerEvent: {}
+[15.959894] (-) TimerEvent: {}
+[16.060262] (-) TimerEvent: {}
+[16.118560] (vwalker_proxemics) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable proxemics\x1b[0m\n'}
+[16.160391] (-) TimerEvent: {}
+[16.260807] (-) TimerEvent: {}
+[16.361285] (-) TimerEvent: {}
+[16.461919] (-) TimerEvent: {}
+[16.562509] (-) TimerEvent: {}
+[16.662951] (-) TimerEvent: {}
+[16.763622] (-) TimerEvent: {}
+[16.864206] (-) TimerEvent: {}
+[16.964552] (-) TimerEvent: {}
+[17.061409] (vwalker_proxemics) StdoutLine: {'line': b'[100%] Built target proxemics\n'}
+[17.064684] (-) TimerEvent: {}
+[17.088120] (vwalker_proxemics) CommandEnded: {'returncode': 0}
+[17.088990] (vwalker_proxemics) JobProgress: {'identifier': 'vwalker_proxemics', 'progress': 'install'}
+[17.102112] (vwalker_proxemics) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics'], 'cwd': '/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'hcs'), ('LC_TIME', 'pt_BR.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/hcs/turtlebot3_ws/install/turtlebot3_msgs/lib:/home/hcs/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces/lib:/home/hcs/turtlebot3_ws/install/dynamixel_sdk/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/hcs'), ('OLDPWD', '/home/hcs'), ('DESKTOP_SESSION', 'ubuntu'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'pt_BR.UTF-8'), ('MANAGERPID', '1649'), ('LC_CTYPE', 'pt_BR.UTF-8'), ('SYSTEMD_EXEC_PID', '1991'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '8671'), ('_colcon_cd_root', '/opt/ros/humble/'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/hcs/Davi/vwalker_proxemics/install:/home/hcs/turtlebot3_ws/install:/home/hcs/Davi/Codes/vwalker_proxemics/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hcs'), ('JOURNAL_STREAM', '8:16757'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'hcs'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models::/opt/ros/humble/share/turtlebot3_gazebo/models'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/opt/ros/humble/bin:/usr/lib/dotnet/dotnet:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/hcs/.dotnet/tools'), ('SESSION_MANAGER', 'local/hcs-MacPro1:@/tmp/.ICE-unix/1774,unix/hcs-MacPro1:/tmp/.ICE-unix/1774'), ('INVOCATION_ID', 'c9309bb995954bc8b2390971243dc8f0'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'pt_BR.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('DOTNET_BUNDLE_EXTRACT_BASE_DIR', '/home/hcs/.cache/dotnet_bundle_extract'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'pt_BR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.8RM9L3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '2'), ('AMENT_PREFIX_PATH', '/home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics:/home/hcs/Davi/Codes/vwalker_proxemics/install/vwalker_proxemics:/home/hcs/turtlebot3_ws/install/turtlebot3:/home/hcs/turtlebot3_ws/install/turtlebot3_teleop:/home/hcs/turtlebot3_ws/install/turtlebot3_bringup:/home/hcs/turtlebot3_ws/install/turtlebot3_node:/home/hcs/turtlebot3_ws/install/turtlebot3_navigation2:/home/hcs/turtlebot3_ws/install/turtlebot3_example:/home/hcs/turtlebot3_ws/install/turtlebot3_msgs:/home/hcs/turtlebot3_ws/install/turtlebot3_description:/home/hcs/turtlebot3_ws/install/turtlebot3_cartographer:/home/hcs/turtlebot3_ws/install/dynamixel_sdk_examples:/home/hcs/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces:/home/hcs/turtlebot3_ws/install/dynamixel_sdk:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'pt_BR.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:06caebac-1047-40de-85d3-47b1397cf2c6'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('IGN_GAZEBO_RESOURCE_PATH', ':/home/hcs/Davi/Gazebo'), ('LC_MEASUREMENT', 'pt_BR.UTF-8'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:'), ('LC_IDENTIFICATION', 'pt_BR.UTF-8'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics'), ('TURTLEBOT3_MODEL', 'burger'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/hcs/turtlebot3_ws/build/turtlebot3_teleop:/home/hcs/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.10/site-packages:/home/hcs/turtlebot3_ws/build/turtlebot3_example:/home/hcs/turtlebot3_ws/install/turtlebot3_example/lib/python3.10/site-packages:/home/hcs/turtlebot3_ws/install/turtlebot3_msgs/local/lib/python3.10/dist-packages:/home/hcs/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces/local/lib/python3.10/dist-packages:/home/hcs/turtlebot3_ws/install/dynamixel_sdk/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'pt_BR.UTF-8'), ('LC_PAPER', 'pt_BR.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics:/home/hcs/Davi/Codes/vwalker_proxemics/install/vwalker_proxemics:/home/hcs/turtlebot3_ws/install/turtlebot3:/home/hcs/turtlebot3_ws/install/turtlebot3_bringup:/home/hcs/turtlebot3_ws/install/turtlebot3_node:/home/hcs/turtlebot3_ws/install/turtlebot3_msgs:/home/hcs/turtlebot3_ws/install/dynamixel_sdk_examples:/home/hcs/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces:/home/hcs/turtlebot3_ws/install/dynamixel_sdk:/home/hcs/turtlebot3_ws/install/turtlebot3_teleop:/home/hcs/turtlebot3_ws/install/turtlebot3_navigation2:/home/hcs/turtlebot3_ws/install/turtlebot3_example:/home/hcs/turtlebot3_ws/install/turtlebot3_description:/home/hcs/turtlebot3_ws/install/turtlebot3_cartographer:/opt/ros/humble')]), 'shell': False}
+[17.115341] (vwalker_proxemics) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[17.116120] (vwalker_proxemics) StdoutLine: {'line': b'-- Installing: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/lib/vwalker_proxemics/proxemics\n'}
+[17.129600] (vwalker_proxemics) StdoutLine: {'line': b'-- Set runtime path of "/home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/lib/vwalker_proxemics/proxemics" to ""\n'}
+[17.129870] (vwalker_proxemics) StdoutLine: {'line': b'-- Up-to-date: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/launch\n'}
+[17.130075] (vwalker_proxemics) StdoutLine: {'line': b'-- Up-to-date: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/launch/proxemics_launch.py\n'}
+[17.130259] (vwalker_proxemics) StdoutLine: {'line': b'-- Up-to-date: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/ament_index/resource_index/package_run_dependencies/vwalker_proxemics\n'}
+[17.130372] (vwalker_proxemics) StdoutLine: {'line': b'-- Up-to-date: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/ament_index/resource_index/parent_prefix_path/vwalker_proxemics\n'}
+[17.130503] (vwalker_proxemics) StdoutLine: {'line': b'-- Up-to-date: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/environment/ament_prefix_path.sh\n'}
+[17.130669] (vwalker_proxemics) StdoutLine: {'line': b'-- Up-to-date: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/environment/ament_prefix_path.dsv\n'}
+[17.130776] (vwalker_proxemics) StdoutLine: {'line': b'-- Up-to-date: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/environment/path.sh\n'}
+[17.130883] (vwalker_proxemics) StdoutLine: {'line': b'-- Up-to-date: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/environment/path.dsv\n'}
+[17.130989] (vwalker_proxemics) StdoutLine: {'line': b'-- Up-to-date: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/local_setup.bash\n'}
+[17.131134] (vwalker_proxemics) StdoutLine: {'line': b'-- Up-to-date: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/local_setup.sh\n'}
+[17.131240] (vwalker_proxemics) StdoutLine: {'line': b'-- Up-to-date: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/local_setup.zsh\n'}
+[17.131342] (vwalker_proxemics) StdoutLine: {'line': b'-- Up-to-date: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/local_setup.dsv\n'}
+[17.131444] (vwalker_proxemics) StdoutLine: {'line': b'-- Installing: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/package.dsv\n'}
+[17.131546] (vwalker_proxemics) StdoutLine: {'line': b'-- Up-to-date: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/ament_index/resource_index/packages/vwalker_proxemics\n'}
+[17.131662] (vwalker_proxemics) StdoutLine: {'line': b'-- Up-to-date: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/cmake/vwalker_proxemicsConfig.cmake\n'}
+[17.131765] (vwalker_proxemics) StdoutLine: {'line': b'-- Up-to-date: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/cmake/vwalker_proxemicsConfig-version.cmake\n'}
+[17.131884] (vwalker_proxemics) StdoutLine: {'line': b'-- Up-to-date: /home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics/share/vwalker_proxemics/package.xml\n'}
+[17.133014] (vwalker_proxemics) CommandEnded: {'returncode': 0}
+[17.164856] (-) TimerEvent: {}
+[17.181906] (vwalker_proxemics) JobEnded: {'identifier': 'vwalker_proxemics', 'rc': 0}
+[17.183845] (-) EventReactorShutdown: {}

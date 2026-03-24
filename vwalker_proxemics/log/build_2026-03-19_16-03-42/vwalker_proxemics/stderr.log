@@ -1,0 +1,5 @@
+[0mCMake Error: The current CMakeCache.txt directory /home/hcs/Davi/Codes/vwalker_proxemics/build/vwalker_proxemics/CMakeCache.txt is different than the directory /home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics where CMakeCache.txt was created. This may result in binaries being created in the wrong place. If you are not sure, reedit the CMakeCache.txt[0m
+/bin/sh: 1: cd: can't cd to /home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics
+gmake[2]: *** [CMakeFiles/proxemics.dir/build.make:232: CMakeFiles/proxemics.dir/depend] Error 2
+gmake[1]: *** [CMakeFiles/Makefile2:136: CMakeFiles/proxemics.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

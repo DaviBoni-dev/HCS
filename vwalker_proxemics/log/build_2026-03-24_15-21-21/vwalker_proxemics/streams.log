@@ -1,0 +1,36 @@
+[0.020s] Invoking command in '/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics -- -j12 -l12
+[0.094s] [35m[1mConsolidate compiler generated dependencies of target proxemics[0m
+[0.129s] [ 50%] [32mBuilding CXX object CMakeFiles/proxemics.dir/src/proxemics_node.cpp.o[0m
+[4.434s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:[m[K In member function ‘[01m[Kvoid SubscriberNode::topic_callback(sensor_msgs::msg::LaserScan_<std::allocator<void> >::SharedPtr)[m[K’:
+[4.434s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:112:42:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double, std::allocator<double> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[4.434s]   112 |             for(int i = 0; [01;35m[Ki < this->ranges.size()[m[K; i++){
+[4.434s]       |                            [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~[m[K
+[4.435s] 
+[4.444s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:116:33:[m[K [01;31m[Kerror: [m[K‘[01m[Kdoubole[m[K’ was not declared in this scope; did you mean ‘[01m[Kdouble[m[K’?
+[4.445s]   116 |                              [01;31m[Kdoubole[m[K next_angle = 0.0;
+[4.445s]       |                              [01;31m[K^~~~~~~[m[K
+[4.445s]       |                              [32m[Kdouble[m[K
+[4.445s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:122:38:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double, std::allocator<double> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[4.446s]   122 |                         if([01;35m[Ki == this->ranges.size() - 1[m[K){
+[4.446s]       |                            [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[4.446s] 
+[4.456s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:124:49:[m[K [01;31m[Kerror: [m[K‘[01m[Knext_angle[m[K’ was not declared in this scope; did you mean ‘[01m[Knext_range[m[K’?
+[4.456s]   124 |                              [01;31m[Knext_angle[m[K = this->angles[0];
+[4.456s]       |                              [01;31m[K^~~~~~~~~~[m[K
+[4.457s]       |                              [32m[Knext_range[m[K
+[4.464s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:127:49:[m[K [01;31m[Kerror: [m[K‘[01m[Knext_angle[m[K’ was not declared in this scope; did you mean ‘[01m[Knext_range[m[K’?
+[4.464s]   127 |                              [01;31m[Knext_angle[m[K = this->angles[i + 1];
+[4.464s]       |                              [01;31m[K^~~~~~~~~~[m[K
+[4.464s]       |                              [32m[Knext_range[m[K
+[4.470s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:132:49:[m[K [01;31m[Kerror: [m[K‘[01m[Knext_angle[m[K’ was not declared in this scope; did you mean ‘[01m[Knext_range[m[K’?
+[4.470s]   132 |                              [01;31m[Knext_angle[m[K = angle; // Mesmo para o ângulo
+[4.470s]       |                              [01;31m[K^~~~~~~~~~[m[K
+[4.470s]       |                              [32m[Knext_range[m[K
+[4.475s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:135:111:[m[K [01;31m[Kerror: [m[K‘[01m[Knext_angle[m[K’ was not declared in this scope; did you mean ‘[01m[Knext_range[m[K’?
+[4.475s]   135 | ement) && this->angles[i] != [01;31m[Knext_angle[m[K - msg->angle_increment){ {
+[4.475s]       |                              [01;31m[K^~~~~~~~~~[m[K
+[4.475s]       |                              [32m[Knext_range[m[K
+[9.602s] gmake[2]: *** [CMakeFiles/proxemics.dir/build.make:76: CMakeFiles/proxemics.dir/src/proxemics_node.cpp.o] Error 1
+[9.603s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/proxemics.dir/all] Error 2
+[9.603s] gmake: *** [Makefile:146: all] Error 2
+[9.606s] Invoked command in '/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics -- -j12 -l12

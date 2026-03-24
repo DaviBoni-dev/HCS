@@ -1,0 +1,5 @@
+/**:
+    ros__parameters:
+        user/weight: 15.0
+        use_distance: false
+        max_distance: 0.8

@@ -1,0 +1,12 @@
+[0.018s] Invoking command in '/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics -- -j12 -l12
+[0.090s] [35m[1mConsolidate compiler generated dependencies of target proxemics[0m
+[0.114s] [ 50%] [32mBuilding CXX object CMakeFiles/proxemics.dir/src/proxemics_node.cpp.o[0m
+[6.442s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:[m[K In member function ‘[01m[Kvoid SubscriberNode::topic_callback(sensor_msgs::msg::LaserScan_<std::allocator<void> >::SharedPtr)[m[K’:
+[6.443s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:120:49:[m[K [01;31m[Kerror: [m[K‘[01m[Kyhis[m[K’ was not declared in this scope; did you mean ‘[01m[Kthis[m[K’?
+[6.443s]   120 |                              [01;31m[Kyhis[m[K->has_obstacle = 1.0; // Indica que há um obstáculo (vão) a ser evitado
+[6.443s]       |                              [01;31m[K^~~~[m[K
+[6.443s]       |                              [32m[Kthis[m[K
+[14.595s] gmake[2]: *** [CMakeFiles/proxemics.dir/build.make:76: CMakeFiles/proxemics.dir/src/proxemics_node.cpp.o] Error 1
+[14.595s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/proxemics.dir/all] Error 2
+[14.596s] gmake: *** [Makefile:146: all] Error 2
+[14.599s] Invoked command in '/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics -- -j12 -l12

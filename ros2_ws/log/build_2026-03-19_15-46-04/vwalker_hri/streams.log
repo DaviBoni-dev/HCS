@@ -1,0 +1,44 @@
+[0.021s] Invoking command in '/home/hcs/ros2_ws/build/vwalker_hri': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hcs/turtlebot3_ws/install/turtlebot3_teleop:/home/hcs/turtlebot3_ws/install/turtlebot3_navigation2:/home/hcs/turtlebot3_ws/install/turtlebot3_example:/home/hcs/turtlebot3_ws/install/turtlebot3_description:/home/hcs/turtlebot3_ws/install/turtlebot3_cartographer:/opt/ros/humble /usr/bin/cmake --build /home/hcs/ros2_ws/build/vwalker_hri -- -j12 -l12
+[0.077s] [35m[1mConsolidate compiler generated dependencies of target force_filter_node[0m
+[0.077s] [35m[1mConsolidate compiler generated dependencies of target superviser_node[0m
+[0.078s] [35m[1mConsolidate compiler generated dependencies of target virtual_trail_admittance_controller_node[0m
+[0.078s] [35m[1mConsolidate compiler generated dependencies of target admittance_controller_node[0m
+[0.078s] [35m[1mConsolidate compiler generated dependencies of target path_following[0m
+[0.097s] [100%] Built target path_following
+[0.098s] [100%] Built target virtual_trail_admittance_controller_node
+[0.098s] [100%] Built target admittance_controller_node
+[0.098s] [100%] Built target force_filter_node
+[0.098s] [100%] Built target superviser_node
+[0.131s] Invoked command in '/home/hcs/ros2_ws/build/vwalker_hri' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hcs/turtlebot3_ws/install/turtlebot3_teleop:/home/hcs/turtlebot3_ws/install/turtlebot3_navigation2:/home/hcs/turtlebot3_ws/install/turtlebot3_example:/home/hcs/turtlebot3_ws/install/turtlebot3_description:/home/hcs/turtlebot3_ws/install/turtlebot3_cartographer:/opt/ros/humble /usr/bin/cmake --build /home/hcs/ros2_ws/build/vwalker_hri -- -j12 -l12
+[0.144s] Invoking command in '/home/hcs/ros2_ws/build/vwalker_hri': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hcs/turtlebot3_ws/install/turtlebot3_teleop:/home/hcs/turtlebot3_ws/install/turtlebot3_navigation2:/home/hcs/turtlebot3_ws/install/turtlebot3_example:/home/hcs/turtlebot3_ws/install/turtlebot3_description:/home/hcs/turtlebot3_ws/install/turtlebot3_cartographer:/opt/ros/humble /usr/bin/cmake --install /home/hcs/ros2_ws/build/vwalker_hri
+[0.155s] -- Install configuration: ""
+[0.155s] -- Up-to-date: /home/hcs/ros2_ws/install/vwalker_hri/lib/vwalker_hri/force_filter_node
+[0.155s] -- Up-to-date: /home/hcs/ros2_ws/install/vwalker_hri/lib/vwalker_hri/admittance_controller_node
+[0.156s] -- Up-to-date: /home/hcs/ros2_ws/install/vwalker_hri/lib/vwalker_hri/superviser_node
+[0.157s] -- Up-to-date: /home/hcs/ros2_ws/install/vwalker_hri/lib/vwalker_hri/virtual_trail_admittance_controller_node
+[0.159s] -- Up-to-date: /home/hcs/ros2_ws/install/vwalker_hri/lib/vwalker_hri/path_following
+[0.160s] -- Up-to-date: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/launch
+[0.160s] -- Up-to-date: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/launch/virtual_trail_hri_launch.py
+[0.160s] -- Up-to-date: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/launch/hri_launch.py
+[0.160s] -- Up-to-date: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/launch/__pycache__
+[0.160s] -- Up-to-date: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/launch/__pycache__/hri.launch.cpython-310.pyc
+[0.160s] -- Up-to-date: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/param
+[0.161s] -- Up-to-date: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/param/admittance_controller_node.yaml
+[0.161s] -- Up-to-date: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/param/force_filter_node.yaml
+[0.161s] -- Up-to-date: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/param/superviser_node.yaml
+[0.161s] -- Up-to-date: /home/hcs/ros2_ws/install/vwalker_hri/share/ament_index/resource_index/package_run_dependencies/vwalker_hri
+[0.161s] -- Up-to-date: /home/hcs/ros2_ws/install/vwalker_hri/share/ament_index/resource_index/parent_prefix_path/vwalker_hri
+[0.161s] -- Up-to-date: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/environment/ament_prefix_path.sh
+[0.161s] -- Up-to-date: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/environment/ament_prefix_path.dsv
+[0.161s] -- Up-to-date: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/environment/path.sh
+[0.162s] -- Up-to-date: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/environment/path.dsv
+[0.162s] -- Up-to-date: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/local_setup.bash
+[0.162s] -- Up-to-date: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/local_setup.sh
+[0.162s] -- Up-to-date: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/local_setup.zsh
+[0.162s] -- Up-to-date: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/local_setup.dsv
+[0.162s] -- Installing: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/package.dsv
+[0.162s] -- Up-to-date: /home/hcs/ros2_ws/install/vwalker_hri/share/ament_index/resource_index/packages/vwalker_hri
+[0.162s] -- Up-to-date: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/cmake/vwalker_hriConfig.cmake
+[0.163s] -- Up-to-date: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/cmake/vwalker_hriConfig-version.cmake
+[0.163s] -- Up-to-date: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/package.xml
+[0.166s] Invoked command in '/home/hcs/ros2_ws/build/vwalker_hri' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hcs/turtlebot3_ws/install/turtlebot3_teleop:/home/hcs/turtlebot3_ws/install/turtlebot3_navigation2:/home/hcs/turtlebot3_ws/install/turtlebot3_example:/home/hcs/turtlebot3_ws/install/turtlebot3_description:/home/hcs/turtlebot3_ws/install/turtlebot3_cartographer:/opt/ros/humble /usr/bin/cmake --install /home/hcs/ros2_ws/build/vwalker_hri

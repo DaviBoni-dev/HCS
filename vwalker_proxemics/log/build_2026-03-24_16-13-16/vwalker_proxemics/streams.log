@@ -1,0 +1,294 @@
+[0.019s] Invoking command in '/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics -- -j12 -l12
+[0.109s] [35m[1mConsolidate compiler generated dependencies of target proxemics[0m
+[0.140s] [ 50%] [32mBuilding CXX object CMakeFiles/proxemics.dir/src/proxemics_node.cpp.o[0m
+[4.205s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:253:2:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K}[m[K’ at end of input
+[4.205s]   253 | }
+[4.206s]       |  [01;31m[K^[m[K
+[4.206s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:15:44:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K{[m[K’
+[4.206s]    15 | s SubscriberNode : public rclcpp::Node [01;36m[K{[m[K
+[4.207s]       |                                        [01;36m[K^[m[K
+[4.207s] 
+[4.207s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:[m[K In constructor ‘[01m[KSubscriberNode::SubscriberNode()[m[K’:
+[4.208s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:19:61:[m[K [01;31m[Kerror: [m[Kclass ‘[01m[KSubscriberNode[m[K’ does not have any field named ‘[01m[Ktheta_desejado[m[K’
+[4.208s]    19 | ) : Node("proxemics_node") , [01;31m[Ktheta_desejado[m[K(0.0), theta_obstaculo(0.0), theta_erro(0.0), dv(0.0) {
+[4.208s]       |                              [01;31m[K^~~~~~~~~~~~~~[m[K
+[4.209s] 
+[4.209s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:19:82:[m[K [01;31m[Kerror: [m[Kclass ‘[01m[KSubscriberNode[m[K’ does not have any field named ‘[01m[Ktheta_obstaculo[m[K’
+[4.209s]    19 | ode") , theta_desejado(0.0), [01;31m[Ktheta_obstaculo[m[K(0.0), theta_erro(0.0), dv(0.0) {
+[4.209s]       |                              [01;31m[K^~~~~~~~~~~~~~~[m[K
+[4.210s] 
+[4.210s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:19:104:[m[K [01;31m[Kerror: [m[Kclass ‘[01m[KSubscriberNode[m[K’ does not have any field named ‘[01m[Ktheta_erro[m[K’
+[4.210s]    19 | (0.0), theta_obstaculo(0.0), [01;31m[Ktheta_erro[m[K(0.0), dv(0.0) {
+[4.211s]       |                              [01;31m[K^~~~~~~~~~[m[K
+[4.211s] 
+[4.211s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:19:121:[m[K [01;31m[Kerror: [m[Kclass ‘[01m[KSubscriberNode[m[K’ does not have any field named ‘[01m[Kdv[m[K’
+[4.211s]    19 | staculo(0.0), theta_erro(0.0), [01;31m[Kdv[m[K(0.0) {
+[4.212s]       |                                [01;31m[K^~[m[K
+[4.212s] 
+[4.219s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:21:25:[m[K [01;31m[Kerror: [m[K‘[01m[Ksub_scan[m[K’ was not declared in this scope
+[4.219s]    21 |                         [01;31m[Ksub_scan[m[K = this->create_subscription<sensor_msgs::msg::LaserScan>(
+[4.219s]       |                         [01;31m[K^~~~~~~~[m[K
+[4.316s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:25:25:[m[K [01;31m[Kerror: [m[K‘[01m[Ksub_odom_[m[K’ was not declared in this scope
+[4.316s]    25 |                         [01;31m[Ksub_odom_[m[K = this->create_subscription<nav_msgs::msg::Odometry>(
+[4.316s]       |                         [01;31m[K^~~~~~~~~[m[K
+[4.390s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:28:25:[m[K [01;31m[Kerror: [m[K‘[01m[Kpub_resultado_[m[K’ was not declared in this scope
+[4.390s]    28 |                         [01;31m[Kpub_resultado_[m[K = this->create_publisher<geometry_msgs::msg::Vector3>("orientation_correction", 10);
+[4.390s]       |                         [01;31m[K^~~~~~~~~~~~~~[m[K
+[4.401s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:30:25:[m[K [01;31m[Kerror: [m[K‘[01m[Kpub_markers_[m[K’ was not declared in this scope
+[4.401s]    30 |                         [01;31m[Kpub_markers_[m[K = this->create_publisher<visualization_msgs::msg::Marker>("direction_marker", 10);
+[4.401s]       |                         [01;31m[K^~~~~~~~~~~~[m[K
+[4.409s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:32:25:[m[K [01;31m[Kerror: [m[K‘[01m[Ktimer_[m[K’ was not declared in this scope; did you mean ‘[01m[Ktimer_t[m[K’?
+[4.409s]    32 |                         [01;31m[Ktimer_[m[K = this->create_wall_timer(std::chrono::milliseconds(500), std::bind(&SubscriberNode::publish_data, this));
+[4.409s]       |                         [01;31m[K^~~~~~[m[K
+[4.410s]       |                         [32m[Ktimer_t[m[K
+[4.432s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:[m[K In member function ‘[01m[Kvoid SubscriberNode::odom_callback(nav_msgs::msg::Odometry_<std::allocator<void> >::SharedPtr)[m[K’:
+[4.433s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:42:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Kangulo_atual[m[K’
+[4.433s]    42 |                        this->[01;31m[Kangulo_atual[m[K = yaw;
+[4.433s]       |                              [01;31m[K^~~~~~~~~~~~[m[K
+[4.434s] 
+[4.437s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:[m[K In member function ‘[01m[Kvoid SubscriberNode::topic_callback(sensor_msgs::msg::LaserScan_<std::allocator<void> >::SharedPtr)[m[K’:
+[4.438s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:62:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Kangles[m[K’
+[4.438s]    62 |                        this->[01;31m[Kangles[m[K.clear();
+[4.438s]       |                              [01;31m[K^~~~~~[m[K
+[4.438s] 
+[4.439s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:63:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Kranges[m[K’
+[4.439s]    63 |                        this->[01;31m[Kranges[m[K.clear();
+[4.439s]       |                              [01;31m[K^~~~~~[m[K
+[4.439s] 
+[4.439s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:64:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Kdistance_errors[m[K’
+[4.440s]    64 |                        this->[01;31m[Kdistance_errors[m[K.clear();
+[4.440s]       |                              [01;31m[K^~~~~~~~~~~~~~~[m[K
+[4.440s] 
+[4.441s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:65:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Kalfas[m[K’
+[4.441s]    65 |                        this->[01;31m[Kalfas[m[K.clear();
+[4.441s]       |                              [01;31m[K^~~~~[m[K
+[4.441s] 
+[4.441s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:66:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Ktheta_desejado[m[K’
+[4.441s]    66 |                        this->[01;31m[Ktheta_desejado[m[K = 0.0;
+[4.441s]       |                              [01;31m[K^~~~~~~~~~~~~~[m[K
+[4.441s] 
+[4.441s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:67:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Ktheta_obstaculo[m[K’
+[4.441s]    67 |                        this->[01;31m[Ktheta_obstaculo[m[K = 0.0;
+[4.442s]       |                              [01;31m[K^~~~~~~~~~~~~~~[m[K
+[4.442s] 
+[4.442s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:68:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Khas_obstacle[m[K’
+[4.442s]    68 |                        this->[01;31m[Khas_obstacle[m[K = 0.0;
+[4.442s]       |                              [01;31m[K^~~~~~~~~~~~[m[K
+[4.442s] 
+[4.442s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:97:55:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Kangles[m[K’
+[4.442s]    97 |                        this->[01;31m[Kangles[m[K.push_back(angle);
+[4.442s]       |                              [01;31m[K^~~~~~[m[K
+[4.443s] 
+[4.443s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:98:55:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Kranges[m[K’
+[4.443s]    98 |                        this->[01;31m[Kranges[m[K.push_back(range);
+[4.443s]       |                              [01;31m[K^~~~~~[m[K
+[4.443s] 
+[4.443s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:99:55:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Kdistance_errors[m[K’
+[4.443s]    99 |                        this->[01;31m[Kdistance_errors[m[K.push_back(dist);
+[4.443s]       |                              [01;31m[K^~~~~~~~~~~~~~~[m[K
+[4.443s] 
+[4.444s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:100:55:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Kalfas[m[K’
+[4.444s]   100 |                        this->[01;31m[Kalfas[m[K.push_back(alfa);
+[4.444s]       |                              [01;31m[K^~~~~[m[K
+[4.444s] 
+[4.444s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:101:55:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Khas_obstacle[m[K’
+[4.444s]   101 |                        this->[01;31m[Khas_obstacle[m[K = 1.0;
+[4.444s]       |                              [01;31m[K^~~~~~~~~~~~[m[K
+[4.444s] 
+[4.444s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:107:52:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Kranges[m[K’
+[4.444s]   107 |   int tamanho_ranges = this->[01;31m[Kranges[m[K.size();
+[4.444s]       |                              [01;31m[K^~~~~~[m[K
+[4.444s] 
+[4.445s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:115:54:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Kangles[m[K’
+[4.445s]   115 |          double angle = this->[01;31m[Kangles[m[K[i];
+[4.445s]       |                               [01;31m[K^~~~~~[m[K
+[4.445s] 
+[4.445s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:116:59:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Kangles[m[K’
+[4.445s]   116 |    double next_angle = this->[01;31m[Kangles[m[K[i+1];
+[4.445s]       |                              [01;31m[K^~~~~~[m[K
+[4.445s] 
+[4.445s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:117:54:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Kranges[m[K’
+[4.445s]   117 |          double range = this->[01;31m[Kranges[m[K[i];
+[4.445s]       |                               [01;31m[K^~~~~~[m[K
+[4.446s] 
+[4.446s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:118:59:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Kranges[m[K’
+[4.446s]   118 |    double next_range = this->[01;31m[Kranges[m[K[i+1];
+[4.446s]       |                              [01;31m[K^~~~~~[m[K
+[4.446s] 
+[4.446s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:134:7:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Kangles[m[K’
+[4.446s]   134 | this->[01;31m[Kangles[m[K.insert(this->angles.end(), fake_angles.begin(), fake_angles.end());
+[4.446s]       |       [01;31m[K^~~~~~[m[K
+[4.446s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:134:27:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Kangles[m[K’
+[4.446s]   134 | this->angles.insert(this->[01;31m[Kangles[m[K.end(), fake_angles.begin(), fake_angles.end());
+[4.446s]       |                           [01;31m[K^~~~~~[m[K
+[4.447s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:135:7:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Kranges[m[K’
+[4.447s]   135 | this->[01;31m[Kranges[m[K.insert(this->ranges.end(), fake_ranges.begin(), fake_ranges.end());
+[4.447s]       |       [01;31m[K^~~~~~[m[K
+[4.447s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:135:27:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Kranges[m[K’
+[4.447s]   135 | this->ranges.insert(this->[01;31m[Kranges[m[K.end(), fake_ranges.begin(), fake_ranges.end());
+[4.447s]       |                           [01;31m[K^~~~~~[m[K
+[4.447s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:136:7:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Kdistance_errors[m[K’
+[4.447s]   136 | this->[01;31m[Kdistance_errors[m[K.insert(this->distance_errors.end(), fake_errors.begin(), fake_errors.end());
+[4.447s]       |       [01;31m[K^~~~~~~~~~~~~~~[m[K
+[4.447s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:136:36:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Kdistance_errors[m[K’
+[4.447s]   136 | distance_errors.insert(this->[01;31m[Kdistance_errors[m[K.end(), fake_errors.begin(), fake_errors.end());
+[4.448s]       |                              [01;31m[K^~~~~~~~~~~~~~~[m[K
+[4.448s] 
+[4.448s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:137:7:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Kalfas[m[K’
+[4.448s]   137 | this->[01;31m[Kalfas[m[K.insert(this->alfas.end(), fake_alfas.begin(), fake_alfas.end());
+[4.448s]       |       [01;31m[K^~~~~[m[K
+[4.448s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:137:26:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Kalfas[m[K’
+[4.448s]   137 | this->alfas.insert(this->[01;31m[Kalfas[m[K.end(), fake_alfas.begin(), fake_alfas.end());
+[4.448s]       |                          [01;31m[K^~~~~[m[K
+[4.449s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:141:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kangles[m[K’ was not declared in this scope
+[4.449s]   141 |                 if(![01;31m[Kangles[m[K.empty()){
+[4.449s]       |                     [01;31m[K^~~~~~[m[K
+[4.453s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:143:44:[m[K [01;31m[Kerror: [m[K‘[01m[Kalfas[m[K’ was not declared in this scope
+[4.453s]   143 |                   W_theta += [01;31m[Kalfas[m[K[j] * angles[j] * (distance_errors[j] / ranges[j]);
+[4.453s]       |                              [01;31m[K^~~~~[m[K
+[4.453s] 
+[4.461s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:143:68:[m[K [01;31m[Kerror: [m[K‘[01m[Kdistance_errors[m[K’ was not declared in this scope
+[4.461s]   143 | a += alfas[j] * angles[j] * ([01;31m[Kdistance_errors[m[K[j] / ranges[j]);
+[4.461s]       |                              [01;31m[K^~~~~~~~~~~~~~~[m[K
+[4.461s] 
+[4.466s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:143:89:[m[K [01;31m[Kerror: [m[K‘[01m[Kranges[m[K’ was not declared in this scope
+[4.466s]   143 | s[j] * (distance_errors[j] / [01;31m[Kranges[m[K[j]);
+[4.466s]       |                              [01;31m[K^~~~~~[m[K
+[4.467s] 
+[4.467s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:150:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Ktheta_obstaculo[m[K’
+[4.467s]   150 |                        this->[01;31m[Ktheta_obstaculo[m[K = 0.0;
+[4.467s]       |                              [01;31m[K^~~~~~~~~~~~~~~[m[K
+[4.467s] 
+[4.467s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:152:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Ktheta_obstaculo[m[K’
+[4.467s]   152 |                        this->[01;31m[Ktheta_obstaculo[m[K = W_theta / W_d;
+[4.467s]       |                              [01;31m[K^~~~~~~~~~~~~~~[m[K
+[4.468s] 
+[4.468s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:156:26:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Ktheta_obstaculo[m[K’
+[4.468s]   156 |                 if(this->[01;31m[Ktheta_obstaculo[m[K < 0){
+[4.468s]       |                          [01;31m[K^~~~~~~~~~~~~~~[m[K
+[4.468s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:157:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Ktheta_desejado[m[K’
+[4.468s]   157 |                        this->[01;31m[Ktheta_desejado[m[K = this->theta_obstaculo + (M_PI / 2.0);
+[4.468s]       |                              [01;31m[K^~~~~~~~~~~~~~[m[K
+[4.468s] 
+[4.468s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:157:54:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Ktheta_obstaculo[m[K’
+[4.468s]   157 | this->theta_desejado = this->[01;31m[Ktheta_obstaculo[m[K + (M_PI / 2.0);
+[4.469s]       |                              [01;31m[K^~~~~~~~~~~~~~~[m[K
+[4.469s] 
+[4.469s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:159:32:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Ktheta_obstaculo[m[K’
+[4.469s]   159 |               }else if(this->[01;31m[Ktheta_obstaculo[m[K > 0 ){
+[4.469s]       |                              [01;31m[K^~~~~~~~~~~~~~~[m[K
+[4.469s] 
+[4.469s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:160:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Ktheta_desejado[m[K’
+[4.469s]   160 |                        this->[01;31m[Ktheta_desejado[m[K = this->theta_obstaculo - (M_PI / 2.0);
+[4.469s]       |                              [01;31m[K^~~~~~~~~~~~~~[m[K
+[4.469s] 
+[4.470s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:160:54:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Ktheta_obstaculo[m[K’
+[4.470s]   160 | this->theta_desejado = this->[01;31m[Ktheta_obstaculo[m[K - (M_PI / 2.0);
+[4.470s]       |                              [01;31m[K^~~~~~~~~~~~~~~[m[K
+[4.470s] 
+[4.470s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:162:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Ktheta_desejado[m[K’
+[4.470s]   162 |                        this->[01;31m[Ktheta_desejado[m[K = M_PI / 2.0;
+[4.470s]       |                              [01;31m[K^~~~~~~~~~~~~~[m[K
+[4.470s] 
+[4.470s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:166:23:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Ktheta_erro[m[K’
+[4.470s]   166 |                 this->[01;31m[Ktheta_erro[m[K = this->theta_desejado - this->angulo_atual;
+[4.470s]       |                       [01;31m[K^~~~~~~~~~[m[K
+[4.471s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:166:42:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Ktheta_desejado[m[K’
+[4.471s]   166 |     this->theta_erro = this->[01;31m[Ktheta_desejado[m[K - this->angulo_atual;
+[4.471s]       |                              [01;31m[K^~~~~~~~~~~~~~[m[K
+[4.471s] 
+[4.472s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:166:65:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Kangulo_atual[m[K’
+[4.472s]   166 | this->theta_desejado - this->[01;31m[Kangulo_atual[m[K;
+[4.472s]       |                              [01;31m[K^~~~~~~~~~~~[m[K
+[4.472s] 
+[4.473s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:[m[K In member function ‘[01m[Kvoid SubscriberNode::publish_data()[m[K’:
+[4.473s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:174:35:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Khas_obstacle[m[K’
+[4.473s]   174 |            message.x = this->[01;31m[Khas_obstacle[m[K;
+[4.473s]       |                              [01;31m[K^~~~~~~~~~~~[m[K
+[4.473s] 
+[4.473s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:175:35:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Ktheta_desejado[m[K’
+[4.473s]   175 |            message.y = this->[01;31m[Ktheta_desejado[m[K;
+[4.474s]       |                              [01;31m[K^~~~~~~~~~~~~~[m[K
+[4.474s] 
+[4.474s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:176:35:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Ktheta_erro[m[K’
+[4.474s]   176 |            message.z = this->[01;31m[Ktheta_erro[m[K;
+[4.474s]       |                              [01;31m[K^~~~~~~~~~[m[K
+[4.474s] 
+[4.474s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[4.474s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[4.474s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[4.474s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[4.474s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[4.475s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[4.475s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[4.475s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[4.475s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[4.475s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[4.475s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[4.475s]                  from [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:1[m[K:
+[4.476s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:178:131:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Ktheta_desejado[m[K’
+[4.476s]   178 | %f, theta_erro: %f\n", this->[01;31m[Ktheta_desejado[m[K * 180.0 / M_PI, this->has_obstacle, this->theta_erro);
+[4.476s]       |                              [01;31m[K^~~~~~~~~~~~~~[m[K
+[4.476s] 
+[4.477s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:178:168:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Khas_obstacle[m[K’
+[4.477s]   178 | sejado * 180.0 / M_PI, this->[01;31m[Khas_obstacle[m[K, this->theta_erro);
+[4.477s]       |                              [01;31m[K^~~~~~~~~~~~[m[K
+[4.477s] 
+[4.478s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:178:188:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Ktheta_erro[m[K’
+[4.478s]   178 | I, this->has_obstacle, this->[01;31m[Ktheta_erro[m[K);
+[4.478s]       |                              [01;31m[K^~~~~~~~~~[m[K
+[4.478s] 
+[4.485s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:180:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kpub_resultado_[m[K’ was not declared in this scope
+[4.485s]   180 |                 [01;31m[Kpub_resultado_[m[K->publish(message);
+[4.485s]       |                 [01;31m[K^~~~~~~~~~~~~~[m[K
+[4.485s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:191:52:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Ktheta_desejado[m[K’
+[4.485s]   191 | se.orientation.z = sin(this->[01;31m[Ktheta_desejado[m[K / 2.0);
+[4.485s]       |                              [01;31m[K^~~~~~~~~~~~~~[m[K
+[4.486s] 
+[4.486s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:192:52:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Ktheta_desejado[m[K’
+[4.486s]   192 | se.orientation.w = cos(this->[01;31m[Ktheta_desejado[m[K / 2.0);
+[4.486s]       |                              [01;31m[K^~~~~~~~~~~~~~[m[K
+[4.486s] 
+[4.487s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:209:47:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Ktheta_obstaculo[m[K’
+[4.487s]   209 | se.orientation.z = sin(this->[01;31m[Ktheta_obstaculo[m[K / 2.0);
+[4.487s]       |                              [01;31m[K^~~~~~~~~~~~~~~[m[K
+[4.487s] 
+[4.488s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:210:47:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Ktheta_obstaculo[m[K’
+[4.488s]   210 | se.orientation.w = cos(this->[01;31m[Ktheta_obstaculo[m[K / 2.0);
+[4.488s]       |                              [01;31m[K^~~~~~~~~~~~~~~[m[K
+[4.488s] 
+[4.488s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:220:18:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass SubscriberNode[m[K’ has no member named ‘[01m[Khas_obstacle[m[K’
+[4.488s]   220 |         if(this->[01;31m[Khas_obstacle[m[K > 0){
+[4.488s]       |                  [01;31m[K^~~~~~~~~~~~[m[K
+[4.495s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:221:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kpub_markers_[m[K’ was not declared in this scope
+[4.495s]   221 |     [01;31m[Kpub_markers_[m[K->publish(marker_desejado);
+[4.496s]       |     [01;31m[K^~~~~~~~~~~~[m[K
+[4.501s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:226:16:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Ktheta_desejado[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[4.502s]   226 |         double [01;35m[Ktheta_desejado[m[K;
+[4.502s]       |                [01;35m[K^~~~~~~~~~~~~~[m[K
+[4.502s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:227:16:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Ktheta_obstaculo[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[4.503s]   227 |         double [01;35m[Ktheta_obstaculo[m[K;
+[4.503s]       |                [01;35m[K^~~~~~~~~~~~~~~[m[K
+[4.503s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:228:16:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Ktheta_erro[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[4.504s]   228 |         double [01;35m[Ktheta_erro[m[K;
+[4.504s]       |                [01;35m[K^~~~~~~~~~[m[K
+[4.504s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:229:16:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kdv[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[4.504s]   229 |         double [01;35m[Kdv[m[K;
+[4.505s]       |                [01;35m[K^~[m[K
+[4.505s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:230:16:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kangulo_atual[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[4.505s]   230 |         double [01;35m[Kangulo_atual[m[K;
+[4.506s]       |                [01;35m[K^~~~~~~~~~~~[m[K
+[4.506s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:231:16:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Khas_obstacle[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[4.506s]   231 |         double [01;35m[Khas_obstacle[m[K;
+[4.506s]       |                [01;35m[K^~~~~~~~~~~~[m[K
+[4.507s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:232:14:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kfake_wall[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[4.507s]   232 |         bool [01;35m[Kfake_wall[m[K;
+[4.507s]       |              [01;35m[K^~~~~~~~~[m[K
+[4.515s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:[m[K At global scope:
+[4.515s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:253:2:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id at end of input
+[4.516s]   253 | }
+[4.516s]       |  [01;31m[K^[m[K
+[9.104s] gmake[2]: *** [CMakeFiles/proxemics.dir/build.make:76: CMakeFiles/proxemics.dir/src/proxemics_node.cpp.o] Error 1
+[9.104s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/proxemics.dir/all] Error 2
+[9.104s] gmake: *** [Makefile:146: all] Error 2
+[9.107s] Invoked command in '/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics -- -j12 -l12

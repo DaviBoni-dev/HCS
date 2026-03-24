@@ -1,0 +1,38 @@
+[0.015s] Invoking command in '/home/hcs/ros2_ws/build/my_package': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/hcs/ros2_ws/src/my_package -DCMAKE_INSTALL_PREFIX=/home/hcs/ros2_ws/install/my_package
+[0.034s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.358s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.446s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.446s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/hcs/ros2_ws/src/my_package/include>
+[0.446s] -- Configured cppcheck exclude dirs and/or files: 
+[0.446s] -- Added test 'lint_cmake' to check CMake code style
+[0.448s] -- Added test 'uncrustify' to check C / C++ code style
+[0.448s] -- Configured uncrustify additional arguments: 
+[0.449s] -- Added test 'xmllint' to check XML markup files
+[0.451s] -- Configuring done
+[0.463s] -- Generating done
+[0.469s] -- Build files have been written to: /home/hcs/ros2_ws/build/my_package
+[0.473s] Invoked command in '/home/hcs/ros2_ws/build/my_package' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/hcs/ros2_ws/src/my_package -DCMAKE_INSTALL_PREFIX=/home/hcs/ros2_ws/install/my_package
+[0.478s] Invoking command in '/home/hcs/ros2_ws/build/my_package': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hcs/ros2_ws/build/my_package -- -j12 -l12
+[0.543s] [ 50%] [32mBuilding CXX object CMakeFiles/my_node.dir/src/my_node.cpp.o[0m
+[0.599s] [100%] [32m[1mLinking CXX executable my_node[0m
+[0.671s] [100%] Built target my_node
+[0.686s] Invoked command in '/home/hcs/ros2_ws/build/my_package' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hcs/ros2_ws/build/my_package -- -j12 -l12
+[0.709s] Invoking command in '/home/hcs/ros2_ws/build/my_package': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hcs/ros2_ws/build/my_package
+[0.719s] -- Install configuration: ""
+[0.719s] -- Installing: /home/hcs/ros2_ws/install/my_package/lib/my_package/my_node
+[0.720s] -- Installing: /home/hcs/ros2_ws/install/my_package/share/ament_index/resource_index/package_run_dependencies/my_package
+[0.720s] -- Installing: /home/hcs/ros2_ws/install/my_package/share/ament_index/resource_index/parent_prefix_path/my_package
+[0.720s] -- Installing: /home/hcs/ros2_ws/install/my_package/share/my_package/environment/ament_prefix_path.sh
+[0.720s] -- Installing: /home/hcs/ros2_ws/install/my_package/share/my_package/environment/ament_prefix_path.dsv
+[0.720s] -- Installing: /home/hcs/ros2_ws/install/my_package/share/my_package/environment/path.sh
+[0.721s] -- Installing: /home/hcs/ros2_ws/install/my_package/share/my_package/environment/path.dsv
+[0.721s] -- Installing: /home/hcs/ros2_ws/install/my_package/share/my_package/local_setup.bash
+[0.721s] -- Installing: /home/hcs/ros2_ws/install/my_package/share/my_package/local_setup.sh
+[0.721s] -- Installing: /home/hcs/ros2_ws/install/my_package/share/my_package/local_setup.zsh
+[0.721s] -- Installing: /home/hcs/ros2_ws/install/my_package/share/my_package/local_setup.dsv
+[0.722s] -- Installing: /home/hcs/ros2_ws/install/my_package/share/my_package/package.dsv
+[0.722s] -- Installing: /home/hcs/ros2_ws/install/my_package/share/ament_index/resource_index/packages/my_package
+[0.722s] -- Installing: /home/hcs/ros2_ws/install/my_package/share/my_package/cmake/my_packageConfig.cmake
+[0.722s] -- Installing: /home/hcs/ros2_ws/install/my_package/share/my_package/cmake/my_packageConfig-version.cmake
+[0.722s] -- Installing: /home/hcs/ros2_ws/install/my_package/share/my_package/package.xml
+[0.725s] Invoked command in '/home/hcs/ros2_ws/build/my_package' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hcs/ros2_ws/build/my_package

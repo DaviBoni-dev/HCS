@@ -1,0 +1,108 @@
+[0.041s] Invoking command in '/home/hcs/ros2_ws/build/vwalker_hri': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hcs/turtlebot3_ws/install/turtlebot3_teleop:/home/hcs/turtlebot3_ws/install/turtlebot3_navigation2:/home/hcs/turtlebot3_ws/install/turtlebot3_example:/home/hcs/turtlebot3_ws/install/turtlebot3_description:/home/hcs/turtlebot3_ws/install/turtlebot3_cartographer:/opt/ros/humble /usr/bin/cmake /home/hcs/ros2_ws/src/vwalker_hri -DCMAKE_INSTALL_PREFIX=/home/hcs/ros2_ws/install/vwalker_hri
+[0.263s] -- The C compiler identification is GNU 11.4.0
+[0.469s] -- The CXX compiler identification is GNU 11.4.0
+[0.494s] -- Detecting C compiler ABI info
+[0.720s] -- Detecting C compiler ABI info - done
+[0.760s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.760s] -- Detecting C compile features
+[0.769s] -- Detecting C compile features - done
+[0.776s] -- Detecting CXX compiler ABI info
+[1.044s] -- Detecting CXX compiler ABI info - done
+[1.071s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.075s] -- Detecting CXX compile features
+[1.076s] -- Detecting CXX compile features - done
+[1.086s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.520s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.851s] -- Found rclpy: 3.3.17 (/opt/ros/humble/share/rclpy/cmake)
+[1.860s] -- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)
+[2.102s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.131s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.181s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.255s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.353s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.604s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[2.624s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.953s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[3.011s] -- Found FastRTPS: /opt/ros/humble/include  
+[3.117s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[3.147s] -- Looking for pthread.h
+[3.286s] -- Looking for pthread.h - found
+[3.286s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[3.479s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[3.484s] -- Found Threads: TRUE  
+[3.670s] -- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)
+[3.757s] -- Found std_srvs: 4.9.0 (/opt/ros/humble/share/std_srvs/cmake)
+[3.789s] -- Found message_filters: 4.3.8 (/opt/ros/humble/share/message_filters/cmake)
+[3.817s] -- Found tf2_ros: 0.25.15 (/opt/ros/humble/share/tf2_ros/cmake)
+[4.202s] -- Found tf2_geometry_msgs: 0.25.15 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+[4.246s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[4.249s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[4.249s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[4.286s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[4.685s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[4.688s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/hcs/ros2_ws/src/vwalker_hri/include>
+[4.688s] -- Configured cppcheck exclude dirs and/or files: 
+[4.692s] -- Added test 'flake8' to check Python code syntax and style conventions
+[4.698s] -- Added test 'lint_cmake' to check CMake code style
+[4.703s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[4.712s] -- Added test 'uncrustify' to check C / C++ code style
+[4.713s] -- Configured uncrustify additional arguments: 
+[4.718s] -- Added test 'xmllint' to check XML markup files
+[4.726s] -- Configuring done
+[4.813s] -- Generating done
+[4.836s] -- Build files have been written to: /home/hcs/ros2_ws/build/vwalker_hri
+[4.852s] Invoked command in '/home/hcs/ros2_ws/build/vwalker_hri' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hcs/turtlebot3_ws/install/turtlebot3_teleop:/home/hcs/turtlebot3_ws/install/turtlebot3_navigation2:/home/hcs/turtlebot3_ws/install/turtlebot3_example:/home/hcs/turtlebot3_ws/install/turtlebot3_description:/home/hcs/turtlebot3_ws/install/turtlebot3_cartographer:/opt/ros/humble /usr/bin/cmake /home/hcs/ros2_ws/src/vwalker_hri -DCMAKE_INSTALL_PREFIX=/home/hcs/ros2_ws/install/vwalker_hri
+[4.853s] Invoking command in '/home/hcs/ros2_ws/build/vwalker_hri': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hcs/turtlebot3_ws/install/turtlebot3_teleop:/home/hcs/turtlebot3_ws/install/turtlebot3_navigation2:/home/hcs/turtlebot3_ws/install/turtlebot3_example:/home/hcs/turtlebot3_ws/install/turtlebot3_description:/home/hcs/turtlebot3_ws/install/turtlebot3_cartographer:/opt/ros/humble /usr/bin/cmake --build /home/hcs/ros2_ws/build/vwalker_hri -- -j12 -l12
+[4.962s] [ 10%] [32mBuilding CXX object CMakeFiles/force_filter_node.dir/src/force_filter_node.cpp.o[0m
+[4.967s] [ 20%] [32mBuilding CXX object CMakeFiles/admittance_controller_node.dir/src/admittance_controller_node.cpp.o[0m
+[4.977s] [ 30%] [32mBuilding CXX object CMakeFiles/superviser_node.dir/src/superviser_node.cpp.o[0m
+[4.981s] [ 40%] [32mBuilding CXX object CMakeFiles/virtual_trail_admittance_controller_node.dir/src/virtual_trail_admittance_controller_node.cpp.o[0m
+[4.995s] [ 50%] [32mBuilding CXX object CMakeFiles/path_following.dir/src/path_following.cpp.o[0m
+[33.187s] [ 60%] [32m[1mLinking CXX executable force_filter_node[0m
+[34.425s] [ 60%] Built target force_filter_node
+[37.030s] [ 70%] [32m[1mLinking CXX executable path_following[0m
+[37.917s] [ 70%] Built target path_following
+[41.876s] [ 80%] [32m[1mLinking CXX executable superviser_node[0m
+[42.785s] [ 80%] Built target superviser_node
+[45.174s] [ 90%] [32m[1mLinking CXX executable virtual_trail_admittance_controller_node[0m
+[45.827s] [100%] [32m[1mLinking CXX executable admittance_controller_node[0m
+[46.406s] [100%] Built target virtual_trail_admittance_controller_node
+[46.875s] [100%] Built target admittance_controller_node
+[46.890s] Invoked command in '/home/hcs/ros2_ws/build/vwalker_hri' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hcs/turtlebot3_ws/install/turtlebot3_teleop:/home/hcs/turtlebot3_ws/install/turtlebot3_navigation2:/home/hcs/turtlebot3_ws/install/turtlebot3_example:/home/hcs/turtlebot3_ws/install/turtlebot3_description:/home/hcs/turtlebot3_ws/install/turtlebot3_cartographer:/opt/ros/humble /usr/bin/cmake --build /home/hcs/ros2_ws/build/vwalker_hri -- -j12 -l12
+[46.893s] Invoking command in '/home/hcs/ros2_ws/build/vwalker_hri': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hcs/turtlebot3_ws/install/turtlebot3_teleop:/home/hcs/turtlebot3_ws/install/turtlebot3_navigation2:/home/hcs/turtlebot3_ws/install/turtlebot3_example:/home/hcs/turtlebot3_ws/install/turtlebot3_description:/home/hcs/turtlebot3_ws/install/turtlebot3_cartographer:/opt/ros/humble /usr/bin/cmake --install /home/hcs/ros2_ws/build/vwalker_hri
+[46.906s] -- Install configuration: ""
+[46.906s] -- Installing: /home/hcs/ros2_ws/install/vwalker_hri/lib/vwalker_hri/force_filter_node
+[46.913s] -- Set runtime path of "/home/hcs/ros2_ws/install/vwalker_hri/lib/vwalker_hri/force_filter_node" to ""
+[46.913s] -- Installing: /home/hcs/ros2_ws/install/vwalker_hri/lib/vwalker_hri/admittance_controller_node
+[46.923s] -- Set runtime path of "/home/hcs/ros2_ws/install/vwalker_hri/lib/vwalker_hri/admittance_controller_node" to ""
+[46.924s] -- Installing: /home/hcs/ros2_ws/install/vwalker_hri/lib/vwalker_hri/superviser_node
+[46.940s] -- Set runtime path of "/home/hcs/ros2_ws/install/vwalker_hri/lib/vwalker_hri/superviser_node" to ""
+[46.940s] -- Installing: /home/hcs/ros2_ws/install/vwalker_hri/lib/vwalker_hri/virtual_trail_admittance_controller_node
+[46.951s] -- Set runtime path of "/home/hcs/ros2_ws/install/vwalker_hri/lib/vwalker_hri/virtual_trail_admittance_controller_node" to ""
+[46.951s] -- Installing: /home/hcs/ros2_ws/install/vwalker_hri/lib/vwalker_hri/path_following
+[46.959s] -- Set runtime path of "/home/hcs/ros2_ws/install/vwalker_hri/lib/vwalker_hri/path_following" to ""
+[46.960s] -- Installing: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/launch
+[46.960s] -- Installing: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/launch/virtual_trail_hri_launch.py
+[46.960s] -- Installing: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/launch/hri_launch.py
+[46.960s] -- Installing: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/launch/__pycache__
+[46.961s] -- Installing: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/launch/__pycache__/hri.launch.cpython-310.pyc
+[46.961s] -- Installing: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/param
+[46.961s] -- Installing: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/param/admittance_controller_node.yaml
+[46.961s] -- Installing: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/param/force_filter_node.yaml
+[46.961s] -- Installing: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/param/superviser_node.yaml
+[46.961s] -- Installing: /home/hcs/ros2_ws/install/vwalker_hri/share/ament_index/resource_index/package_run_dependencies/vwalker_hri
+[46.961s] -- Installing: /home/hcs/ros2_ws/install/vwalker_hri/share/ament_index/resource_index/parent_prefix_path/vwalker_hri
+[46.961s] -- Installing: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/environment/ament_prefix_path.sh
+[46.961s] -- Installing: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/environment/ament_prefix_path.dsv
+[46.962s] -- Installing: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/environment/path.sh
+[46.962s] -- Installing: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/environment/path.dsv
+[46.962s] -- Installing: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/local_setup.bash
+[46.962s] -- Installing: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/local_setup.sh
+[46.962s] -- Installing: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/local_setup.zsh
+[46.962s] -- Installing: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/local_setup.dsv
+[46.963s] -- Installing: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/package.dsv
+[46.963s] -- Installing: /home/hcs/ros2_ws/install/vwalker_hri/share/ament_index/resource_index/packages/vwalker_hri
+[46.963s] -- Installing: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/cmake/vwalker_hriConfig.cmake
+[46.963s] -- Installing: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/cmake/vwalker_hriConfig-version.cmake
+[46.963s] -- Installing: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/package.xml
+[46.968s] Invoked command in '/home/hcs/ros2_ws/build/vwalker_hri' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hcs/turtlebot3_ws/install/turtlebot3_teleop:/home/hcs/turtlebot3_ws/install/turtlebot3_navigation2:/home/hcs/turtlebot3_ws/install/turtlebot3_example:/home/hcs/turtlebot3_ws/install/turtlebot3_description:/home/hcs/turtlebot3_ws/install/turtlebot3_cartographer:/opt/ros/humble /usr/bin/cmake --install /home/hcs/ros2_ws/build/vwalker_hri

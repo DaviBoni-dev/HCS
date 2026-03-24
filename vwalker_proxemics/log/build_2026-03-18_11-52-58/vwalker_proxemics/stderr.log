@@ -1,0 +1,10 @@
+[01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:[m[K In constructor ‘[01m[KSubscriberNode::SubscriberNode()[m[K’:
+[01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:206:16:[m[K [01;35m[Kwarning: [m[K‘[01m[KSubscriberNode::theta_obstaculo[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+  206 |         double [01;35m[Ktheta_obstaculo[m[K;
+      |                [01;35m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:205:16:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kdouble SubscriberNode::theta_erro[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+  205 |         double [01;35m[Ktheta_erro[m[K;
+      |                [01;35m[K^~~~~~~~~~[m[K
+[01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:22:17:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   22 |                 [01;35m[KSubscriberNode[m[K() : Node("proxemics_node") , theta_desejado(0.0), theta_obstaculo(0.0), theta_erro(0.0) {
+      |                 [01;35m[K^~~~~~~~~~~~~~[m[K

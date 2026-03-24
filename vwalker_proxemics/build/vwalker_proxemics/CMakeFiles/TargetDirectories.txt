@@ -1,0 +1,10 @@
+/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics/CMakeFiles/uninstall.dir
+/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics/CMakeFiles/vwalker_proxemics_uninstall.dir
+/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics/CMakeFiles/proxemics.dir
+/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics/CMakeFiles/test.dir
+/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics/CMakeFiles/edit_cache.dir
+/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics/CMakeFiles/rebuild_cache.dir
+/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics/CMakeFiles/list_install_components.dir
+/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics/CMakeFiles/install.dir
+/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics/CMakeFiles/install/local.dir
+/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics/CMakeFiles/install/strip.dir

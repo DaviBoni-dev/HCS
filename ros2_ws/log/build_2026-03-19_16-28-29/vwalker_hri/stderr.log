@@ -1,0 +1,97 @@
+[01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:73:38:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat32[m[K’ is not a member of ‘[01m[Kstd_msgs::msg[m[K’
+   73 |     rclcpp::Publisher<std_msgs::msg::[01;31m[KFloat32[m[K>::SharedPtr dv_Pub;
+      |                                      [01;31m[K^~~~~~~[m[K
+[01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:73:45:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   73 |     rclcpp::Publisher<std_msgs::msg::Float32[01;31m[K>[m[K::SharedPtr dv_Pub;
+      |                                             [01;31m[K^[m[K
+[01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:73:48:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+   73 |     rclcpp::Publisher<std_msgs::msg::Float32>::[01;31m[KSharedPtr[m[K dv_Pub;
+      |                                                [01;31m[K^~~~~~~~~[m[K
+      |                                                         [32m[K;[m[K
+[01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:73:58:[m[K [01;31m[Kerror: [m[K‘[01m[Kdv_Pub[m[K’ does not name a type
+   73 |     rclcpp::Publisher<std_msgs::msg::Float32>::SharedPtr [01;31m[Kdv_Pub[m[K;
+      |                                                          [01;31m[K^~~~~~[m[K
+[01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:74:38:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat32[m[K’ is not a member of ‘[01m[Kstd_msgs::msg[m[K’
+   74 |     rclcpp::Publisher<std_msgs::msg::[01;31m[KFloat32[m[K>::SharedPtr dw_Pub;
+      |                                      [01;31m[K^~~~~~~[m[K
+[01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:74:45:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   74 |     rclcpp::Publisher<std_msgs::msg::Float32[01;31m[K>[m[K::SharedPtr dw_Pub;
+      |                                             [01;31m[K^[m[K
+[01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:74:48:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+   74 |     rclcpp::Publisher<std_msgs::msg::Float32>::[01;31m[KSharedPtr[m[K dw_Pub;
+      |                                                [01;31m[K^~~~~~~~~[m[K
+      |                                                         [32m[K;[m[K
+[01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:74:48:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kint ParamGenerators::SharedPtr[m[K’
+[01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:73:48:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Kint ParamGenerators::SharedPtr[m[K’
+   73 |     rclcpp::Publisher<std_msgs::msg::Float32>::[01;36m[KSharedPtr[m[K dv_Pub;
+      |                                                [01;36m[K^~~~~~~~~[m[K
+[01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:74:58:[m[K [01;31m[Kerror: [m[K‘[01m[Kdw_Pub[m[K’ does not name a type
+   74 |     rclcpp::Publisher<std_msgs::msg::Float32>::SharedPtr [01;31m[Kdw_Pub[m[K;
+      |                                                          [01;31m[K^~~~~~[m[K
+[01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:[m[K In constructor ‘[01m[KParamGenerators::ParamGenerators()[m[K’:
+[01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:19:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kdv_Pub[m[K’ was not declared in this scope
+   19 |         [01;31m[Kdv_Pub[m[K = this->create_publisher<std_msgs::msg::Float32>(
+      |         [01;31m[K^~~~~~[m[K
+[01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:19:56:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat32[m[K’ is not a member of ‘[01m[Kstd_msgs::msg[m[K’
+   19 |         dv_Pub = this->create_publisher<std_msgs::msg::[01;31m[KFloat32[m[K>(
+      |                                                        [01;31m[K^~~~~~~[m[K
+[01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:19:64:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KParamGenerators::create_publisher<<expression error> >(const char [35], int)[m[K’
+   19 |         dv_Pub = [01;31m[Kthis->create_publisher<std_msgs::msg::Float32>([m[K
+      |                  [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+   20 | [01;31m[K      "admittance_modulator/dv_admittance", 100)[m[K;
+      |       [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K                
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:1321[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_impl.hpp:73:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MessageT, class AllocatorT, class PublisherT> std::shared_ptr<PublisherT> rclcpp::Node::create_publisher(const string&, const rclcpp::QoS&, const rclcpp::PublisherOptionsWithAllocator<AllocatorT>&)[m[K’
+   73 | [01;36m[KNode[m[K::create_publisher(
+      | [01;36m[K^~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_impl.hpp:73:1:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:19:64:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   19 |         dv_Pub = [01;31m[Kthis->create_publisher<std_msgs::msg::Float32>([m[K
+      |                  [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+   20 | [01;31m[K      "admittance_modulator/dv_admittance", 100)[m[K;
+      |       [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K                
+[01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:22:7:[m[K [01;31m[Kerror: [m[K‘[01m[Kdw_Pub[m[K’ was not declared in this scope
+   22 |       [01;31m[Kdw_Pub[m[K = this->create_publisher<std_msgs::msg::Float32>(
+      |       [01;31m[K^~~~~~[m[K
+[01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:22:54:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat32[m[K’ is not a member of ‘[01m[Kstd_msgs::msg[m[K’
+   22 |       dw_Pub = this->create_publisher<std_msgs::msg::[01;31m[KFloat32[m[K>(
+      |                                                      [01;31m[K^~~~~~~[m[K
+[01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:22:62:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KParamGenerators::create_publisher<<expression error> >(const char [35], int)[m[K’
+   22 |       dw_Pub = [01;31m[Kthis->create_publisher<std_msgs::msg::Float32>([m[K
+      |                [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+   23 | [01;31m[K      "admittance_modulator/dw_admittance", 100)[m[K;
+      |       [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K              
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:1321[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_impl.hpp:73:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MessageT, class AllocatorT, class PublisherT> std::shared_ptr<PublisherT> rclcpp::Node::create_publisher(const string&, const rclcpp::QoS&, const rclcpp::PublisherOptionsWithAllocator<AllocatorT>&)[m[K’
+   73 | [01;36m[KNode[m[K::create_publisher(
+      | [01;36m[K^~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_impl.hpp:73:1:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:22:62:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   22 |       dw_Pub = [01;31m[Kthis->create_publisher<std_msgs::msg::Float32>([m[K
+      |                [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+   23 | [01;31m[K      "admittance_modulator/dw_admittance", 100)[m[K;
+      |       [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K              
+[01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:[m[K In member function ‘[01m[Kvoid ParamGenerators::timer_callback()[m[K’:
+[01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:55:42:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat32[m[K’ is not a member of ‘[01m[Kstd_msgs::msg[m[K’
+   55 |         auto message_dv = std_msgs::msg::[01;31m[KFloat32[m[K();
+      |                                          [01;31m[K^~~~~~~[m[K
+[01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:57:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kdv_Pub[m[K’ was not declared in this scope
+   57 |         [01;31m[Kdv_Pub[m[K->publish(message_dv);
+      |         [01;31m[K^~~~~~[m[K
+[01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:59:42:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat32[m[K’ is not a member of ‘[01m[Kstd_msgs::msg[m[K’
+   59 |         auto message_dw = std_msgs::msg::[01;31m[KFloat32[m[K();
+      |                                          [01;31m[K^~~~~~~[m[K
+[01m[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:61:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kdw_Pub[m[K’ was not declared in this scope
+   61 |         [01;31m[Kdw_Pub[m[K->publish(message_dw);
+      |         [01;31m[K^~~~~~[m[K
+gmake[2]: *** [CMakeFiles/param_generator.dir/build.make:76: CMakeFiles/param_generator.dir/src/dv_dw_generators.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:225: CMakeFiles/param_generator.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

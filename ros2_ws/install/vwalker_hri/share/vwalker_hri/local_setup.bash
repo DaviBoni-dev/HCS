@@ -1,0 +1,1 @@
+/home/hcs/ros2_ws/build/vwalker_hri/ament_cmake_environment_hooks/local_setup.bash

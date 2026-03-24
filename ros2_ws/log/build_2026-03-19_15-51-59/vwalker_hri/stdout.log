@@ -1,0 +1,7 @@
+[35m[1mConsolidate compiler generated dependencies of target param_generator[0m
+[ 50%] Built target force_filter_node
+[ 50%] Built target virtual_trail_admittance_controller_node
+[ 50%] Built target superviser_node
+[ 66%] Built target admittance_controller_node
+[ 75%] [32mBuilding CXX object CMakeFiles/param_generator.dir/src/dv_dw_generators.cpp.o[0m
+[ 91%] Built target path_following

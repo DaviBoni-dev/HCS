@@ -1,0 +1,4 @@
+[31mCMake Error at CMakeLists.txt:22 (install):
+  install TARGETS given target "talker" which does not exist.
+
+[0m

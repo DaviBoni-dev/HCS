@@ -1,0 +1,423 @@
+[0.000000] (-) TimerEvent: {}
+[0.001161] (-) JobUnselected: {'identifier': 'cpp_pubsub'}
+[0.002545] (-) JobUnselected: {'identifier': 'my_package'}
+[0.002592] (-) JobUnselected: {'identifier': 'turtlesim'}
+[0.002728] (vwalker_hri) JobQueued: {'identifier': 'vwalker_hri', 'dependencies': OrderedDict()}
+[0.002859] (vwalker_hri) JobStarted: {'identifier': 'vwalker_hri'}
+[0.028436] (vwalker_hri) JobProgress: {'identifier': 'vwalker_hri', 'progress': 'cmake'}
+[0.030308] (vwalker_hri) JobProgress: {'identifier': 'vwalker_hri', 'progress': 'build'}
+[0.032415] (vwalker_hri) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/hcs/ros2_ws/build/vwalker_hri', '--', '-j12', '-l12'], 'cwd': '/home/hcs/ros2_ws/build/vwalker_hri', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'hcs'), ('LC_TIME', 'pt_BR.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/hcs/ros2_ws/install/turtlesim/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/hcs'), ('OLDPWD', '/home/hcs'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'pt_BR.UTF-8'), ('MANAGERPID', '1836'), ('LC_CTYPE', 'pt_BR.UTF-8'), ('SYSTEMD_EXEC_PID', '2311'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '2852'), ('_colcon_cd_root', '/opt/ros/humble/'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/hcs/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hcs'), ('JOURNAL_STREAM', '8:17912'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'hcs'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', ':/opt/ros/humble/share/turtlebot3_gazebo/models'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/lib/dotnet/dotnet:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/hcs/.dotnet/tools'), ('SESSION_MANAGER', 'local/hcs-MacPro1:@/tmp/.ICE-unix/1997,unix/hcs-MacPro1:/tmp/.ICE-unix/1997'), ('INVOCATION_ID', '8c4c031ba6f343c28e47fac889fdd7a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'pt_BR.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('DOTNET_BUNDLE_EXTRACT_BASE_DIR', '/home/hcs/.cache/dotnet_bundle_extract'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'pt_BR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.H8ZDM3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/hcs/ros2_ws/install/vwalker_hri:/home/hcs/ros2_ws/install/turtlesim:/home/hcs/ros2_ws/install/my_package:/home/hcs/ros2_ws/install/cpp_pubsub:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'pt_BR.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:80eb2eac-c16f-48e9-9a68-20a3be3faf9d'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'pt_BR.UTF-8'), ('LC_IDENTIFICATION', 'pt_BR.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/hcs/ros2_ws/build/vwalker_hri'), ('TURTLEBOT3_MODEL', 'burger'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/hcs/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'pt_BR.UTF-8'), ('LC_PAPER', 'pt_BR.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/hcs/ros2_ws/install/vwalker_hri:/home/hcs/ros2_ws/install/turtlesim:/home/hcs/ros2_ws/install/my_package:/home/hcs/ros2_ws/install/cpp_pubsub:/opt/ros/humble')]), 'shell': False}
+[0.099355] (-) TimerEvent: {}
+[0.157078] (vwalker_hri) StdoutLine: {'line': b'[ 16%] Built target superviser_node\n'}
+[0.157419] (vwalker_hri) StdoutLine: {'line': b'[ 33%] Built target force_filter_node\n'}
+[0.157630] (vwalker_hri) StdoutLine: {'line': b'[ 58%] Built target admittance_controller_node\n'}
+[0.157922] (vwalker_hri) StdoutLine: {'line': b'[ 66%] Built target virtual_trail_admittance_controller_node\n'}
+[0.158547] (vwalker_hri) StdoutLine: {'line': b'[ 83%] Built target path_following\n'}
+[0.161642] (vwalker_hri) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding CXX object CMakeFiles/param_generator.dir/src/dv_dw_generators.cpp.o\x1b[0m\n'}
+[0.199462] (-) TimerEvent: {}
+[0.300039] (-) TimerEvent: {}
+[0.400781] (-) TimerEvent: {}
+[0.501429] (-) TimerEvent: {}
+[0.602156] (-) TimerEvent: {}
+[0.702682] (-) TimerEvent: {}
+[0.803248] (-) TimerEvent: {}
+[0.903810] (-) TimerEvent: {}
+[1.004162] (-) TimerEvent: {}
+[1.104840] (-) TimerEvent: {}
+[1.205525] (-) TimerEvent: {}
+[1.306174] (-) TimerEvent: {}
+[1.406724] (-) TimerEvent: {}
+[1.507388] (-) TimerEvent: {}
+[1.607987] (-) TimerEvent: {}
+[1.708437] (-) TimerEvent: {}
+[1.809081] (-) TimerEvent: {}
+[1.909743] (-) TimerEvent: {}
+[2.010420] (-) TimerEvent: {}
+[2.111053] (-) TimerEvent: {}
+[2.211715] (-) TimerEvent: {}
+[2.312461] (-) TimerEvent: {}
+[2.413100] (-) TimerEvent: {}
+[2.513719] (-) TimerEvent: {}
+[2.614396] (-) TimerEvent: {}
+[2.715186] (-) TimerEvent: {}
+[2.815850] (-) TimerEvent: {}
+[2.916481] (-) TimerEvent: {}
+[3.017006] (-) TimerEvent: {}
+[3.117646] (-) TimerEvent: {}
+[3.218300] (-) TimerEvent: {}
+[3.318962] (-) TimerEvent: {}
+[3.419617] (-) TimerEvent: {}
+[3.520304] (-) TimerEvent: {}
+[3.620975] (-) TimerEvent: {}
+[3.721614] (-) TimerEvent: {}
+[3.822275] (-) TimerEvent: {}
+[3.922919] (-) TimerEvent: {}
+[4.023465] (-) TimerEvent: {}
+[4.123982] (-) TimerEvent: {}
+[4.224637] (-) TimerEvent: {}
+[4.325315] (-) TimerEvent: {}
+[4.425985] (-) TimerEvent: {}
+[4.526625] (-) TimerEvent: {}
+[4.627296] (-) TimerEvent: {}
+[4.727858] (-) TimerEvent: {}
+[4.828293] (-) TimerEvent: {}
+[4.928968] (-) TimerEvent: {}
+[5.029630] (-) TimerEvent: {}
+[5.130335] (-) TimerEvent: {}
+[5.231010] (-) TimerEvent: {}
+[5.331738] (-) TimerEvent: {}
+[5.432429] (-) TimerEvent: {}
+[5.533025] (-) TimerEvent: {}
+[5.633628] (-) TimerEvent: {}
+[5.734184] (-) TimerEvent: {}
+[5.834617] (-) TimerEvent: {}
+[5.935305] (-) TimerEvent: {}
+[6.035986] (-) TimerEvent: {}
+[6.136615] (-) TimerEvent: {}
+[6.237225] (-) TimerEvent: {}
+[6.337734] (-) TimerEvent: {}
+[6.438362] (-) TimerEvent: {}
+[6.539017] (-) TimerEvent: {}
+[6.639642] (-) TimerEvent: {}
+[6.740307] (-) TimerEvent: {}
+[6.840964] (-) TimerEvent: {}
+[6.941593] (-) TimerEvent: {}
+[7.042248] (-) TimerEvent: {}
+[7.142878] (-) TimerEvent: {}
+[7.243540] (-) TimerEvent: {}
+[7.344194] (-) TimerEvent: {}
+[7.444833] (-) TimerEvent: {}
+[7.545492] (-) TimerEvent: {}
+[7.646060] (-) TimerEvent: {}
+[7.746418] (-) TimerEvent: {}
+[7.846833] (-) TimerEvent: {}
+[7.947490] (-) TimerEvent: {}
+[8.048154] (-) TimerEvent: {}
+[8.148792] (-) TimerEvent: {}
+[8.249462] (-) TimerEvent: {}
+[8.350066] (-) TimerEvent: {}
+[8.450544] (-) TimerEvent: {}
+[8.551192] (-) TimerEvent: {}
+[8.651732] (-) TimerEvent: {}
+[8.752385] (-) TimerEvent: {}
+[8.852904] (-) TimerEvent: {}
+[8.953397] (-) TimerEvent: {}
+[9.054035] (-) TimerEvent: {}
+[9.154669] (-) TimerEvent: {}
+[9.255342] (-) TimerEvent: {}
+[9.356034] (-) TimerEvent: {}
+[9.456774] (-) TimerEvent: {}
+[9.557488] (-) TimerEvent: {}
+[9.658269] (-) TimerEvent: {}
+[9.758929] (-) TimerEvent: {}
+[9.859563] (-) TimerEvent: {}
+[9.960229] (-) TimerEvent: {}
+[10.060866] (-) TimerEvent: {}
+[10.161552] (-) TimerEvent: {}
+[10.262219] (-) TimerEvent: {}
+[10.362855] (-) TimerEvent: {}
+[10.463432] (-) TimerEvent: {}
+[10.563853] (-) TimerEvent: {}
+[10.664514] (-) TimerEvent: {}
+[10.765173] (-) TimerEvent: {}
+[10.865825] (-) TimerEvent: {}
+[10.966445] (-) TimerEvent: {}
+[11.066976] (-) TimerEvent: {}
+[11.167606] (-) TimerEvent: {}
+[11.268274] (-) TimerEvent: {}
+[11.368904] (-) TimerEvent: {}
+[11.469407] (-) TimerEvent: {}
+[11.570774] (-) TimerEvent: {}
+[11.671434] (-) TimerEvent: {}
+[11.772061] (-) TimerEvent: {}
+[11.872647] (-) TimerEvent: {}
+[11.973277] (-) TimerEvent: {}
+[12.073814] (-) TimerEvent: {}
+[12.174490] (-) TimerEvent: {}
+[12.275164] (-) TimerEvent: {}
+[12.375807] (-) TimerEvent: {}
+[12.476463] (-) TimerEvent: {}
+[12.577137] (-) TimerEvent: {}
+[12.677781] (-) TimerEvent: {}
+[12.778552] (-) TimerEvent: {}
+[12.879298] (-) TimerEvent: {}
+[12.980114] (-) TimerEvent: {}
+[13.080753] (-) TimerEvent: {}
+[13.181402] (-) TimerEvent: {}
+[13.282168] (-) TimerEvent: {}
+[13.382812] (-) TimerEvent: {}
+[13.483482] (-) TimerEvent: {}
+[13.584153] (-) TimerEvent: {}
+[13.684911] (-) TimerEvent: {}
+[13.785556] (-) TimerEvent: {}
+[13.886215] (-) TimerEvent: {}
+[13.986860] (-) TimerEvent: {}
+[14.087470] (-) TimerEvent: {}
+[14.187857] (-) TimerEvent: {}
+[14.288328] (-) TimerEvent: {}
+[14.388999] (-) TimerEvent: {}
+[14.489641] (-) TimerEvent: {}
+[14.590320] (-) TimerEvent: {}
+[14.690980] (-) TimerEvent: {}
+[14.791624] (-) TimerEvent: {}
+[14.892300] (-) TimerEvent: {}
+[14.992969] (-) TimerEvent: {}
+[15.093608] (-) TimerEvent: {}
+[15.194284] (-) TimerEvent: {}
+[15.294970] (-) TimerEvent: {}
+[15.395778] (-) TimerEvent: {}
+[15.496494] (-) TimerEvent: {}
+[15.597206] (-) TimerEvent: {}
+[15.697945] (-) TimerEvent: {}
+[15.798614] (-) TimerEvent: {}
+[15.899292] (-) TimerEvent: {}
+[15.999935] (-) TimerEvent: {}
+[16.100566] (-) TimerEvent: {}
+[16.202024] (-) TimerEvent: {}
+[16.302696] (-) TimerEvent: {}
+[16.403226] (-) TimerEvent: {}
+[16.503665] (-) TimerEvent: {}
+[16.604325] (-) TimerEvent: {}
+[16.704998] (-) TimerEvent: {}
+[16.805563] (-) TimerEvent: {}
+[16.905953] (-) TimerEvent: {}
+[17.006382] (-) TimerEvent: {}
+[17.106864] (-) TimerEvent: {}
+[17.207528] (-) TimerEvent: {}
+[17.308211] (-) TimerEvent: {}
+[17.408938] (-) TimerEvent: {}
+[17.509632] (-) TimerEvent: {}
+[17.610297] (-) TimerEvent: {}
+[17.710980] (-) TimerEvent: {}
+[17.811680] (-) TimerEvent: {}
+[17.912385] (-) TimerEvent: {}
+[18.012859] (-) TimerEvent: {}
+[18.113550] (-) TimerEvent: {}
+[18.214290] (-) TimerEvent: {}
+[18.314813] (-) TimerEvent: {}
+[18.415307] (-) TimerEvent: {}
+[18.515967] (-) TimerEvent: {}
+[18.616603] (-) TimerEvent: {}
+[18.717264] (-) TimerEvent: {}
+[18.818020] (-) TimerEvent: {}
+[18.918624] (-) TimerEvent: {}
+[19.019221] (-) TimerEvent: {}
+[19.119872] (-) TimerEvent: {}
+[19.220552] (-) TimerEvent: {}
+[19.321259] (-) TimerEvent: {}
+[19.421971] (-) TimerEvent: {}
+[19.522614] (-) TimerEvent: {}
+[19.623307] (-) TimerEvent: {}
+[19.723993] (-) TimerEvent: {}
+[19.824634] (-) TimerEvent: {}
+[19.925341] (-) TimerEvent: {}
+[20.026044] (-) TimerEvent: {}
+[20.126685] (-) TimerEvent: {}
+[20.227367] (-) TimerEvent: {}
+[20.328024] (-) TimerEvent: {}
+[20.428644] (-) TimerEvent: {}
+[20.529319] (-) TimerEvent: {}
+[20.629958] (-) TimerEvent: {}
+[20.730570] (-) TimerEvent: {}
+[20.831211] (-) TimerEvent: {}
+[20.931823] (-) TimerEvent: {}
+[21.032470] (-) TimerEvent: {}
+[21.133083] (-) TimerEvent: {}
+[21.233701] (-) TimerEvent: {}
+[21.334376] (-) TimerEvent: {}
+[21.435028] (-) TimerEvent: {}
+[21.535645] (-) TimerEvent: {}
+[21.636323] (-) TimerEvent: {}
+[21.736980] (-) TimerEvent: {}
+[21.837602] (-) TimerEvent: {}
+[21.938266] (-) TimerEvent: {}
+[22.038875] (-) TimerEvent: {}
+[22.139534] (-) TimerEvent: {}
+[22.240212] (-) TimerEvent: {}
+[22.340830] (-) TimerEvent: {}
+[22.441505] (-) TimerEvent: {}
+[22.542161] (-) TimerEvent: {}
+[22.642784] (-) TimerEvent: {}
+[22.743468] (-) TimerEvent: {}
+[22.844116] (-) TimerEvent: {}
+[22.944733] (-) TimerEvent: {}
+[23.045409] (-) TimerEvent: {}
+[23.146035] (-) TimerEvent: {}
+[23.246713] (-) TimerEvent: {}
+[23.347369] (-) TimerEvent: {}
+[23.448013] (-) TimerEvent: {}
+[23.548638] (-) TimerEvent: {}
+[23.649283] (-) TimerEvent: {}
+[23.749926] (-) TimerEvent: {}
+[23.850553] (-) TimerEvent: {}
+[23.951215] (-) TimerEvent: {}
+[24.051822] (-) TimerEvent: {}
+[24.152479] (-) TimerEvent: {}
+[24.253118] (-) TimerEvent: {}
+[24.353734] (-) TimerEvent: {}
+[24.454417] (-) TimerEvent: {}
+[24.555033] (-) TimerEvent: {}
+[24.655652] (-) TimerEvent: {}
+[24.756316] (-) TimerEvent: {}
+[24.856968] (-) TimerEvent: {}
+[24.957586] (-) TimerEvent: {}
+[25.058236] (-) TimerEvent: {}
+[25.158969] (-) TimerEvent: {}
+[25.259594] (-) TimerEvent: {}
+[25.360250] (-) TimerEvent: {}
+[25.460864] (-) TimerEvent: {}
+[25.561540] (-) TimerEvent: {}
+[25.662205] (-) TimerEvent: {}
+[25.762822] (-) TimerEvent: {}
+[25.863454] (-) TimerEvent: {}
+[25.964052] (-) TimerEvent: {}
+[26.064669] (-) TimerEvent: {}
+[26.165326] (-) TimerEvent: {}
+[26.265964] (-) TimerEvent: {}
+[26.366562] (-) TimerEvent: {}
+[26.467212] (-) TimerEvent: {}
+[26.567833] (-) TimerEvent: {}
+[26.668470] (-) TimerEvent: {}
+[26.769103] (-) TimerEvent: {}
+[26.869720] (-) TimerEvent: {}
+[26.970396] (-) TimerEvent: {}
+[27.071015] (-) TimerEvent: {}
+[27.171618] (-) TimerEvent: {}
+[27.272144] (-) TimerEvent: {}
+[27.372644] (-) TimerEvent: {}
+[27.473331] (-) TimerEvent: {}
+[27.574001] (-) TimerEvent: {}
+[27.674623] (-) TimerEvent: {}
+[27.775290] (-) TimerEvent: {}
+[27.875957] (-) TimerEvent: {}
+[27.976586] (-) TimerEvent: {}
+[28.077260] (-) TimerEvent: {}
+[28.177915] (-) TimerEvent: {}
+[28.278546] (-) TimerEvent: {}
+[28.379217] (-) TimerEvent: {}
+[28.479833] (-) TimerEvent: {}
+[28.580490] (-) TimerEvent: {}
+[28.681140] (-) TimerEvent: {}
+[28.781757] (-) TimerEvent: {}
+[28.882429] (-) TimerEvent: {}
+[28.983049] (-) TimerEvent: {}
+[29.083658] (-) TimerEvent: {}
+[29.184300] (-) TimerEvent: {}
+[29.284947] (-) TimerEvent: {}
+[29.385567] (-) TimerEvent: {}
+[29.486231] (-) TimerEvent: {}
+[29.586851] (-) TimerEvent: {}
+[29.687517] (-) TimerEvent: {}
+[29.788169] (-) TimerEvent: {}
+[29.888779] (-) TimerEvent: {}
+[29.989417] (-) TimerEvent: {}
+[30.089961] (-) TimerEvent: {}
+[30.190357] (-) TimerEvent: {}
+[30.291020] (-) TimerEvent: {}
+[30.391635] (-) TimerEvent: {}
+[30.492294] (-) TimerEvent: {}
+[30.592970] (-) TimerEvent: {}
+[30.693594] (-) TimerEvent: {}
+[30.794247] (-) TimerEvent: {}
+[30.894875] (-) TimerEvent: {}
+[30.995667] (-) TimerEvent: {}
+[31.096325] (-) TimerEvent: {}
+[31.196859] (-) TimerEvent: {}
+[31.297189] (-) TimerEvent: {}
+[31.397585] (-) TimerEvent: {}
+[31.498226] (-) TimerEvent: {}
+[31.598844] (-) TimerEvent: {}
+[31.699475] (-) TimerEvent: {}
+[31.800100] (-) TimerEvent: {}
+[31.900716] (-) TimerEvent: {}
+[32.001352] (-) TimerEvent: {}
+[32.101983] (-) TimerEvent: {}
+[32.202601] (-) TimerEvent: {}
+[32.303256] (-) TimerEvent: {}
+[32.403921] (-) TimerEvent: {}
+[32.504556] (-) TimerEvent: {}
+[32.605236] (-) TimerEvent: {}
+[32.705871] (-) TimerEvent: {}
+[32.806533] (-) TimerEvent: {}
+[32.907201] (-) TimerEvent: {}
+[33.007839] (-) TimerEvent: {}
+[33.108495] (-) TimerEvent: {}
+[33.209160] (-) TimerEvent: {}
+[33.309794] (-) TimerEvent: {}
+[33.410451] (-) TimerEvent: {}
+[33.511070] (-) TimerEvent: {}
+[33.611682] (-) TimerEvent: {}
+[33.712332] (-) TimerEvent: {}
+[33.812973] (-) TimerEvent: {}
+[33.913589] (-) TimerEvent: {}
+[34.014170] (-) TimerEvent: {}
+[34.114505] (-) TimerEvent: {}
+[34.214957] (-) TimerEvent: {}
+[34.315589] (-) TimerEvent: {}
+[34.416254] (-) TimerEvent: {}
+[34.516907] (-) TimerEvent: {}
+[34.617548] (-) TimerEvent: {}
+[34.718190] (-) TimerEvent: {}
+[34.818820] (-) TimerEvent: {}
+[34.919496] (-) TimerEvent: {}
+[35.020155] (-) TimerEvent: {}
+[35.120793] (-) TimerEvent: {}
+[35.221480] (-) TimerEvent: {}
+[35.322169] (-) TimerEvent: {}
+[35.422813] (-) TimerEvent: {}
+[35.523493] (-) TimerEvent: {}
+[35.624176] (-) TimerEvent: {}
+[35.724810] (-) TimerEvent: {}
+[35.825501] (-) TimerEvent: {}
+[35.926196] (-) TimerEvent: {}
+[36.026814] (vwalker_hri) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable param_generator\x1b[0m\n'}
+[36.027122] (-) TimerEvent: {}
+[36.127420] (-) TimerEvent: {}
+[36.227940] (-) TimerEvent: {}
+[36.328731] (-) TimerEvent: {}
+[36.429543] (-) TimerEvent: {}
+[36.530248] (-) TimerEvent: {}
+[36.630663] (-) TimerEvent: {}
+[36.731391] (-) TimerEvent: {}
+[36.832030] (-) TimerEvent: {}
+[36.932662] (-) TimerEvent: {}
+[37.033330] (-) TimerEvent: {}
+[37.133994] (-) TimerEvent: {}
+[37.234618] (-) TimerEvent: {}
+[37.265625] (vwalker_hri) StdoutLine: {'line': b'[100%] Built target param_generator\n'}
+[37.280815] (vwalker_hri) CommandEnded: {'returncode': 0}
+[37.282719] (vwalker_hri) JobProgress: {'identifier': 'vwalker_hri', 'progress': 'install'}
+[37.298970] (vwalker_hri) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/hcs/ros2_ws/build/vwalker_hri'], 'cwd': '/home/hcs/ros2_ws/build/vwalker_hri', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'hcs'), ('LC_TIME', 'pt_BR.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/hcs/ros2_ws/install/turtlesim/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/hcs'), ('OLDPWD', '/home/hcs'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'pt_BR.UTF-8'), ('MANAGERPID', '1836'), ('LC_CTYPE', 'pt_BR.UTF-8'), ('SYSTEMD_EXEC_PID', '2311'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '2852'), ('_colcon_cd_root', '/opt/ros/humble/'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/hcs/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hcs'), ('JOURNAL_STREAM', '8:17912'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'hcs'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', ':/opt/ros/humble/share/turtlebot3_gazebo/models'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/lib/dotnet/dotnet:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/hcs/.dotnet/tools'), ('SESSION_MANAGER', 'local/hcs-MacPro1:@/tmp/.ICE-unix/1997,unix/hcs-MacPro1:/tmp/.ICE-unix/1997'), ('INVOCATION_ID', '8c4c031ba6f343c28e47fac889fdd7a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'pt_BR.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('DOTNET_BUNDLE_EXTRACT_BASE_DIR', '/home/hcs/.cache/dotnet_bundle_extract'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'pt_BR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.H8ZDM3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/hcs/ros2_ws/install/vwalker_hri:/home/hcs/ros2_ws/install/turtlesim:/home/hcs/ros2_ws/install/my_package:/home/hcs/ros2_ws/install/cpp_pubsub:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'pt_BR.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:80eb2eac-c16f-48e9-9a68-20a3be3faf9d'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'pt_BR.UTF-8'), ('LC_IDENTIFICATION', 'pt_BR.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/hcs/ros2_ws/build/vwalker_hri'), ('TURTLEBOT3_MODEL', 'burger'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/hcs/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'pt_BR.UTF-8'), ('LC_PAPER', 'pt_BR.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/hcs/ros2_ws/install/vwalker_hri:/home/hcs/ros2_ws/install/turtlesim:/home/hcs/ros2_ws/install/my_package:/home/hcs/ros2_ws/install/cpp_pubsub:/opt/ros/humble')]), 'shell': False}
+[37.312398] (vwalker_hri) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[37.313171] (vwalker_hri) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[37.313635] (vwalker_hri) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/lib/vwalker_hri/force_filter_node\n'}
+[37.313941] (vwalker_hri) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/lib/vwalker_hri/admittance_controller_node\n'}
+[37.314364] (vwalker_hri) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/lib/vwalker_hri/superviser_node\n'}
+[37.314688] (vwalker_hri) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/lib/vwalker_hri/param_generator\n'}
+[37.315028] (vwalker_hri) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/lib/vwalker_hri/virtual_trail_admittance_controller_node\n'}
+[37.315444] (vwalker_hri) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/lib/vwalker_hri/path_following\n'}
+[37.315912] (vwalker_hri) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/launch/__pycache__/hri.launch.cpython-310.pyc\n'}
+[37.316204] (vwalker_hri) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/launch/hri_launch.py\n'}
+[37.316445] (vwalker_hri) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/launch/virtual_trail_hri_launch.py\n'}
+[37.316957] (vwalker_hri) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/param/admittance_controller_node.yaml\n'}
+[37.317199] (vwalker_hri) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/param/force_filter_node.yaml\n'}
+[37.317421] (vwalker_hri) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/param/superviser_node.yaml\n'}
+[37.317823] (vwalker_hri) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/ament_index/resource_index/package_run_dependencies/vwalker_hri\n'}
+[37.318286] (vwalker_hri) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/ament_index/resource_index/parent_prefix_path/vwalker_hri\n'}
+[37.318683] (vwalker_hri) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/environment/ament_prefix_path.sh\n'}
+[37.319003] (vwalker_hri) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/environment/ament_prefix_path.dsv\n'}
+[37.319459] (vwalker_hri) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/environment/path.sh\n'}
+[37.319781] (vwalker_hri) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/environment/path.dsv\n'}
+[37.320162] (vwalker_hri) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/local_setup.bash\n'}
+[37.320620] (vwalker_hri) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/local_setup.sh\n'}
+[37.320961] (vwalker_hri) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/local_setup.zsh\n'}
+[37.321299] (vwalker_hri) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/local_setup.dsv\n'}
+[37.321439] (vwalker_hri) StdoutLine: {'line': b'-- Symlinking: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/package.dsv\n'}
+[37.334698] (-) TimerEvent: {}
+[37.334964] (vwalker_hri) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/ament_index/resource_index/packages/vwalker_hri\n'}
+[37.335170] (vwalker_hri) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/cmake/vwalker_hriConfig.cmake\n'}
+[37.335322] (vwalker_hri) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/cmake/vwalker_hriConfig-version.cmake\n'}
+[37.335529] (vwalker_hri) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hcs/ros2_ws/install/vwalker_hri/share/vwalker_hri/package.xml\n'}
+[37.337704] (vwalker_hri) CommandEnded: {'returncode': 0}
+[37.372939] (vwalker_hri) JobEnded: {'identifier': 'vwalker_hri', 'rc': 0}
+[37.374494] (-) EventReactorShutdown: {}

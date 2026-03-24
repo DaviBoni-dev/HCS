@@ -1,0 +1,25 @@
+[0.021s] Invoking command in '/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hcs/turtlebot3_ws/install/turtlebot3_teleop:/home/hcs/turtlebot3_ws/install/turtlebot3_navigation2:/home/hcs/turtlebot3_ws/install/turtlebot3_example:/home/hcs/turtlebot3_ws/install/turtlebot3_description:/home/hcs/turtlebot3_ws/install/turtlebot3_cartographer:/opt/ros/humble /usr/bin/cmake --build /home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics -- -j12 -l12
+[0.104s] [35m[1mConsolidate compiler generated dependencies of target proxemics[0m
+[0.134s] [ 50%] [32mBuilding CXX object CMakeFiles/proxemics.dir/src/proxemics_node.cpp.o[0m
+[3.555s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:263:71:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Krclcpp::Publisher<visualization_msgs::msg::Marker_<std::allocator<void> > >::SharedPtr SubscriberNode::pub_marker_[m[K’
+[3.555s]   263 | lcpp::Publisher<visualization_msgs::msg::Marker>::SharedPtr [01;31m[Kpub_marker_[m[K;
+[3.555s]       |                                                             [01;31m[K^~~~~~~~~~~[m[K
+[3.555s] 
+[3.555s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:262:71:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Krclcpp::Publisher<visualization_msgs::msg::Marker_<std::allocator<void> > >::SharedPtr SubscriberNode::pub_marker_[m[K’
+[3.555s]   262 | lcpp::Publisher<visualization_msgs::msg::Marker>::SharedPtr [01;36m[Kpub_marker_[m[K;
+[3.555s]       |                                                             [01;36m[K^~~~~~~~~~~[m[K
+[3.555s] 
+[3.576s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:[m[K In constructor ‘[01m[KSubscriberNode::SubscriberNode()[m[K’:
+[3.576s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:24:1:[m[K [01;31m[Kerror: [m[K‘[01m[Kpub_ellipse_marker_[m[K’ was not declared in this scope; did you mean ‘[01m[Kpublica_elipse_marker[m[K’?
+[3.576s]    24 | [01;31m[Kpub_ellipse_marker_[m[K = this->create_publisher<visualization_msgs::msg::Marker>("ellipse_marker", 10);
+[3.576s]       | [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[3.577s]       | [32m[Kpublica_elipse_marker[m[K
+[3.586s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:[m[K In member function ‘[01m[Kvoid SubscriberNode::publica_elipse_marker()[m[K’:
+[3.587s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:75:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kpub_ellipse_marker_[m[K’ was not declared in this scope; did you mean ‘[01m[Kpublica_elipse_marker[m[K’?
+[3.587s]    75 |         [01;31m[Kpub_ellipse_marker_[m[K->publish(marker);
+[3.587s]       |         [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[3.588s]       |         [32m[Kpublica_elipse_marker[m[K
+[7.103s] gmake[2]: *** [CMakeFiles/proxemics.dir/build.make:76: CMakeFiles/proxemics.dir/src/proxemics_node.cpp.o] Error 1
+[7.103s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/proxemics.dir/all] Error 2
+[7.104s] gmake: *** [Makefile:146: all] Error 2
+[7.106s] Invoked command in '/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hcs/turtlebot3_ws/install/turtlebot3_teleop:/home/hcs/turtlebot3_ws/install/turtlebot3_navigation2:/home/hcs/turtlebot3_ws/install/turtlebot3_example:/home/hcs/turtlebot3_ws/install/turtlebot3_description:/home/hcs/turtlebot3_ws/install/turtlebot3_cartographer:/opt/ros/humble /usr/bin/cmake --build /home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics -- -j12 -l12

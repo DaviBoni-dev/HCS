@@ -1,0 +1,32 @@
+[0.050s] Invoking command in '/home/hcs/ros2_ws/build/cpp_pubsub': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hcs/turtlebot3_ws/install/turtlebot3_teleop:/home/hcs/turtlebot3_ws/install/turtlebot3_navigation2:/home/hcs/turtlebot3_ws/install/turtlebot3_example:/home/hcs/turtlebot3_ws/install/turtlebot3_description:/home/hcs/turtlebot3_ws/install/turtlebot3_cartographer:/opt/ros/humble /usr/bin/cmake --build /home/hcs/ros2_ws/build/cpp_pubsub -- -j12 -l12
+[0.171s] [35m[1mConsolidate compiler generated dependencies of target listener[0m
+[0.172s] [35m[1mConsolidate compiler generated dependencies of target talker[0m
+[0.232s] [ 50%] [32mBuilding CXX object CMakeFiles/talker.dir/src/publisher_member_function.cpp.o[0m
+[0.232s] [ 50%] [32mBuilding CXX object CMakeFiles/listener.dir/src/subscriber_member_function.cpp.o[0m
+[12.397s] [ 75%] [32m[1mLinking CXX executable talker[0m
+[13.101s] [ 75%] Built target talker
+[23.113s] [100%] [32m[1mLinking CXX executable listener[0m
+[24.783s] [100%] Built target listener
+[24.803s] Invoked command in '/home/hcs/ros2_ws/build/cpp_pubsub' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hcs/turtlebot3_ws/install/turtlebot3_teleop:/home/hcs/turtlebot3_ws/install/turtlebot3_navigation2:/home/hcs/turtlebot3_ws/install/turtlebot3_example:/home/hcs/turtlebot3_ws/install/turtlebot3_description:/home/hcs/turtlebot3_ws/install/turtlebot3_cartographer:/opt/ros/humble /usr/bin/cmake --build /home/hcs/ros2_ws/build/cpp_pubsub -- -j12 -l12
+[24.807s] Invoking command in '/home/hcs/ros2_ws/build/cpp_pubsub': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hcs/turtlebot3_ws/install/turtlebot3_teleop:/home/hcs/turtlebot3_ws/install/turtlebot3_navigation2:/home/hcs/turtlebot3_ws/install/turtlebot3_example:/home/hcs/turtlebot3_ws/install/turtlebot3_description:/home/hcs/turtlebot3_ws/install/turtlebot3_cartographer:/opt/ros/humble /usr/bin/cmake --install /home/hcs/ros2_ws/build/cpp_pubsub
+[24.824s] -- Install configuration: ""
+[24.826s] -- Installing: /home/hcs/ros2_ws/install/cpp_pubsub/lib/cpp_pubsub/talker
+[24.830s] -- Set runtime path of "/home/hcs/ros2_ws/install/cpp_pubsub/lib/cpp_pubsub/talker" to ""
+[24.831s] -- Installing: /home/hcs/ros2_ws/install/cpp_pubsub/lib/cpp_pubsub/listener
+[24.844s] -- Set runtime path of "/home/hcs/ros2_ws/install/cpp_pubsub/lib/cpp_pubsub/listener" to ""
+[24.845s] -- Up-to-date: /home/hcs/ros2_ws/install/cpp_pubsub/share/ament_index/resource_index/package_run_dependencies/cpp_pubsub
+[24.845s] -- Up-to-date: /home/hcs/ros2_ws/install/cpp_pubsub/share/ament_index/resource_index/parent_prefix_path/cpp_pubsub
+[24.846s] -- Up-to-date: /home/hcs/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/environment/ament_prefix_path.sh
+[24.846s] -- Up-to-date: /home/hcs/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/environment/ament_prefix_path.dsv
+[24.846s] -- Up-to-date: /home/hcs/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/environment/path.sh
+[24.847s] -- Up-to-date: /home/hcs/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/environment/path.dsv
+[24.847s] -- Up-to-date: /home/hcs/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/local_setup.bash
+[24.847s] -- Up-to-date: /home/hcs/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/local_setup.sh
+[24.847s] -- Up-to-date: /home/hcs/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/local_setup.zsh
+[24.848s] -- Up-to-date: /home/hcs/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/local_setup.dsv
+[24.848s] -- Installing: /home/hcs/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/package.dsv
+[24.849s] -- Up-to-date: /home/hcs/ros2_ws/install/cpp_pubsub/share/ament_index/resource_index/packages/cpp_pubsub
+[24.849s] -- Up-to-date: /home/hcs/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/cmake/cpp_pubsubConfig.cmake
+[24.850s] -- Up-to-date: /home/hcs/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/cmake/cpp_pubsubConfig-version.cmake
+[24.850s] -- Up-to-date: /home/hcs/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/package.xml
+[24.857s] Invoked command in '/home/hcs/ros2_ws/build/cpp_pubsub' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hcs/turtlebot3_ws/install/turtlebot3_teleop:/home/hcs/turtlebot3_ws/install/turtlebot3_navigation2:/home/hcs/turtlebot3_ws/install/turtlebot3_example:/home/hcs/turtlebot3_ws/install/turtlebot3_description:/home/hcs/turtlebot3_ws/install/turtlebot3_cartographer:/opt/ros/humble /usr/bin/cmake --install /home/hcs/ros2_ws/build/cpp_pubsub

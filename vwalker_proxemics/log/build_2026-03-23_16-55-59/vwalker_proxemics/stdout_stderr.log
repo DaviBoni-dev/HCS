@@ -1,0 +1,9 @@
+[35m[1mConsolidate compiler generated dependencies of target proxemics[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/proxemics.dir/src/proxemics_node.cpp.o[0m
+[01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:[m[K In member function ‘[01m[Kvoid SubscriberNode::topic_callback(sensor_msgs::msg::LaserScan_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:113:57:[m[K [01;31m[Kerror: [m[K‘[01m[Kdetected[m[K’ was not declared in this scope
+  113 |                                         if(dist >= 0 || [01;31m[Kdetected[m[K == true){
+      |                                                         [01;31m[K^~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/proxemics.dir/build.make:76: CMakeFiles/proxemics.dir/src/proxemics_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/proxemics.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

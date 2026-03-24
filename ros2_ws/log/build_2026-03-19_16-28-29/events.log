@@ -1,0 +1,217 @@
+[0.000000] (-) TimerEvent: {}
+[0.000411] (-) JobUnselected: {'identifier': 'cpp_pubsub'}
+[0.000463] (-) JobUnselected: {'identifier': 'my_package'}
+[0.000800] (-) JobUnselected: {'identifier': 'turtlesim'}
+[0.000845] (vwalker_hri) JobQueued: {'identifier': 'vwalker_hri', 'dependencies': OrderedDict()}
+[0.000889] (vwalker_hri) JobStarted: {'identifier': 'vwalker_hri'}
+[0.017772] (vwalker_hri) JobProgress: {'identifier': 'vwalker_hri', 'progress': 'cmake'}
+[0.018740] (vwalker_hri) JobProgress: {'identifier': 'vwalker_hri', 'progress': 'build'}
+[0.020052] (vwalker_hri) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/hcs/ros2_ws/build/vwalker_hri', '--', '-j12', '-l12'], 'cwd': '/home/hcs/ros2_ws/build/vwalker_hri', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'hcs'), ('LC_TIME', 'pt_BR.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/hcs/ros2_ws/install/turtlesim/lib:/home/hcs/turtlebot3_ws/install/turtlebot3_msgs/lib:/home/hcs/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces/lib:/home/hcs/turtlebot3_ws/install/dynamixel_sdk/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/hcs'), ('OLDPWD', '/home/hcs'), ('DESKTOP_SESSION', 'ubuntu'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'pt_BR.UTF-8'), ('MANAGERPID', '1649'), ('LC_CTYPE', 'pt_BR.UTF-8'), ('SYSTEMD_EXEC_PID', '1991'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '8671'), ('_colcon_cd_root', '/opt/ros/humble/'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/hcs/ros2_ws/install:/home/hcs/turtlebot3_ws/install:/home/hcs/Davi/vwalker_proxemics/install:/home/hcs/Davi/Codes/vwalker_proxemics/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hcs'), ('JOURNAL_STREAM', '8:16757'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'hcs'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models::/opt/ros/humble/share/turtlebot3_gazebo/models'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/opt/ros/humble/bin:/usr/lib/dotnet/dotnet:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/hcs/.dotnet/tools'), ('SESSION_MANAGER', 'local/hcs-MacPro1:@/tmp/.ICE-unix/1774,unix/hcs-MacPro1:/tmp/.ICE-unix/1774'), ('INVOCATION_ID', 'c9309bb995954bc8b2390971243dc8f0'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'pt_BR.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('DOTNET_BUNDLE_EXTRACT_BASE_DIR', '/home/hcs/.cache/dotnet_bundle_extract'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'pt_BR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.8RM9L3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '2'), ('AMENT_PREFIX_PATH', '/home/hcs/ros2_ws/install/vwalker_hri:/home/hcs/ros2_ws/install/turtlesim:/home/hcs/ros2_ws/install/my_package:/home/hcs/ros2_ws/install/cpp_pubsub:/home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics:/home/hcs/Davi/Codes/vwalker_proxemics/install/vwalker_proxemics:/home/hcs/turtlebot3_ws/install/turtlebot3:/home/hcs/turtlebot3_ws/install/turtlebot3_teleop:/home/hcs/turtlebot3_ws/install/turtlebot3_bringup:/home/hcs/turtlebot3_ws/install/turtlebot3_node:/home/hcs/turtlebot3_ws/install/turtlebot3_navigation2:/home/hcs/turtlebot3_ws/install/turtlebot3_example:/home/hcs/turtlebot3_ws/install/turtlebot3_msgs:/home/hcs/turtlebot3_ws/install/turtlebot3_description:/home/hcs/turtlebot3_ws/install/turtlebot3_cartographer:/home/hcs/turtlebot3_ws/install/dynamixel_sdk_examples:/home/hcs/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces:/home/hcs/turtlebot3_ws/install/dynamixel_sdk:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'pt_BR.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:06caebac-1047-40de-85d3-47b1397cf2c6'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('IGN_GAZEBO_RESOURCE_PATH', ':/home/hcs/Davi/Gazebo'), ('LC_MEASUREMENT', 'pt_BR.UTF-8'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:'), ('LC_IDENTIFICATION', 'pt_BR.UTF-8'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/hcs/ros2_ws/build/vwalker_hri'), ('TURTLEBOT3_MODEL', 'burger'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/hcs/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages:/home/hcs/turtlebot3_ws/build/turtlebot3_teleop:/home/hcs/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.10/site-packages:/home/hcs/turtlebot3_ws/build/turtlebot3_example:/home/hcs/turtlebot3_ws/install/turtlebot3_example/lib/python3.10/site-packages:/home/hcs/turtlebot3_ws/install/turtlebot3_msgs/local/lib/python3.10/dist-packages:/home/hcs/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces/local/lib/python3.10/dist-packages:/home/hcs/turtlebot3_ws/install/dynamixel_sdk/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'pt_BR.UTF-8'), ('LC_PAPER', 'pt_BR.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/hcs/ros2_ws/install/vwalker_hri:/home/hcs/ros2_ws/install/turtlesim:/home/hcs/ros2_ws/install/my_package:/home/hcs/ros2_ws/install/cpp_pubsub:/home/hcs/Davi/vwalker_proxemics/install/vwalker_proxemics:/home/hcs/Davi/Codes/vwalker_proxemics/install/vwalker_proxemics:/home/hcs/turtlebot3_ws/install/turtlebot3:/home/hcs/turtlebot3_ws/install/turtlebot3_bringup:/home/hcs/turtlebot3_ws/install/turtlebot3_node:/home/hcs/turtlebot3_ws/install/turtlebot3_msgs:/home/hcs/turtlebot3_ws/install/dynamixel_sdk_examples:/home/hcs/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces:/home/hcs/turtlebot3_ws/install/dynamixel_sdk:/home/hcs/turtlebot3_ws/install/turtlebot3_teleop:/home/hcs/turtlebot3_ws/install/turtlebot3_navigation2:/home/hcs/turtlebot3_ws/install/turtlebot3_example:/home/hcs/turtlebot3_ws/install/turtlebot3_description:/home/hcs/turtlebot3_ws/install/turtlebot3_cartographer:/opt/ros/humble')]), 'shell': False}
+[0.091047] (vwalker_hri) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target param_generator\x1b[0m\n'}
+[0.099641] (-) TimerEvent: {}
+[0.110799] (vwalker_hri) StdoutLine: {'line': b'[ 50%] Built target virtual_trail_admittance_controller_node\n'}
+[0.111185] (vwalker_hri) StdoutLine: {'line': b'[ 50%] Built target force_filter_node\n'}
+[0.111383] (vwalker_hri) StdoutLine: {'line': b'[ 50%] Built target admittance_controller_node\n'}
+[0.111621] (vwalker_hri) StdoutLine: {'line': b'[ 66%] Built target superviser_node\n'}
+[0.111858] (vwalker_hri) StdoutLine: {'line': b'[ 83%] Built target path_following\n'}
+[0.115969] (vwalker_hri) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding CXX object CMakeFiles/param_generator.dir/src/dv_dw_generators.cpp.o\x1b[0m\n'}
+[0.199866] (-) TimerEvent: {}
+[0.300577] (-) TimerEvent: {}
+[0.401193] (-) TimerEvent: {}
+[0.501841] (-) TimerEvent: {}
+[0.602377] (-) TimerEvent: {}
+[0.702729] (-) TimerEvent: {}
+[0.803067] (-) TimerEvent: {}
+[0.903407] (-) TimerEvent: {}
+[1.003842] (-) TimerEvent: {}
+[1.104504] (-) TimerEvent: {}
+[1.205139] (-) TimerEvent: {}
+[1.305803] (-) TimerEvent: {}
+[1.406437] (-) TimerEvent: {}
+[1.507096] (-) TimerEvent: {}
+[1.607677] (-) TimerEvent: {}
+[1.708014] (-) TimerEvent: {}
+[1.808353] (-) TimerEvent: {}
+[1.908709] (-) TimerEvent: {}
+[2.009050] (-) TimerEvent: {}
+[2.109389] (-) TimerEvent: {}
+[2.209743] (-) TimerEvent: {}
+[2.310086] (-) TimerEvent: {}
+[2.410428] (-) TimerEvent: {}
+[2.510787] (-) TimerEvent: {}
+[2.611134] (-) TimerEvent: {}
+[2.711594] (-) TimerEvent: {}
+[2.812159] (-) TimerEvent: {}
+[2.912509] (-) TimerEvent: {}
+[3.012842] (-) TimerEvent: {}
+[3.113172] (-) TimerEvent: {}
+[3.213512] (-) TimerEvent: {}
+[3.313839] (-) TimerEvent: {}
+[3.414176] (-) TimerEvent: {}
+[3.514526] (-) TimerEvent: {}
+[3.614861] (-) TimerEvent: {}
+[3.715191] (-) TimerEvent: {}
+[3.815523] (-) TimerEvent: {}
+[3.839557] (vwalker_hri) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:73:38:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KFloat32\x1b[m\x1b[K\xe2\x80\x99 is not a member of \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.839898] (vwalker_hri) StderrLine: {'line': b'   73 |     rclcpp::Publisher<std_msgs::msg::\x1b[01;31m\x1b[KFloat32\x1b[m\x1b[K>::SharedPtr dv_Pub;\n'}
+[3.840036] (vwalker_hri) StderrLine: {'line': b'      |                                      \x1b[01;31m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[3.840166] (vwalker_hri) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:73:45:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[3.840292] (vwalker_hri) StderrLine: {'line': b'   73 |     rclcpp::Publisher<std_msgs::msg::Float32\x1b[01;31m\x1b[K>\x1b[m\x1b[K::SharedPtr dv_Pub;\n'}
+[3.840416] (vwalker_hri) StderrLine: {'line': b'      |                                             \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[3.840567] (vwalker_hri) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:73:48:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 at end of member declaration\n'}
+[3.840697] (vwalker_hri) StderrLine: {'line': b'   73 |     rclcpp::Publisher<std_msgs::msg::Float32>::\x1b[01;31m\x1b[KSharedPtr\x1b[m\x1b[K dv_Pub;\n'}
+[3.840820] (vwalker_hri) StderrLine: {'line': b'      |                                                \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[3.840942] (vwalker_hri) StderrLine: {'line': b'      |                                                         \x1b[32m\x1b[K;\x1b[m\x1b[K\n'}
+[3.841371] (vwalker_hri) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:73:58:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kdv_Pub\x1b[m\x1b[K\xe2\x80\x99 does not name a type\n'}
+[3.841587] (vwalker_hri) StderrLine: {'line': b'   73 |     rclcpp::Publisher<std_msgs::msg::Float32>::SharedPtr \x1b[01;31m\x1b[Kdv_Pub\x1b[m\x1b[K;\n'}
+[3.841963] (vwalker_hri) StderrLine: {'line': b'      |                                                          \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[3.842127] (vwalker_hri) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:74:38:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KFloat32\x1b[m\x1b[K\xe2\x80\x99 is not a member of \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.842293] (vwalker_hri) StderrLine: {'line': b'   74 |     rclcpp::Publisher<std_msgs::msg::\x1b[01;31m\x1b[KFloat32\x1b[m\x1b[K>::SharedPtr dw_Pub;\n'}
+[3.842453] (vwalker_hri) StderrLine: {'line': b'      |                                      \x1b[01;31m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[3.842645] (vwalker_hri) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:74:45:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[3.842815] (vwalker_hri) StderrLine: {'line': b'   74 |     rclcpp::Publisher<std_msgs::msg::Float32\x1b[01;31m\x1b[K>\x1b[m\x1b[K::SharedPtr dw_Pub;\n'}
+[3.842976] (vwalker_hri) StderrLine: {'line': b'      |                                             \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[3.843137] (vwalker_hri) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:74:48:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 at end of member declaration\n'}
+[3.843301] (vwalker_hri) StderrLine: {'line': b'   74 |     rclcpp::Publisher<std_msgs::msg::Float32>::\x1b[01;31m\x1b[KSharedPtr\x1b[m\x1b[K dw_Pub;\n'}
+[3.843461] (vwalker_hri) StderrLine: {'line': b'      |                                                \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[3.843653] (vwalker_hri) StderrLine: {'line': b'      |                                                         \x1b[32m\x1b[K;\x1b[m\x1b[K\n'}
+[3.843819] (vwalker_hri) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:74:48:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kredeclaration of \xe2\x80\x98\x1b[01m\x1b[Kint ParamGenerators::SharedPtr\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.843995] (vwalker_hri) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:73:48:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kprevious declaration \xe2\x80\x98\x1b[01m\x1b[Kint ParamGenerators::SharedPtr\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.844172] (vwalker_hri) StderrLine: {'line': b'   73 |     rclcpp::Publisher<std_msgs::msg::Float32>::\x1b[01;36m\x1b[KSharedPtr\x1b[m\x1b[K dv_Pub;\n'}
+[3.844444] (vwalker_hri) StderrLine: {'line': b'      |                                                \x1b[01;36m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[3.844925] (vwalker_hri) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:74:58:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kdw_Pub\x1b[m\x1b[K\xe2\x80\x99 does not name a type\n'}
+[3.845199] (vwalker_hri) StderrLine: {'line': b'   74 |     rclcpp::Publisher<std_msgs::msg::Float32>::SharedPtr \x1b[01;31m\x1b[Kdw_Pub\x1b[m\x1b[K;\n'}
+[3.845454] (vwalker_hri) StderrLine: {'line': b'      |                                                          \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[3.915650] (-) TimerEvent: {}
+[3.954663] (vwalker_hri) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[KParamGenerators::ParamGenerators()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.955033] (vwalker_hri) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:19:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kdv_Pub\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.955129] (vwalker_hri) StderrLine: {'line': b'   19 |         \x1b[01;31m\x1b[Kdv_Pub\x1b[m\x1b[K = this->create_publisher<std_msgs::msg::Float32>(\n'}
+[3.955230] (vwalker_hri) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[3.955325] (vwalker_hri) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:19:56:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KFloat32\x1b[m\x1b[K\xe2\x80\x99 is not a member of \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.955411] (vwalker_hri) StderrLine: {'line': b'   19 |         dv_Pub = this->create_publisher<std_msgs::msg::\x1b[01;31m\x1b[KFloat32\x1b[m\x1b[K>(\n'}
+[3.955512] (vwalker_hri) StderrLine: {'line': b'      |                                                        \x1b[01;31m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[3.955602] (vwalker_hri) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:19:64:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno matching function for call to \xe2\x80\x98\x1b[01m\x1b[KParamGenerators::create_publisher<<expression error> >(const char [35], int)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.955695] (vwalker_hri) StderrLine: {'line': b'   19 |         dv_Pub = \x1b[01;31m\x1b[Kthis->create_publisher<std_msgs::msg::Float32>(\x1b[m\x1b[K\n'}
+[3.955779] (vwalker_hri) StderrLine: {'line': b'      |                  \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\x1b[m\x1b[K\n'}
+[3.955860] (vwalker_hri) StderrLine: {'line': b'   20 | \x1b[01;31m\x1b[K      "admittance_modulator/dv_admittance", 100)\x1b[m\x1b[K;\n'}
+[3.955943] (vwalker_hri) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K                \n'}
+[3.956024] (vwalker_hri) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:1321\x1b[m\x1b[K,\n'}
+[3.956106] (vwalker_hri) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28\x1b[m\x1b[K,\n'}
+[3.956188] (vwalker_hri) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22\x1b[m\x1b[K,\n'}
+[3.956271] (vwalker_hri) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[3.956352] (vwalker_hri) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:1\x1b[m\x1b[K:\n'}
+[3.956434] (vwalker_hri) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/node_impl.hpp:73:1:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class MessageT, class AllocatorT, class PublisherT> std::shared_ptr<PublisherT> rclcpp::Node::create_publisher(const string&, const rclcpp::QoS&, const rclcpp::PublisherOptionsWithAllocator<AllocatorT>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.956535] (vwalker_hri) StderrLine: {'line': b'   73 | \x1b[01;36m\x1b[KNode\x1b[m\x1b[K::create_publisher(\n'}
+[3.956620] (vwalker_hri) StderrLine: {'line': b'      | \x1b[01;36m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[3.956701] (vwalker_hri) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/node_impl.hpp:73:1:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[3.956784] (vwalker_hri) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:19:64:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[3.956866] (vwalker_hri) StderrLine: {'line': b'   19 |         dv_Pub = \x1b[01;31m\x1b[Kthis->create_publisher<std_msgs::msg::Float32>(\x1b[m\x1b[K\n'}
+[3.956954] (vwalker_hri) StderrLine: {'line': b'      |                  \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\x1b[m\x1b[K\n'}
+[3.957036] (vwalker_hri) StderrLine: {'line': b'   20 | \x1b[01;31m\x1b[K      "admittance_modulator/dv_admittance", 100)\x1b[m\x1b[K;\n'}
+[3.957117] (vwalker_hri) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K                \n'}
+[3.959315] (vwalker_hri) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:22:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kdw_Pub\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.959602] (vwalker_hri) StderrLine: {'line': b'   22 |       \x1b[01;31m\x1b[Kdw_Pub\x1b[m\x1b[K = this->create_publisher<std_msgs::msg::Float32>(\n'}
+[3.959705] (vwalker_hri) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[3.959805] (vwalker_hri) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:22:54:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KFloat32\x1b[m\x1b[K\xe2\x80\x99 is not a member of \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.959890] (vwalker_hri) StderrLine: {'line': b'   22 |       dw_Pub = this->create_publisher<std_msgs::msg::\x1b[01;31m\x1b[KFloat32\x1b[m\x1b[K>(\n'}
+[3.959982] (vwalker_hri) StderrLine: {'line': b'      |                                                      \x1b[01;31m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[3.960066] (vwalker_hri) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:22:62:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno matching function for call to \xe2\x80\x98\x1b[01m\x1b[KParamGenerators::create_publisher<<expression error> >(const char [35], int)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.960150] (vwalker_hri) StderrLine: {'line': b'   22 |       dw_Pub = \x1b[01;31m\x1b[Kthis->create_publisher<std_msgs::msg::Float32>(\x1b[m\x1b[K\n'}
+[3.960232] (vwalker_hri) StderrLine: {'line': b'      |                \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\x1b[m\x1b[K\n'}
+[3.960314] (vwalker_hri) StderrLine: {'line': b'   23 | \x1b[01;31m\x1b[K      "admittance_modulator/dw_admittance", 100)\x1b[m\x1b[K;\n'}
+[3.960395] (vwalker_hri) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K              \n'}
+[3.960483] (vwalker_hri) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:1321\x1b[m\x1b[K,\n'}
+[3.960577] (vwalker_hri) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28\x1b[m\x1b[K,\n'}
+[3.960658] (vwalker_hri) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22\x1b[m\x1b[K,\n'}
+[3.960739] (vwalker_hri) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[3.960828] (vwalker_hri) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:1\x1b[m\x1b[K:\n'}
+[3.960910] (vwalker_hri) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/node_impl.hpp:73:1:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class MessageT, class AllocatorT, class PublisherT> std::shared_ptr<PublisherT> rclcpp::Node::create_publisher(const string&, const rclcpp::QoS&, const rclcpp::PublisherOptionsWithAllocator<AllocatorT>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.961002] (vwalker_hri) StderrLine: {'line': b'   73 | \x1b[01;36m\x1b[KNode\x1b[m\x1b[K::create_publisher(\n'}
+[3.961084] (vwalker_hri) StderrLine: {'line': b'      | \x1b[01;36m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[3.961165] (vwalker_hri) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/node_impl.hpp:73:1:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[3.961253] (vwalker_hri) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:22:62:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[3.961336] (vwalker_hri) StderrLine: {'line': b'   22 |       dw_Pub = \x1b[01;31m\x1b[Kthis->create_publisher<std_msgs::msg::Float32>(\x1b[m\x1b[K\n'}
+[3.961418] (vwalker_hri) StderrLine: {'line': b'      |                \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\x1b[m\x1b[K\n'}
+[3.961510] (vwalker_hri) StderrLine: {'line': b'   23 | \x1b[01;31m\x1b[K      "admittance_modulator/dw_admittance", 100)\x1b[m\x1b[K;\n'}
+[3.961600] (vwalker_hri) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K              \n'}
+[3.986803] (vwalker_hri) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid ParamGenerators::timer_callback()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.987005] (vwalker_hri) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:55:42:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KFloat32\x1b[m\x1b[K\xe2\x80\x99 is not a member of \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.987097] (vwalker_hri) StderrLine: {'line': b'   55 |         auto message_dv = std_msgs::msg::\x1b[01;31m\x1b[KFloat32\x1b[m\x1b[K();\n'}
+[3.987184] (vwalker_hri) StderrLine: {'line': b'      |                                          \x1b[01;31m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[3.991351] (vwalker_hri) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:57:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kdv_Pub\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.991528] (vwalker_hri) StderrLine: {'line': b'   57 |         \x1b[01;31m\x1b[Kdv_Pub\x1b[m\x1b[K->publish(message_dv);\n'}
+[3.991627] (vwalker_hri) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[3.991714] (vwalker_hri) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:59:42:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KFloat32\x1b[m\x1b[K\xe2\x80\x99 is not a member of \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.991799] (vwalker_hri) StderrLine: {'line': b'   59 |         auto message_dw = std_msgs::msg::\x1b[01;31m\x1b[KFloat32\x1b[m\x1b[K();\n'}
+[3.991882] (vwalker_hri) StderrLine: {'line': b'      |                                          \x1b[01;31m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[3.995717] (vwalker_hri) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hcs/ros2_ws/src/vwalker_hri/src/dv_dw_generators.cpp:61:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kdw_Pub\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.995847] (vwalker_hri) StderrLine: {'line': b'   61 |         \x1b[01;31m\x1b[Kdw_Pub\x1b[m\x1b[K->publish(message_dw);\n'}
+[3.995937] (vwalker_hri) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.015746] (-) TimerEvent: {}
+[4.116041] (-) TimerEvent: {}
+[4.216366] (-) TimerEvent: {}
+[4.316705] (-) TimerEvent: {}
+[4.417030] (-) TimerEvent: {}
+[4.517360] (-) TimerEvent: {}
+[4.617702] (-) TimerEvent: {}
+[4.718033] (-) TimerEvent: {}
+[4.818355] (-) TimerEvent: {}
+[4.918691] (-) TimerEvent: {}
+[5.019099] (-) TimerEvent: {}
+[5.119877] (-) TimerEvent: {}
+[5.220613] (-) TimerEvent: {}
+[5.321285] (-) TimerEvent: {}
+[5.421688] (-) TimerEvent: {}
+[5.522078] (-) TimerEvent: {}
+[5.622454] (-) TimerEvent: {}
+[5.722867] (-) TimerEvent: {}
+[5.823336] (-) TimerEvent: {}
+[5.924057] (-) TimerEvent: {}
+[6.024423] (-) TimerEvent: {}
+[6.124870] (-) TimerEvent: {}
+[6.225551] (-) TimerEvent: {}
+[6.326299] (-) TimerEvent: {}
+[6.427146] (-) TimerEvent: {}
+[6.527776] (-) TimerEvent: {}
+[6.628323] (-) TimerEvent: {}
+[6.728676] (-) TimerEvent: {}
+[6.829033] (-) TimerEvent: {}
+[6.929401] (-) TimerEvent: {}
+[7.029828] (-) TimerEvent: {}
+[7.130382] (-) TimerEvent: {}
+[7.230808] (-) TimerEvent: {}
+[7.331437] (-) TimerEvent: {}
+[7.432100] (-) TimerEvent: {}
+[7.532765] (-) TimerEvent: {}
+[7.633399] (-) TimerEvent: {}
+[7.734053] (-) TimerEvent: {}
+[7.834721] (-) TimerEvent: {}
+[7.935351] (-) TimerEvent: {}
+[8.035974] (-) TimerEvent: {}
+[8.136312] (-) TimerEvent: {}
+[8.236743] (-) TimerEvent: {}
+[8.337378] (-) TimerEvent: {}
+[8.437967] (-) TimerEvent: {}
+[8.538375] (-) TimerEvent: {}
+[8.639031] (-) TimerEvent: {}
+[8.739663] (-) TimerEvent: {}
+[8.840293] (-) TimerEvent: {}
+[8.940946] (-) TimerEvent: {}
+[9.041600] (-) TimerEvent: {}
+[9.142147] (-) TimerEvent: {}
+[9.242491] (-) TimerEvent: {}
+[9.342822] (-) TimerEvent: {}
+[9.443157] (-) TimerEvent: {}
+[9.543519] (-) TimerEvent: {}
+[9.643971] (-) TimerEvent: {}
+[9.744525] (-) TimerEvent: {}
+[9.844962] (-) TimerEvent: {}
+[9.945599] (-) TimerEvent: {}
+[10.046164] (-) TimerEvent: {}
+[10.143686] (vwalker_hri) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/param_generator.dir/build.make:76: CMakeFiles/param_generator.dir/src/dv_dw_generators.cpp.o] Error 1\n'}
+[10.144073] (vwalker_hri) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:225: CMakeFiles/param_generator.dir/all] Error 2\n'}
+[10.144554] (vwalker_hri) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[10.146241] (-) TimerEvent: {}
+[10.147410] (vwalker_hri) CommandEnded: {'returncode': 2}
+[10.173064] (vwalker_hri) JobEnded: {'identifier': 'vwalker_hri', 'rc': 2}
+[10.175571] (-) EventReactorShutdown: {}

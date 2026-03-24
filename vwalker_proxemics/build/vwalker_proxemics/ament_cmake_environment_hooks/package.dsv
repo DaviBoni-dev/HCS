@@ -1,0 +1,4 @@
+source;share/vwalker_proxemics/local_setup.bash
+source;share/vwalker_proxemics/local_setup.dsv
+source;share/vwalker_proxemics/local_setup.sh
+source;share/vwalker_proxemics/local_setup.zsh

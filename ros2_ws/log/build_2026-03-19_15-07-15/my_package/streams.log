@@ -1,0 +1,37 @@
+[0.043s] Invoking command in '/home/hcs/ros2_ws/build/my_package': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hcs/turtlebot3_ws/install/turtlebot3_teleop:/home/hcs/turtlebot3_ws/install/turtlebot3_navigation2:/home/hcs/turtlebot3_ws/install/turtlebot3_example:/home/hcs/turtlebot3_ws/install/turtlebot3_description:/home/hcs/turtlebot3_ws/install/turtlebot3_cartographer:/opt/ros/humble /usr/bin/cmake --build /home/hcs/ros2_ws/build/my_package -- -j12 -l12
+[0.121s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.479s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.654s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.655s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/hcs/ros2_ws/src/my_package/include>
+[0.655s] -- Configured cppcheck exclude dirs and/or files: 
+[0.657s] -- Added test 'lint_cmake' to check CMake code style
+[0.660s] -- Added test 'uncrustify' to check C / C++ code style
+[0.660s] -- Configured uncrustify additional arguments: 
+[0.660s] -- Added test 'xmllint' to check XML markup files
+[0.669s] -- Configuring done
+[0.687s] -- Generating done
+[0.695s] -- Build files have been written to: /home/hcs/ros2_ws/build/my_package
+[0.756s] [35m[1mConsolidate compiler generated dependencies of target my_node[0m
+[0.796s] [ 50%] [32mBuilding CXX object CMakeFiles/my_node.dir/src/my_node.cpp.o[0m
+[0.897s] [100%] [32m[1mLinking CXX executable my_node[0m
+[1.037s] [100%] Built target my_node
+[1.085s] Invoked command in '/home/hcs/ros2_ws/build/my_package' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hcs/turtlebot3_ws/install/turtlebot3_teleop:/home/hcs/turtlebot3_ws/install/turtlebot3_navigation2:/home/hcs/turtlebot3_ws/install/turtlebot3_example:/home/hcs/turtlebot3_ws/install/turtlebot3_description:/home/hcs/turtlebot3_ws/install/turtlebot3_cartographer:/opt/ros/humble /usr/bin/cmake --build /home/hcs/ros2_ws/build/my_package -- -j12 -l12
+[1.129s] Invoking command in '/home/hcs/ros2_ws/build/my_package': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hcs/turtlebot3_ws/install/turtlebot3_teleop:/home/hcs/turtlebot3_ws/install/turtlebot3_navigation2:/home/hcs/turtlebot3_ws/install/turtlebot3_example:/home/hcs/turtlebot3_ws/install/turtlebot3_description:/home/hcs/turtlebot3_ws/install/turtlebot3_cartographer:/opt/ros/humble /usr/bin/cmake --install /home/hcs/ros2_ws/build/my_package
+[1.151s] -- Install configuration: ""
+[1.156s] -- Installing: /home/hcs/ros2_ws/install/my_package/lib/my_package/my_node
+[1.157s] -- Up-to-date: /home/hcs/ros2_ws/install/my_package/share/ament_index/resource_index/package_run_dependencies/my_package
+[1.157s] -- Installing: /home/hcs/ros2_ws/install/my_package/share/ament_index/resource_index/parent_prefix_path/my_package
+[1.158s] -- Up-to-date: /home/hcs/ros2_ws/install/my_package/share/my_package/environment/ament_prefix_path.sh
+[1.158s] -- Installing: /home/hcs/ros2_ws/install/my_package/share/my_package/environment/ament_prefix_path.dsv
+[1.159s] -- Up-to-date: /home/hcs/ros2_ws/install/my_package/share/my_package/environment/path.sh
+[1.163s] -- Installing: /home/hcs/ros2_ws/install/my_package/share/my_package/environment/path.dsv
+[1.163s] -- Up-to-date: /home/hcs/ros2_ws/install/my_package/share/my_package/local_setup.bash
+[1.163s] -- Up-to-date: /home/hcs/ros2_ws/install/my_package/share/my_package/local_setup.sh
+[1.163s] -- Up-to-date: /home/hcs/ros2_ws/install/my_package/share/my_package/local_setup.zsh
+[1.163s] -- Installing: /home/hcs/ros2_ws/install/my_package/share/my_package/local_setup.dsv
+[1.164s] -- Installing: /home/hcs/ros2_ws/install/my_package/share/my_package/package.dsv
+[1.164s] -- Up-to-date: /home/hcs/ros2_ws/install/my_package/share/ament_index/resource_index/packages/my_package
+[1.165s] -- Installing: /home/hcs/ros2_ws/install/my_package/share/my_package/cmake/my_packageConfig.cmake
+[1.165s] -- Installing: /home/hcs/ros2_ws/install/my_package/share/my_package/cmake/my_packageConfig-version.cmake
+[1.165s] -- Installing: /home/hcs/ros2_ws/install/my_package/share/my_package/package.xml
+[1.167s] Invoked command in '/home/hcs/ros2_ws/build/my_package' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hcs/turtlebot3_ws/install/turtlebot3_teleop:/home/hcs/turtlebot3_ws/install/turtlebot3_navigation2:/home/hcs/turtlebot3_ws/install/turtlebot3_example:/home/hcs/turtlebot3_ws/install/turtlebot3_description:/home/hcs/turtlebot3_ws/install/turtlebot3_cartographer:/opt/ros/humble /usr/bin/cmake --install /home/hcs/ros2_ws/build/my_package

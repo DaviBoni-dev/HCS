@@ -1,0 +1,2 @@
+Invoking command in '/home/hcs/Davi/ros2_ws/build/vwalker_hri': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/hcs/Davi/ros2_ws/src/vwalker_hri -DCMAKE_INSTALL_PREFIX=/home/hcs/Davi/ros2_ws/install/vwalker_hri
+Invoked command in '/home/hcs/Davi/ros2_ws/build/vwalker_hri' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/hcs/Davi/ros2_ws/src/vwalker_hri -DCMAKE_INSTALL_PREFIX=/home/hcs/Davi/ros2_ws/install/vwalker_hri

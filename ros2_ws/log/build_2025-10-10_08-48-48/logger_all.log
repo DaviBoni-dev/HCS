@@ -1,0 +1,221 @@
+[0.201s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.201s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=12, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7dbb03859de0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7dbb03966ce0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7dbb03966ce0>>, mixin_verb=('build',))
+[0.525s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.525s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.525s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.525s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.525s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.525s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.525s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/hcs/ros2_ws'
+[0.525s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.525s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.525s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.525s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.525s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.525s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.526s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.526s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.526s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.539s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.539s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.539s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.539s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.539s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.539s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.539s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.539s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.540s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.540s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.540s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.540s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.540s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.540s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.540s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.540s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.540s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.540s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_package) by extensions ['ignore', 'ignore_ament_install']
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_package) by extension 'ignore'
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_package) by extension 'ignore_ament_install'
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_package) by extensions ['colcon_pkg']
+[0.542s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_package) by extension 'colcon_pkg'
+[0.542s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_package) by extensions ['colcon_meta']
+[0.542s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_package) by extension 'colcon_meta'
+[0.542s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_package) by extensions ['ros']
+[0.542s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_package) by extension 'ros'
+[0.545s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_package' with type 'ros.ament_cmake' and name 'my_package'
+[0.546s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials) by extensions ['ignore', 'ignore_ament_install']
+[0.546s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials) by extension 'ignore'
+[0.546s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials) by extension 'ignore_ament_install'
+[0.546s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials) by extensions ['colcon_pkg']
+[0.546s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials) by extension 'colcon_pkg'
+[0.546s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials) by extensions ['colcon_meta']
+[0.546s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials) by extension 'colcon_meta'
+[0.546s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials) by extensions ['ros']
+[0.546s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials) by extension 'ros'
+[0.546s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials) by extensions ['cmake', 'python']
+[0.546s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials) by extension 'cmake'
+[0.546s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials) by extension 'python'
+[0.546s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials) by extensions ['python_setup_py']
+[0.546s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials) by extension 'python_setup_py'
+[0.547s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials/ros_tutorials) by extensions ['ignore', 'ignore_ament_install']
+[0.547s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials/ros_tutorials) by extension 'ignore'
+[0.547s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials/ros_tutorials) ignored
+[0.547s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials/roscpp_tutorials) by extensions ['ignore', 'ignore_ament_install']
+[0.547s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials/roscpp_tutorials) by extension 'ignore'
+[0.547s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials/roscpp_tutorials) ignored
+[0.548s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials/rospy_tutorials) by extensions ['ignore', 'ignore_ament_install']
+[0.548s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials/rospy_tutorials) by extension 'ignore'
+[0.548s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials/rospy_tutorials) ignored
+[0.548s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials/turtlesim) by extensions ['ignore', 'ignore_ament_install']
+[0.548s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials/turtlesim) by extension 'ignore'
+[0.548s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials/turtlesim) by extension 'ignore_ament_install'
+[0.549s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials/turtlesim) by extensions ['colcon_pkg']
+[0.549s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials/turtlesim) by extension 'colcon_pkg'
+[0.549s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials/turtlesim) by extensions ['colcon_meta']
+[0.549s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials/turtlesim) by extension 'colcon_meta'
+[0.549s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials/turtlesim) by extensions ['ros']
+[0.549s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials/turtlesim) by extension 'ros'
+[0.550s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ros_tutorials/turtlesim' with type 'ros.ament_cmake' and name 'turtlesim'
+[0.550s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.551s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.551s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.551s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.551s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.595s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.595s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.600s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 299 installed packages in /opt/ros/humble
+[0.602s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.661s] WARNING:colcon.colcon_core.package_selection:Some selected packages are already built in one or more underlay workspaces:
+	'turtlesim' is in: /opt/ros/humble
+If a package in a merged underlay workspace is overridden and it installs headers, then all packages in the overlay must sort their include directories by workspace order. Failure to do so may result in build failures or undefined behavior at run time.
+If the overridden package is used by another package in any underlay, then the overriding package in the overlay must be API and ABI compatible or undefined behavior at run time may occur.
+
+If you understand the risks and want to override a package anyways, add the following to the command line:
+	--allow-overriding turtlesim
+
+This may be promoted to an error in a future release of colcon-override-check.
+[0.662s] Level 5:colcon.colcon_core.verb:set package 'my_package' build argument 'cmake_args' from command line to 'None'
+[0.662s] Level 5:colcon.colcon_core.verb:set package 'my_package' build argument 'cmake_target' from command line to 'None'
+[0.662s] Level 5:colcon.colcon_core.verb:set package 'my_package' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.662s] Level 5:colcon.colcon_core.verb:set package 'my_package' build argument 'cmake_clean_cache' from command line to 'False'
+[0.662s] Level 5:colcon.colcon_core.verb:set package 'my_package' build argument 'cmake_clean_first' from command line to 'False'
+[0.662s] Level 5:colcon.colcon_core.verb:set package 'my_package' build argument 'cmake_force_configure' from command line to 'False'
+[0.662s] Level 5:colcon.colcon_core.verb:set package 'my_package' build argument 'ament_cmake_args' from command line to 'None'
+[0.662s] Level 5:colcon.colcon_core.verb:set package 'my_package' build argument 'catkin_cmake_args' from command line to 'None'
+[0.662s] Level 5:colcon.colcon_core.verb:set package 'my_package' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.663s] DEBUG:colcon.colcon_core.verb:Building package 'my_package' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hcs/ros2_ws/build/my_package', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hcs/ros2_ws/install/my_package', 'merge_install': False, 'path': '/home/hcs/ros2_ws/src/my_package', 'symlink_install': False, 'test_result_base': None}
+[0.663s] Level 5:colcon.colcon_core.verb:set package 'turtlesim' build argument 'cmake_args' from command line to 'None'
+[0.663s] Level 5:colcon.colcon_core.verb:set package 'turtlesim' build argument 'cmake_target' from command line to 'None'
+[0.663s] Level 5:colcon.colcon_core.verb:set package 'turtlesim' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.663s] Level 5:colcon.colcon_core.verb:set package 'turtlesim' build argument 'cmake_clean_cache' from command line to 'False'
+[0.663s] Level 5:colcon.colcon_core.verb:set package 'turtlesim' build argument 'cmake_clean_first' from command line to 'False'
+[0.663s] Level 5:colcon.colcon_core.verb:set package 'turtlesim' build argument 'cmake_force_configure' from command line to 'False'
+[0.663s] Level 5:colcon.colcon_core.verb:set package 'turtlesim' build argument 'ament_cmake_args' from command line to 'None'
+[0.663s] Level 5:colcon.colcon_core.verb:set package 'turtlesim' build argument 'catkin_cmake_args' from command line to 'None'
+[0.663s] Level 5:colcon.colcon_core.verb:set package 'turtlesim' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.663s] DEBUG:colcon.colcon_core.verb:Building package 'turtlesim' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hcs/ros2_ws/build/turtlesim', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hcs/ros2_ws/install/turtlesim', 'merge_install': False, 'path': '/home/hcs/ros2_ws/src/ros_tutorials/turtlesim', 'symlink_install': False, 'test_result_base': None}
+[0.663s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.665s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.665s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/hcs/ros2_ws/src/my_package' with build type 'ament_cmake'
+[0.665s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/hcs/ros2_ws/src/my_package'
+[0.672s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.672s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.672s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.678s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/hcs/ros2_ws/src/ros_tutorials/turtlesim' with build type 'ament_cmake'
+[0.678s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/hcs/ros2_ws/src/ros_tutorials/turtlesim'
+[0.678s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.678s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.689s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hcs/ros2_ws/build/my_package': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/hcs/ros2_ws/src/my_package -DCMAKE_INSTALL_PREFIX=/home/hcs/ros2_ws/install/my_package
+[0.697s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hcs/ros2_ws/build/turtlesim': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hcs/ros2_ws/build/turtlesim -- -j12 -l12
+[1.476s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hcs/ros2_ws/build/turtlesim' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hcs/ros2_ws/build/turtlesim -- -j12 -l12
+[1.490s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hcs/ros2_ws/build/turtlesim': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hcs/ros2_ws/build/turtlesim
+[1.633s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(turtlesim)
+[1.633s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hcs/ros2_ws/build/turtlesim' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hcs/ros2_ws/build/turtlesim
+[1.639s] Level 1:colcon.colcon_core.environment:checking '/home/hcs/ros2_ws/install/turtlesim' for CMake module files
+[1.641s] Level 1:colcon.colcon_core.environment:checking '/home/hcs/ros2_ws/install/turtlesim' for CMake config files
+[1.641s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlesim', 'cmake_prefix_path')
+[1.641s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hcs/ros2_ws/install/turtlesim/share/turtlesim/hook/cmake_prefix_path.ps1'
+[1.642s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hcs/ros2_ws/install/turtlesim/share/turtlesim/hook/cmake_prefix_path.dsv'
+[1.643s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hcs/ros2_ws/install/turtlesim/share/turtlesim/hook/cmake_prefix_path.sh'
+[1.644s] Level 1:colcon.colcon_core.environment:checking '/home/hcs/ros2_ws/install/turtlesim/lib'
+[1.644s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlesim', 'ld_library_path_lib')
+[1.645s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hcs/ros2_ws/install/turtlesim/share/turtlesim/hook/ld_library_path_lib.ps1'
+[1.645s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hcs/ros2_ws/install/turtlesim/share/turtlesim/hook/ld_library_path_lib.dsv'
+[1.646s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hcs/ros2_ws/install/turtlesim/share/turtlesim/hook/ld_library_path_lib.sh'
+[1.646s] Level 1:colcon.colcon_core.environment:checking '/home/hcs/ros2_ws/install/turtlesim/bin'
+[1.646s] Level 1:colcon.colcon_core.environment:checking '/home/hcs/ros2_ws/install/turtlesim/lib/pkgconfig/turtlesim.pc'
+[1.646s] Level 1:colcon.colcon_core.environment:checking '/home/hcs/ros2_ws/install/turtlesim/lib/python3.10/site-packages'
+[1.647s] Level 1:colcon.colcon_core.environment:checking '/home/hcs/ros2_ws/install/turtlesim/bin'
+[1.647s] INFO:colcon.colcon_core.shell:Creating package script '/home/hcs/ros2_ws/install/turtlesim/share/turtlesim/package.ps1'
+[1.648s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/hcs/ros2_ws/install/turtlesim/share/turtlesim/package.dsv'
+[1.650s] INFO:colcon.colcon_core.shell:Creating package script '/home/hcs/ros2_ws/install/turtlesim/share/turtlesim/package.sh'
+[1.653s] INFO:colcon.colcon_core.shell:Creating package script '/home/hcs/ros2_ws/install/turtlesim/share/turtlesim/package.bash'
+[1.654s] INFO:colcon.colcon_core.shell:Creating package script '/home/hcs/ros2_ws/install/turtlesim/share/turtlesim/package.zsh'
+[1.655s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/hcs/ros2_ws/install/turtlesim/share/colcon-core/packages/turtlesim)
+[1.656s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(turtlesim)
+[1.657s] Level 1:colcon.colcon_core.environment:checking '/home/hcs/ros2_ws/install/turtlesim' for CMake module files
+[1.658s] Level 1:colcon.colcon_core.environment:checking '/home/hcs/ros2_ws/install/turtlesim' for CMake config files
+[1.658s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlesim', 'cmake_prefix_path')
+[1.658s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hcs/ros2_ws/install/turtlesim/share/turtlesim/hook/cmake_prefix_path.ps1'
+[1.659s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hcs/ros2_ws/install/turtlesim/share/turtlesim/hook/cmake_prefix_path.dsv'
+[1.660s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hcs/ros2_ws/install/turtlesim/share/turtlesim/hook/cmake_prefix_path.sh'
+[1.661s] Level 1:colcon.colcon_core.environment:checking '/home/hcs/ros2_ws/install/turtlesim/lib'
+[1.662s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlesim', 'ld_library_path_lib')
+[1.662s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hcs/ros2_ws/install/turtlesim/share/turtlesim/hook/ld_library_path_lib.ps1'
+[1.663s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hcs/ros2_ws/install/turtlesim/share/turtlesim/hook/ld_library_path_lib.dsv'
+[1.664s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hcs/ros2_ws/install/turtlesim/share/turtlesim/hook/ld_library_path_lib.sh'
+[1.665s] Level 1:colcon.colcon_core.environment:checking '/home/hcs/ros2_ws/install/turtlesim/bin'
+[1.666s] Level 1:colcon.colcon_core.environment:checking '/home/hcs/ros2_ws/install/turtlesim/lib/pkgconfig/turtlesim.pc'
+[1.666s] Level 1:colcon.colcon_core.environment:checking '/home/hcs/ros2_ws/install/turtlesim/lib/python3.10/site-packages'
+[1.666s] Level 1:colcon.colcon_core.environment:checking '/home/hcs/ros2_ws/install/turtlesim/bin'
+[1.667s] INFO:colcon.colcon_core.shell:Creating package script '/home/hcs/ros2_ws/install/turtlesim/share/turtlesim/package.ps1'
+[1.669s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/hcs/ros2_ws/install/turtlesim/share/turtlesim/package.dsv'
+[1.670s] INFO:colcon.colcon_core.shell:Creating package script '/home/hcs/ros2_ws/install/turtlesim/share/turtlesim/package.sh'
+[1.671s] INFO:colcon.colcon_core.shell:Creating package script '/home/hcs/ros2_ws/install/turtlesim/share/turtlesim/package.bash'
+[1.672s] INFO:colcon.colcon_core.shell:Creating package script '/home/hcs/ros2_ws/install/turtlesim/share/turtlesim/package.zsh'
+[1.673s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/hcs/ros2_ws/install/turtlesim/share/colcon-core/packages/turtlesim)
+[2.073s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete was interrupted
+[2.073s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete again
+[2.077s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hcs/ros2_ws/build/my_package' returned '-2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/hcs/ros2_ws/src/my_package -DCMAKE_INSTALL_PREFIX=/home/hcs/ros2_ws/install/my_package
+[2.096s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_package)
+[2.096s] Level 1:colcon.colcon_core.environment:checking '/home/hcs/ros2_ws/install/my_package' for CMake module files
+[2.097s] Level 1:colcon.colcon_core.environment:checking '/home/hcs/ros2_ws/install/my_package' for CMake config files
+[2.097s] Level 1:colcon.colcon_core.environment:checking '/home/hcs/ros2_ws/install/my_package/bin'
+[2.098s] Level 1:colcon.colcon_core.environment:checking '/home/hcs/ros2_ws/install/my_package/lib/pkgconfig/my_package.pc'
+[2.098s] Level 1:colcon.colcon_core.environment:checking '/home/hcs/ros2_ws/install/my_package/lib/python3.10/site-packages'
+[2.098s] Level 1:colcon.colcon_core.environment:checking '/home/hcs/ros2_ws/install/my_package/bin'
+[2.099s] INFO:colcon.colcon_core.shell:Creating package script '/home/hcs/ros2_ws/install/my_package/share/my_package/package.ps1'
+[2.100s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/hcs/ros2_ws/install/my_package/share/my_package/package.dsv'
+[2.101s] INFO:colcon.colcon_core.shell:Creating package script '/home/hcs/ros2_ws/install/my_package/share/my_package/package.sh'
+[2.101s] INFO:colcon.colcon_core.shell:Creating package script '/home/hcs/ros2_ws/install/my_package/share/my_package/package.bash'
+[2.102s] INFO:colcon.colcon_core.shell:Creating package script '/home/hcs/ros2_ws/install/my_package/share/my_package/package.zsh'
+[2.103s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/hcs/ros2_ws/install/my_package/share/colcon-core/packages/my_package)
+[2.113s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished
+[2.114s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[2.114s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[2.114s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[2.128s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[2.128s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[2.128s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[2.181s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[2.181s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hcs/ros2_ws/install/local_setup.ps1'
+[2.183s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/hcs/ros2_ws/install/_local_setup_util_ps1.py'
+[2.186s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hcs/ros2_ws/install/setup.ps1'
+[2.188s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hcs/ros2_ws/install/local_setup.sh'
+[2.189s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/hcs/ros2_ws/install/_local_setup_util_sh.py'
+[2.190s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hcs/ros2_ws/install/setup.sh'
+[2.192s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hcs/ros2_ws/install/local_setup.bash'
+[2.193s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hcs/ros2_ws/install/setup.bash'
+[2.194s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hcs/ros2_ws/install/local_setup.zsh'
+[2.195s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hcs/ros2_ws/install/setup.zsh'

@@ -1,0 +1,4 @@
+source;share/vwalker_hri/local_setup.bash
+source;share/vwalker_hri/local_setup.dsv
+source;share/vwalker_hri/local_setup.sh
+source;share/vwalker_hri/local_setup.zsh

@@ -1,0 +1,273 @@
+[0.000000] (-) TimerEvent: {}
+[0.000401] (-) JobUnselected: {'identifier': 'my_package'}
+[0.000455] (-) JobUnselected: {'identifier': 'turtlesim'}
+[0.000499] (cpp_pubsub) JobQueued: {'identifier': 'cpp_pubsub', 'dependencies': OrderedDict()}
+[0.000721] (cpp_pubsub) JobStarted: {'identifier': 'cpp_pubsub'}
+[0.012648] (cpp_pubsub) JobProgress: {'identifier': 'cpp_pubsub', 'progress': 'cmake'}
+[0.013703] (cpp_pubsub) Command: {'cmd': ['/usr/bin/cmake', '/home/hcs/ros2_ws/src/cpp_pubsub', '-DCMAKE_INSTALL_PREFIX=/home/hcs/ros2_ws/install/cpp_pubsub'], 'cwd': '/home/hcs/ros2_ws/build/cpp_pubsub', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'hcs'), ('LC_TIME', 'pt_BR.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/hcs/ros2_ws/install/turtlesim/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/hcs'), ('OLDPWD', '/home/hcs/ros2_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'pt_BR.UTF-8'), ('MANAGERPID', '1788'), ('LC_CTYPE', 'pt_BR.UTF-8'), ('SYSTEMD_EXEC_PID', '2146'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '5070'), ('_colcon_cd_root', '/opt/ros/humble/'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/hcs/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hcs'), ('JOURNAL_STREAM', '8:20580'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'hcs'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/lib/dotnet/dotnet:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/hcs/.dotnet/tools'), ('SESSION_MANAGER', 'local/hcs-MacPro1:@/tmp/.ICE-unix/1920,unix/hcs-MacPro1:/tmp/.ICE-unix/1920'), ('INVOCATION_ID', 'aa50e5148bdc42ed8790ca3af8afe344'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'pt_BR.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('DOTNET_BUNDLE_EXTRACT_BASE_DIR', '/home/hcs/.cache/dotnet_bundle_extract'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'pt_BR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.G849D3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/hcs/ros2_ws/install/turtlesim:/home/hcs/ros2_ws/install/my_package:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'pt_BR.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:069aada0-be3f-4b73-a6b0-7b9baec003f1'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'pt_BR.UTF-8'), ('LC_IDENTIFICATION', 'pt_BR.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/hcs/ros2_ws/build/cpp_pubsub'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/hcs/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'pt_BR.UTF-8'), ('LC_PAPER', 'pt_BR.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/hcs/ros2_ws/install/turtlesim:/home/hcs/ros2_ws/install/my_package:/opt/ros/humble')]), 'shell': False}
+[0.039730] (cpp_pubsub) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.099247] (-) TimerEvent: {}
+[0.199689] (-) TimerEvent: {}
+[0.300267] (-) TimerEvent: {}
+[0.311669] (cpp_pubsub) StdoutLine: {'line': b'-- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.370978] (cpp_pubsub) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.377477] (cpp_pubsub) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.389130] (cpp_pubsub) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.400329] (-) TimerEvent: {}
+[0.402577] (cpp_pubsub) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.419831] (cpp_pubsub) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.463658] (cpp_pubsub) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.465373] (cpp_pubsub) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.500434] (-) TimerEvent: {}
+[0.594439] (cpp_pubsub) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.600525] (-) TimerEvent: {}
+[0.700887] (-) TimerEvent: {}
+[0.801371] (-) TimerEvent: {}
+[0.807573] (cpp_pubsub) StdoutLine: {'line': b'-- Configuring done\n'}
+[0.820244] (cpp_pubsub) StdoutLine: {'line': b'-- Generating done\n'}
+[0.825150] (cpp_pubsub) StdoutLine: {'line': b'-- Build files have been written to: /home/hcs/ros2_ws/build/cpp_pubsub\n'}
+[0.833106] (cpp_pubsub) CommandEnded: {'returncode': 0}
+[0.833805] (cpp_pubsub) JobProgress: {'identifier': 'cpp_pubsub', 'progress': 'build'}
+[0.834708] (cpp_pubsub) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/hcs/ros2_ws/build/cpp_pubsub', '--', '-j12', '-l12'], 'cwd': '/home/hcs/ros2_ws/build/cpp_pubsub', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'hcs'), ('LC_TIME', 'pt_BR.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/hcs/ros2_ws/install/turtlesim/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/hcs'), ('OLDPWD', '/home/hcs/ros2_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'pt_BR.UTF-8'), ('MANAGERPID', '1788'), ('LC_CTYPE', 'pt_BR.UTF-8'), ('SYSTEMD_EXEC_PID', '2146'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '5070'), ('_colcon_cd_root', '/opt/ros/humble/'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/hcs/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hcs'), ('JOURNAL_STREAM', '8:20580'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'hcs'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/lib/dotnet/dotnet:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/hcs/.dotnet/tools'), ('SESSION_MANAGER', 'local/hcs-MacPro1:@/tmp/.ICE-unix/1920,unix/hcs-MacPro1:/tmp/.ICE-unix/1920'), ('INVOCATION_ID', 'aa50e5148bdc42ed8790ca3af8afe344'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'pt_BR.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('DOTNET_BUNDLE_EXTRACT_BASE_DIR', '/home/hcs/.cache/dotnet_bundle_extract'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'pt_BR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.G849D3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/hcs/ros2_ws/install/turtlesim:/home/hcs/ros2_ws/install/my_package:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'pt_BR.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:069aada0-be3f-4b73-a6b0-7b9baec003f1'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'pt_BR.UTF-8'), ('LC_IDENTIFICATION', 'pt_BR.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/hcs/ros2_ws/build/cpp_pubsub'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/hcs/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'pt_BR.UTF-8'), ('LC_PAPER', 'pt_BR.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/hcs/ros2_ws/install/turtlesim:/home/hcs/ros2_ws/install/my_package:/opt/ros/humble')]), 'shell': False}
+[0.901538] (-) TimerEvent: {}
+[0.919940] (cpp_pubsub) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/listener.dir/src/subscriber_member_function.cpp.o\x1b[0m\n'}
+[0.920271] (cpp_pubsub) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/talker.dir/src/publisher_member_function.cpp.o\x1b[0m\n'}
+[1.001654] (-) TimerEvent: {}
+[1.102053] (-) TimerEvent: {}
+[1.202439] (-) TimerEvent: {}
+[1.302897] (-) TimerEvent: {}
+[1.403520] (-) TimerEvent: {}
+[1.504101] (-) TimerEvent: {}
+[1.604448] (-) TimerEvent: {}
+[1.704785] (-) TimerEvent: {}
+[1.805111] (-) TimerEvent: {}
+[1.905459] (-) TimerEvent: {}
+[2.005795] (-) TimerEvent: {}
+[2.106134] (-) TimerEvent: {}
+[2.206487] (-) TimerEvent: {}
+[2.306814] (-) TimerEvent: {}
+[2.407145] (-) TimerEvent: {}
+[2.507479] (-) TimerEvent: {}
+[2.607806] (-) TimerEvent: {}
+[2.708149] (-) TimerEvent: {}
+[2.808482] (-) TimerEvent: {}
+[2.908808] (-) TimerEvent: {}
+[3.009130] (-) TimerEvent: {}
+[3.109450] (-) TimerEvent: {}
+[3.209787] (-) TimerEvent: {}
+[3.310124] (-) TimerEvent: {}
+[3.410552] (-) TimerEvent: {}
+[3.511196] (-) TimerEvent: {}
+[3.611825] (-) TimerEvent: {}
+[3.712441] (-) TimerEvent: {}
+[3.813104] (-) TimerEvent: {}
+[3.913736] (-) TimerEvent: {}
+[4.014376] (-) TimerEvent: {}
+[4.115029] (-) TimerEvent: {}
+[4.215680] (-) TimerEvent: {}
+[4.316346] (-) TimerEvent: {}
+[4.417013] (-) TimerEvent: {}
+[4.517716] (-) TimerEvent: {}
+[4.618374] (-) TimerEvent: {}
+[4.719094] (-) TimerEvent: {}
+[4.819719] (-) TimerEvent: {}
+[4.920367] (-) TimerEvent: {}
+[5.020998] (-) TimerEvent: {}
+[5.121610] (-) TimerEvent: {}
+[5.222280] (-) TimerEvent: {}
+[5.322912] (-) TimerEvent: {}
+[5.423546] (-) TimerEvent: {}
+[5.524209] (-) TimerEvent: {}
+[5.624844] (-) TimerEvent: {}
+[5.725466] (-) TimerEvent: {}
+[5.826114] (-) TimerEvent: {}
+[5.926767] (-) TimerEvent: {}
+[6.027398] (-) TimerEvent: {}
+[6.128046] (-) TimerEvent: {}
+[6.228676] (-) TimerEvent: {}
+[6.329341] (-) TimerEvent: {}
+[6.430010] (-) TimerEvent: {}
+[6.530642] (-) TimerEvent: {}
+[6.631297] (-) TimerEvent: {}
+[6.731931] (-) TimerEvent: {}
+[6.832558] (-) TimerEvent: {}
+[6.933233] (-) TimerEvent: {}
+[7.033882] (-) TimerEvent: {}
+[7.134488] (-) TimerEvent: {}
+[7.235174] (-) TimerEvent: {}
+[7.335845] (-) TimerEvent: {}
+[7.436479] (-) TimerEvent: {}
+[7.537136] (-) TimerEvent: {}
+[7.637792] (-) TimerEvent: {}
+[7.738429] (-) TimerEvent: {}
+[7.839066] (-) TimerEvent: {}
+[7.939708] (-) TimerEvent: {}
+[8.040383] (-) TimerEvent: {}
+[8.141039] (-) TimerEvent: {}
+[8.241673] (-) TimerEvent: {}
+[8.342254] (-) TimerEvent: {}
+[8.442586] (-) TimerEvent: {}
+[8.542999] (-) TimerEvent: {}
+[8.643619] (-) TimerEvent: {}
+[8.744264] (-) TimerEvent: {}
+[8.844818] (-) TimerEvent: {}
+[8.945149] (-) TimerEvent: {}
+[9.045474] (-) TimerEvent: {}
+[9.145809] (-) TimerEvent: {}
+[9.246131] (-) TimerEvent: {}
+[9.346457] (-) TimerEvent: {}
+[9.446793] (-) TimerEvent: {}
+[9.547120] (-) TimerEvent: {}
+[9.647446] (-) TimerEvent: {}
+[9.747795] (-) TimerEvent: {}
+[9.848222] (-) TimerEvent: {}
+[9.948874] (-) TimerEvent: {}
+[10.049503] (-) TimerEvent: {}
+[10.138418] (cpp_pubsub) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX executable talker\x1b[0m\n'}
+[10.149597] (-) TimerEvent: {}
+[10.249968] (-) TimerEvent: {}
+[10.350372] (-) TimerEvent: {}
+[10.444089] (cpp_pubsub) StdoutLine: {'line': b'[ 75%] Built target talker\n'}
+[10.450470] (-) TimerEvent: {}
+[10.550881] (-) TimerEvent: {}
+[10.651515] (-) TimerEvent: {}
+[10.752187] (-) TimerEvent: {}
+[10.852851] (-) TimerEvent: {}
+[10.953483] (-) TimerEvent: {}
+[11.054154] (-) TimerEvent: {}
+[11.154818] (-) TimerEvent: {}
+[11.255435] (-) TimerEvent: {}
+[11.356164] (-) TimerEvent: {}
+[11.456849] (-) TimerEvent: {}
+[11.557482] (-) TimerEvent: {}
+[11.658150] (-) TimerEvent: {}
+[11.758806] (-) TimerEvent: {}
+[11.859435] (-) TimerEvent: {}
+[11.960083] (-) TimerEvent: {}
+[12.060720] (-) TimerEvent: {}
+[12.161389] (-) TimerEvent: {}
+[12.262058] (-) TimerEvent: {}
+[12.362708] (-) TimerEvent: {}
+[12.463431] (-) TimerEvent: {}
+[12.564079] (-) TimerEvent: {}
+[12.664690] (-) TimerEvent: {}
+[12.765327] (-) TimerEvent: {}
+[12.865922] (-) TimerEvent: {}
+[12.966516] (-) TimerEvent: {}
+[13.067160] (-) TimerEvent: {}
+[13.167792] (-) TimerEvent: {}
+[13.268380] (-) TimerEvent: {}
+[13.368926] (-) TimerEvent: {}
+[13.469249] (-) TimerEvent: {}
+[13.569650] (-) TimerEvent: {}
+[13.670316] (-) TimerEvent: {}
+[13.771118] (-) TimerEvent: {}
+[13.871900] (-) TimerEvent: {}
+[13.972519] (-) TimerEvent: {}
+[14.073165] (-) TimerEvent: {}
+[14.173793] (-) TimerEvent: {}
+[14.274371] (-) TimerEvent: {}
+[14.374952] (-) TimerEvent: {}
+[14.475533] (-) TimerEvent: {}
+[14.576149] (-) TimerEvent: {}
+[14.676735] (-) TimerEvent: {}
+[14.777383] (-) TimerEvent: {}
+[14.877905] (-) TimerEvent: {}
+[14.978220] (-) TimerEvent: {}
+[15.078625] (-) TimerEvent: {}
+[15.179264] (-) TimerEvent: {}
+[15.279874] (-) TimerEvent: {}
+[15.380465] (-) TimerEvent: {}
+[15.481082] (-) TimerEvent: {}
+[15.581682] (-) TimerEvent: {}
+[15.682327] (-) TimerEvent: {}
+[15.783011] (-) TimerEvent: {}
+[15.883640] (-) TimerEvent: {}
+[15.984298] (-) TimerEvent: {}
+[16.084902] (-) TimerEvent: {}
+[16.185528] (-) TimerEvent: {}
+[16.286207] (-) TimerEvent: {}
+[16.386850] (-) TimerEvent: {}
+[16.487484] (-) TimerEvent: {}
+[16.588110] (-) TimerEvent: {}
+[16.688777] (-) TimerEvent: {}
+[16.789395] (-) TimerEvent: {}
+[16.890026] (-) TimerEvent: {}
+[16.990604] (-) TimerEvent: {}
+[17.091216] (-) TimerEvent: {}
+[17.191902] (-) TimerEvent: {}
+[17.292659] (-) TimerEvent: {}
+[17.393292] (-) TimerEvent: {}
+[17.493879] (-) TimerEvent: {}
+[17.594466] (-) TimerEvent: {}
+[17.695137] (-) TimerEvent: {}
+[17.795793] (-) TimerEvent: {}
+[17.896420] (-) TimerEvent: {}
+[17.997087] (-) TimerEvent: {}
+[18.097707] (-) TimerEvent: {}
+[18.198357] (-) TimerEvent: {}
+[18.299015] (-) TimerEvent: {}
+[18.399687] (-) TimerEvent: {}
+[18.500370] (-) TimerEvent: {}
+[18.600691] (-) TimerEvent: {}
+[18.701104] (-) TimerEvent: {}
+[18.801719] (-) TimerEvent: {}
+[18.902367] (-) TimerEvent: {}
+[19.003068] (-) TimerEvent: {}
+[19.103777] (-) TimerEvent: {}
+[19.204517] (-) TimerEvent: {}
+[19.305199] (-) TimerEvent: {}
+[19.405818] (-) TimerEvent: {}
+[19.506414] (-) TimerEvent: {}
+[19.607052] (-) TimerEvent: {}
+[19.707664] (-) TimerEvent: {}
+[19.808302] (-) TimerEvent: {}
+[19.908912] (-) TimerEvent: {}
+[20.009515] (-) TimerEvent: {}
+[20.110152] (-) TimerEvent: {}
+[20.210781] (-) TimerEvent: {}
+[20.311385] (-) TimerEvent: {}
+[20.412016] (-) TimerEvent: {}
+[20.512626] (-) TimerEvent: {}
+[20.613208] (-) TimerEvent: {}
+[20.713537] (-) TimerEvent: {}
+[20.813871] (-) TimerEvent: {}
+[20.914214] (-) TimerEvent: {}
+[21.014560] (-) TimerEvent: {}
+[21.111138] (cpp_pubsub) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable listener\x1b[0m\n'}
+[21.114714] (-) TimerEvent: {}
+[21.215220] (-) TimerEvent: {}
+[21.315636] (-) TimerEvent: {}
+[21.416288] (-) TimerEvent: {}
+[21.516898] (-) TimerEvent: {}
+[21.617515] (-) TimerEvent: {}
+[21.718152] (-) TimerEvent: {}
+[21.818801] (-) TimerEvent: {}
+[21.892985] (cpp_pubsub) StdoutLine: {'line': b'[100%] Built target listener\n'}
+[21.906590] (cpp_pubsub) CommandEnded: {'returncode': 0}
+[21.907558] (cpp_pubsub) JobProgress: {'identifier': 'cpp_pubsub', 'progress': 'install'}
+[21.918913] (-) TimerEvent: {}
+[21.928460] (cpp_pubsub) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/hcs/ros2_ws/build/cpp_pubsub'], 'cwd': '/home/hcs/ros2_ws/build/cpp_pubsub', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'hcs'), ('LC_TIME', 'pt_BR.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/hcs/ros2_ws/install/turtlesim/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/hcs'), ('OLDPWD', '/home/hcs/ros2_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'pt_BR.UTF-8'), ('MANAGERPID', '1788'), ('LC_CTYPE', 'pt_BR.UTF-8'), ('SYSTEMD_EXEC_PID', '2146'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '5070'), ('_colcon_cd_root', '/opt/ros/humble/'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/hcs/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hcs'), ('JOURNAL_STREAM', '8:20580'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'hcs'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/lib/dotnet/dotnet:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/hcs/.dotnet/tools'), ('SESSION_MANAGER', 'local/hcs-MacPro1:@/tmp/.ICE-unix/1920,unix/hcs-MacPro1:/tmp/.ICE-unix/1920'), ('INVOCATION_ID', 'aa50e5148bdc42ed8790ca3af8afe344'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'pt_BR.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('DOTNET_BUNDLE_EXTRACT_BASE_DIR', '/home/hcs/.cache/dotnet_bundle_extract'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'pt_BR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.G849D3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/hcs/ros2_ws/install/turtlesim:/home/hcs/ros2_ws/install/my_package:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'pt_BR.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:069aada0-be3f-4b73-a6b0-7b9baec003f1'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'pt_BR.UTF-8'), ('LC_IDENTIFICATION', 'pt_BR.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/hcs/ros2_ws/build/cpp_pubsub'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/hcs/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'pt_BR.UTF-8'), ('LC_PAPER', 'pt_BR.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/hcs/ros2_ws/install/turtlesim:/home/hcs/ros2_ws/install/my_package:/opt/ros/humble')]), 'shell': False}
+[21.940080] (cpp_pubsub) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[21.940679] (cpp_pubsub) StdoutLine: {'line': b'-- Installing: /home/hcs/ros2_ws/install/cpp_pubsub/lib/cpp_pubsub/talker\n'}
+[21.942656] (cpp_pubsub) StdoutLine: {'line': b'-- Set runtime path of "/home/hcs/ros2_ws/install/cpp_pubsub/lib/cpp_pubsub/talker" to ""\n'}
+[21.942877] (cpp_pubsub) StdoutLine: {'line': b'-- Installing: /home/hcs/ros2_ws/install/cpp_pubsub/lib/cpp_pubsub/listener\n'}
+[21.949007] (cpp_pubsub) StdoutLine: {'line': b'-- Set runtime path of "/home/hcs/ros2_ws/install/cpp_pubsub/lib/cpp_pubsub/listener" to ""\n'}
+[21.949519] (cpp_pubsub) StdoutLine: {'line': b'-- Installing: /home/hcs/ros2_ws/install/cpp_pubsub/share/ament_index/resource_index/package_run_dependencies/cpp_pubsub\n'}
+[21.949988] (cpp_pubsub) StdoutLine: {'line': b'-- Installing: /home/hcs/ros2_ws/install/cpp_pubsub/share/ament_index/resource_index/parent_prefix_path/cpp_pubsub\n'}
+[21.950427] (cpp_pubsub) StdoutLine: {'line': b'-- Installing: /home/hcs/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/environment/ament_prefix_path.sh\n'}
+[21.950711] (cpp_pubsub) StdoutLine: {'line': b'-- Installing: /home/hcs/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/environment/ament_prefix_path.dsv\n'}
+[21.951131] (cpp_pubsub) StdoutLine: {'line': b'-- Installing: /home/hcs/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/environment/path.sh\n'}
+[21.951433] (cpp_pubsub) StdoutLine: {'line': b'-- Installing: /home/hcs/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/environment/path.dsv\n'}
+[21.951818] (cpp_pubsub) StdoutLine: {'line': b'-- Installing: /home/hcs/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/local_setup.bash\n'}
+[21.951977] (cpp_pubsub) StdoutLine: {'line': b'-- Installing: /home/hcs/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/local_setup.sh\n'}
+[21.952137] (cpp_pubsub) StdoutLine: {'line': b'-- Installing: /home/hcs/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/local_setup.zsh\n'}
+[21.952320] (cpp_pubsub) StdoutLine: {'line': b'-- Installing: /home/hcs/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/local_setup.dsv\n'}
+[21.952486] (cpp_pubsub) StdoutLine: {'line': b'-- Installing: /home/hcs/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/package.dsv\n'}
+[21.952792] (cpp_pubsub) StdoutLine: {'line': b'-- Installing: /home/hcs/ros2_ws/install/cpp_pubsub/share/ament_index/resource_index/packages/cpp_pubsub\n'}
+[21.953109] (cpp_pubsub) StdoutLine: {'line': b'-- Installing: /home/hcs/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/cmake/cpp_pubsubConfig.cmake\n'}
+[21.953595] (cpp_pubsub) StdoutLine: {'line': b'-- Installing: /home/hcs/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/cmake/cpp_pubsubConfig-version.cmake\n'}
+[21.954054] (cpp_pubsub) StdoutLine: {'line': b'-- Installing: /home/hcs/ros2_ws/install/cpp_pubsub/share/cpp_pubsub/package.xml\n'}
+[21.957916] (cpp_pubsub) CommandEnded: {'returncode': 0}
+[22.011275] (cpp_pubsub) JobEnded: {'identifier': 'cpp_pubsub', 'rc': 0}
+[22.012844] (-) EventReactorShutdown: {}

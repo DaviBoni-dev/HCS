@@ -1,0 +1,24 @@
+[0.025s] Invoking command in '/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics -- -j12 -l12
+[0.106s] [35m[1mConsolidate compiler generated dependencies of target proxemics[0m
+[0.140s] [ 50%] [32mBuilding CXX object CMakeFiles/proxemics.dir/src/proxemics_node.cpp.o[0m
+[5.931s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:[m[K In member function ‘[01m[Kvoid SubscriberNode::topic_callback(sensor_msgs::msg::LaserScan_<std::allocator<void> >::SharedPtr)[m[K’:
+[5.931s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:107:41:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K,[m[K’ or ‘[01m[K;[m[K’ before ‘[01m[Kif[m[K’
+[5.931s]   107 |                              [01;31m[Kif[m[K(dist >= 0 || detected){
+[5.932s]       |                              [01;31m[K^~[m[K
+[5.932s] 
+[5.932s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:105:46:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kdetected[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[5.932s]   105 |                         bool [01;35m[Kdetected[m[K = preprocess_scan(range, next_range, msg->angle_increment)
+[5.932s]       |                              [01;35m[K^~~~~~~~[m[K
+[5.932s] 
+[5.933s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:92:48:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kdist[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[5.933s]    92 |                       double [01;35m[Kdist[m[K = r - range;
+[5.933s]       |                              [01;35m[K^~~~[m[K
+[5.933s] 
+[5.934s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:93:48:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kalfa[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[5.934s]    93 |                         double [01;35m[Kalfa[m[K = 0;
+[5.934s]       |                                [01;35m[K^~~~[m[K
+[5.934s] 
+[13.359s] gmake[2]: *** [CMakeFiles/proxemics.dir/build.make:76: CMakeFiles/proxemics.dir/src/proxemics_node.cpp.o] Error 1
+[13.360s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/proxemics.dir/all] Error 2
+[13.360s] gmake: *** [Makefile:146: all] Error 2
+[13.365s] Invoked command in '/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics -- -j12 -l12
