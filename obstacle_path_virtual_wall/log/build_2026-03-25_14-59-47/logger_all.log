@@ -1,0 +1,104 @@
+[0.142s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.143s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=12, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x72990855a6e0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x72990855a110>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x72990855a110>>, mixin_verb=('build',))
+[0.740s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.740s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.740s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.740s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.740s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.741s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.741s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/hcs/Davi/obstacle_path_virtual_wall'
+[0.741s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.741s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.742s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.742s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.742s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.742s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.742s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.743s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.743s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.791s] DEBUG:colcon.colcon_core.package_identification:Package '.' with type 'ros.ament_cmake' and name 'obstacle_path_virtual_wall'
+[0.791s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.791s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.791s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.792s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.792s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.879s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.879s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.885s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/hcs/Davi/obstacle_path_virtual_wall/install
+[0.891s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 386 installed packages in /opt/ros/humble
+[0.900s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[1.115s] Level 5:colcon.colcon_core.verb:set package 'obstacle_path_virtual_wall' build argument 'cmake_args' from command line to 'None'
+[1.115s] Level 5:colcon.colcon_core.verb:set package 'obstacle_path_virtual_wall' build argument 'cmake_target' from command line to 'None'
+[1.116s] Level 5:colcon.colcon_core.verb:set package 'obstacle_path_virtual_wall' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.116s] Level 5:colcon.colcon_core.verb:set package 'obstacle_path_virtual_wall' build argument 'cmake_clean_cache' from command line to 'False'
+[1.116s] Level 5:colcon.colcon_core.verb:set package 'obstacle_path_virtual_wall' build argument 'cmake_clean_first' from command line to 'False'
+[1.116s] Level 5:colcon.colcon_core.verb:set package 'obstacle_path_virtual_wall' build argument 'cmake_force_configure' from command line to 'False'
+[1.116s] Level 5:colcon.colcon_core.verb:set package 'obstacle_path_virtual_wall' build argument 'ament_cmake_args' from command line to 'None'
+[1.116s] Level 5:colcon.colcon_core.verb:set package 'obstacle_path_virtual_wall' build argument 'catkin_cmake_args' from command line to 'None'
+[1.116s] Level 5:colcon.colcon_core.verb:set package 'obstacle_path_virtual_wall' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.116s] DEBUG:colcon.colcon_core.verb:Building package 'obstacle_path_virtual_wall' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall', 'merge_install': False, 'path': '/home/hcs/Davi/obstacle_path_virtual_wall', 'symlink_install': True, 'test_result_base': None}
+[1.117s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[1.119s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[1.120s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/hcs/Davi/obstacle_path_virtual_wall' with build type 'ament_cmake'
+[1.120s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/hcs/Davi/obstacle_path_virtual_wall'
+[1.123s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[1.123s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.124s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.138s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall -- -j12 -l12
+[37.831s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall -- -j12 -l12
+[37.850s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall
+[37.891s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(obstacle_path_virtual_wall)
+[37.894s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall
+[37.901s] Level 1:colcon.colcon_core.environment:checking '/home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall' for CMake module files
+[37.903s] Level 1:colcon.colcon_core.environment:checking '/home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall' for CMake config files
+[37.904s] Level 1:colcon.colcon_core.shell:create_environment_hook('obstacle_path_virtual_wall', 'cmake_prefix_path')
+[37.904s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/hook/cmake_prefix_path.ps1'
+[37.907s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/hook/cmake_prefix_path.dsv'
+[37.908s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/hook/cmake_prefix_path.sh'
+[37.911s] Level 1:colcon.colcon_core.environment:checking '/home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/lib'
+[37.912s] Level 1:colcon.colcon_core.environment:checking '/home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/bin'
+[37.912s] Level 1:colcon.colcon_core.environment:checking '/home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/lib/pkgconfig/obstacle_path_virtual_wall.pc'
+[37.913s] Level 1:colcon.colcon_core.environment:checking '/home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/lib/python3.10/site-packages'
+[37.914s] Level 1:colcon.colcon_core.environment:checking '/home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/bin'
+[37.915s] INFO:colcon.colcon_core.shell:Creating package script '/home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/package.ps1'
+[37.918s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/package.dsv'
+[37.920s] INFO:colcon.colcon_core.shell:Creating package script '/home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/package.sh'
+[37.922s] INFO:colcon.colcon_core.shell:Creating package script '/home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/package.bash'
+[37.925s] INFO:colcon.colcon_core.shell:Creating package script '/home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/package.zsh'
+[37.927s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/colcon-core/packages/obstacle_path_virtual_wall)
+[37.929s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(obstacle_path_virtual_wall)
+[37.930s] Level 1:colcon.colcon_core.environment:checking '/home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall' for CMake module files
+[37.932s] Level 1:colcon.colcon_core.environment:checking '/home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall' for CMake config files
+[37.932s] Level 1:colcon.colcon_core.shell:create_environment_hook('obstacle_path_virtual_wall', 'cmake_prefix_path')
+[37.933s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/hook/cmake_prefix_path.ps1'
+[37.934s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/hook/cmake_prefix_path.dsv'
+[37.936s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/hook/cmake_prefix_path.sh'
+[37.937s] Level 1:colcon.colcon_core.environment:checking '/home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/lib'
+[37.937s] Level 1:colcon.colcon_core.environment:checking '/home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/bin'
+[37.938s] Level 1:colcon.colcon_core.environment:checking '/home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/lib/pkgconfig/obstacle_path_virtual_wall.pc'
+[37.938s] Level 1:colcon.colcon_core.environment:checking '/home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/lib/python3.10/site-packages'
+[37.939s] Level 1:colcon.colcon_core.environment:checking '/home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/bin'
+[37.940s] INFO:colcon.colcon_core.shell:Creating package script '/home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/package.ps1'
+[37.942s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/package.dsv'
+[37.944s] INFO:colcon.colcon_core.shell:Creating package script '/home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/package.sh'
+[37.945s] INFO:colcon.colcon_core.shell:Creating package script '/home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/package.bash'
+[37.947s] INFO:colcon.colcon_core.shell:Creating package script '/home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/package.zsh'
+[37.948s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/colcon-core/packages/obstacle_path_virtual_wall)
+[37.949s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[37.950s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[37.950s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[37.950s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[37.967s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[37.967s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[37.968s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[38.010s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[38.011s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hcs/Davi/obstacle_path_virtual_wall/install/local_setup.ps1'
+[38.015s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/hcs/Davi/obstacle_path_virtual_wall/install/_local_setup_util_ps1.py'
+[38.020s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hcs/Davi/obstacle_path_virtual_wall/install/setup.ps1'
+[38.023s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hcs/Davi/obstacle_path_virtual_wall/install/local_setup.sh'
+[38.025s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/hcs/Davi/obstacle_path_virtual_wall/install/_local_setup_util_sh.py'
+[38.027s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hcs/Davi/obstacle_path_virtual_wall/install/setup.sh'
+[38.031s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hcs/Davi/obstacle_path_virtual_wall/install/local_setup.bash'
+[38.033s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hcs/Davi/obstacle_path_virtual_wall/install/setup.bash'
+[38.038s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hcs/Davi/obstacle_path_virtual_wall/install/local_setup.zsh'
+[38.039s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hcs/Davi/obstacle_path_virtual_wall/install/setup.zsh'

@@ -1,0 +1,11 @@
+[0.022s] Invoking command in '/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics -- -j12 -l12
+[0.108s] [35m[1mConsolidate compiler generated dependencies of target proxemics[0m
+[0.138s] [ 50%] [32mBuilding CXX object CMakeFiles/proxemics.dir/src/proxemics_node.cpp.o[0m
+[7.998s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:[m[K In constructor ‘[01m[KSubscriberNode::SubscriberNode()[m[K’:
+[7.998s] [01m[K/home/hcs/Davi/vwalker_proxemics/src/proxemics_node.cpp:30:25:[m[K [01;31m[Kerror: [m[K‘[01m[Kpub_markers_[m[K’ was not declared in this scope
+[7.998s]    30 |                         [01;31m[Kpub_markers_[m[K = this->create_publisher<visualization_msgs::msg::Marker>("direction_marker", 10);
+[7.998s]       |                         [01;31m[K^~~~~~~~~~~~[m[K
+[18.032s] gmake[2]: *** [CMakeFiles/proxemics.dir/build.make:76: CMakeFiles/proxemics.dir/src/proxemics_node.cpp.o] Error 1
+[18.033s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/proxemics.dir/all] Error 2
+[18.033s] gmake: *** [Makefile:146: all] Error 2
+[18.037s] Invoked command in '/home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/hcs/Davi/vwalker_proxemics/build/vwalker_proxemics -- -j12 -l12

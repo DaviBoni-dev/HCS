@@ -1,0 +1,7 @@
+[01m[K/home/hcs/Davi/obstacle_path_virtual_wall/src/proxemics_node.cpp:[m[K In member function ‘[01m[Kvoid SubscriberNode::publish_data()[m[K’:
+[01m[K/home/hcs/Davi/obstacle_path_virtual_wall/src/proxemics_node.cpp:199:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kmarker_[m[K’ was not declared in this scope
+  199 |         [01;31m[Kmarker_[m[K.desejado.color.b = 0.0; // AZUL
+      |         [01;31m[K^~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/proxemics_obs.dir/build.make:76: CMakeFiles/proxemics_obs.dir/src/proxemics_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/proxemics_obs.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

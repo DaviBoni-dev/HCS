@@ -1,0 +1,51 @@
+[0.019s] Invoking command in '/home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/hcs/Davi/obstacle_path_virtual_wall -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall
+[0.040s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.245s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.268s] -- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+[0.332s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.338s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.349s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.363s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.380s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.422s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.424s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.563s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.667s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.752s] -- Found visualization_msgs: 4.9.1 (/opt/ros/humble/share/visualization_msgs/cmake)
+[0.825s] -- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)
+[0.886s] -- Found tf2: 0.25.19 (/opt/ros/humble/share/tf2/cmake)
+[0.900s] -- Found tf2_geometry_msgs: 0.25.19 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+[0.913s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[0.918s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[1.224s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.368s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.369s] -- Configured cppcheck include dirs: 
+[1.370s] -- Configured cppcheck exclude dirs and/or files: 
+[1.373s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.377s] -- Added test 'lint_cmake' to check CMake code style
+[1.380s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.392s] -- Added test 'uncrustify' to check C / C++ code style
+[1.392s] -- Configured uncrustify additional arguments: 
+[1.394s] -- Added test 'xmllint' to check XML markup files
+[1.397s] -- Configuring done
+[1.418s] -- Generating done
+[1.424s] -- Build files have been written to: /home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall
+[1.435s] Invoked command in '/home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/hcs/Davi/obstacle_path_virtual_wall -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall
+[1.439s] Invoking command in '/home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall -- -j12 -l12
+[1.531s] [ 50%] [32mBuilding CXX object CMakeFiles/proxemics_obs.dir/src/proxemics_node.cpp.o[0m
+[42.446s] [100%] [32m[1mLinking CXX executable proxemics_obs[0m
+[44.109s] [100%] Built target proxemics_obs
+[44.128s] Invoked command in '/home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall -- -j12 -l12
+[44.148s] Invoking command in '/home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall
+[44.157s] -- Install configuration: ""
+[44.158s] -- Execute custom install script
+[44.159s] -- Symlinking: /home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/lib/obstacle_path_virtual_wall/proxemics_obs
+[44.172s] [31mCMake Error at ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:105 (message):
+[44.173s]   ament_cmake_symlink_install_directory() can't find
+[44.173s]   '/home/hcs/Davi/obstacle_path_virtual_wall/launch'
+[44.173s] Call Stack (most recent call first):
+[44.173s]   ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:322 (ament_cmake_symlink_install_directory)
+[44.174s]   cmake_install.cmake:46 (include)
+[44.174s] 
+[44.174s] [0m
+[44.175s] Invoked command in '/home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall

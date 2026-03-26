@@ -1,3 +1,6 @@
+source;share/obstacle_path_virtual_wall/hook/cmake_prefix_path.ps1
+source;share/obstacle_path_virtual_wall/hook/cmake_prefix_path.dsv
+source;share/obstacle_path_virtual_wall/hook/cmake_prefix_path.sh
 source;share/obstacle_path_virtual_wall/local_setup.bash
 source;share/obstacle_path_virtual_wall/local_setup.dsv
 source;share/obstacle_path_virtual_wall/local_setup.ps1

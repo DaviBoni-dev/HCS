@@ -29,11 +29,12 @@ if(BUILD_TESTING)
 endif()
 
 
-add_executable(proxemics src/proxemics_node.cpp)
-ament_target_dependencies(proxemics rclcpp sensor_msgs geometry_msgs visualization_msgs nav_msgs tf2 tf2_geometry_msgs)
+add_executable(proxemics_obs src/proxemics_node.cpp)
+
+ament_target_dependencies(proxemics_obs rclcpp sensor_msgs geometry_msgs visualization_msgs nav_msgs tf2 tf2_geometry_msgs)
 
 install(TARGETS
-  proxemics
+  proxemics_obs
   DESTINATION lib/${PROJECT_NAME})
 
 install(DIRECTORY launch

@@ -315,7 +315,7 @@ message(STATUS "Execute custom install script")
 
 # begin of custom install code
 
-# install("TARGETS" "proxemics" "DESTINATION" "lib/obstacle_path_virtual_wall")
+# install("TARGETS" "proxemics_obs" "DESTINATION" "lib/obstacle_path_virtual_wall")
 include("/home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall/ament_cmake_symlink_install_targets_0_${CMAKE_INSTALL_CONFIG_NAME}.cmake")
 
 # install(DIRECTORY "launch" "DESTINATION" "share/obstacle_path_virtual_wall")

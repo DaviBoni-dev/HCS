@@ -27,7 +27,7 @@ class SubscriberNode : public rclcpp::Node {
 
 			pub_resultado_ = this->create_publisher<geometry_msgs::msg::Vector3>("orientation_correction", 10);
 
-			//pub_markers_ = this->create_publisher<visualization_msgs::msg::Marker>("direction_marker", 10);
+			pub_markers_ = this->create_publisher<visualization_msgs::msg::Marker>("direction_marker", 10);
 			
 			timer_ = this->create_wall_timer(std::chrono::milliseconds(500), std::bind(&SubscriberNode::publish_data, this));
 
@@ -136,6 +136,50 @@ class SubscriberNode : public rclcpp::Node {
 		
 		pub_resultado_->publish(message);
 
+			// --- SETA 1: DIREÇÃO DESEJADA (VERDE) ---
+    auto marker_desejado = visualization_msgs::msg::Marker();
+    marker_desejado.header.frame_id = "odom";
+    marker_desejado.header.stamp = this->now();
+    marker_desejado.ns = "desejado";
+    marker_desejado.id = 3; // ID ZERO
+    marker_desejado.type = visualization_msgs::msg::Marker::ARROW;
+    marker_desejado.action = visualization_msgs::msg::Marker::ADD;
+    
+    marker_desejado.pose.orientation.z = sin(this->theta_desejado / 2.0);
+    marker_desejado.pose.orientation.w = cos(this->theta_desejado / 2.0);
+    
+    marker_desejado.scale.x = 0.8; // Comprimento
+    marker_desejado.scale.y = 0.04; // Largura
+    marker_desejado.scale.z = 0.04;
+    marker_desejado.color.a = 1.0;
+    marker_desejado.color.g = 1.0; //VERDE
+	marker_desejado.color.b = 0.0; 
+
+    // --- SETA 2: OBSTÁCULO (LARANJA) ---
+    auto marker_obs = visualization_msgs::msg::Marker();
+    marker_obs.header.frame_id = "odom";
+    marker_obs.header.stamp = this->now();
+    marker_obs.ns = "obstaculo";
+    marker_obs.id = 4; // ID UM (Diferente para não apagar a outra)
+    marker_obs.type = visualization_msgs::msg::Marker::ARROW;
+    marker_obs.action = visualization_msgs::msg::Marker::ADD;
+    
+    marker_obs.pose.orientation.z = sin(this->theta_obstaculo / 2.0);
+    marker_obs.pose.orientation.w = cos(this->theta_obstaculo / 2.0);
+    
+    marker_obs.scale.x = 0.6; // Um pouco menor para diferenciar
+    marker_obs.scale.y = 0.04;
+    marker_obs.scale.z = 0.04;
+    marker_obs.color.a = 1.0;
+    marker_obs.color.r = 1.0; // VERMELHO (R:1.0, G:0.5)
+    marker_obs.color.g = 0.0;
+
+    // Publica ambas no mesmo tópico de visualização
+	if(this->has_obstacle > 0){
+    pub_markers_->publish(marker_desejado);
+    pub_markers_->publish(marker_obs);
+	}
+
 	}
 
 	double theta_desejado;
@@ -153,7 +197,7 @@ class SubscriberNode : public rclcpp::Node {
 	rclcpp::Subscription<sensor_msgs::msg::LaserScan>::SharedPtr sub_scan;
 	rclcpp::Subscription<nav_msgs::msg::Odometry>::SharedPtr sub_odom_;
 	rclcpp::Publisher<geometry_msgs::msg::Vector3>::SharedPtr pub_resultado_;
-	//rclcpp::Publisher<visualization_msgs::msg::Marker>::SharedPtr pub_markers_;
+	rclcpp::Publisher<visualization_msgs::msg::Marker>::SharedPtr pub_markers_;
 	rclcpp::TimerBase::SharedPtr timer_;
 
 	};

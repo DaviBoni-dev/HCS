@@ -1,0 +1,8 @@
+[0.016s] Invoking command in '/home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall -- -j12 -l12
+[0.090s] [35m[1mConsolidate compiler generated dependencies of target proxemics_obs[0m
+[0.130s] [ 50%] [32mBuilding CXX object CMakeFiles/proxemics_obs.dir/src/proxemics_node.cpp.o[0m
+[38.027s] gmake[2]: *** Deleting file 'CMakeFiles/proxemics_obs.dir/src/proxemics_node.cpp.o'
+[38.027s] gmake[2]: *** [CMakeFiles/proxemics_obs.dir/build.make:76: CMakeFiles/proxemics_obs.dir/src/proxemics_node.cpp.o] Interrupt
+[38.027s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/proxemics_obs.dir/all] Interrupt
+[38.028s] gmake: *** [Makefile:146: all] Interrupt
+[38.036s] Invoked command in '/home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall' returned '-2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall -- -j12 -l12

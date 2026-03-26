@@ -198,24 +198,24 @@ obstacle_path_virtual_wall_uninstall/fast:
 .PHONY : obstacle_path_virtual_wall_uninstall/fast
 
 #=============================================================================
-# Target rules for targets named proxemics
+# Target rules for targets named proxemics_obs
 
 # Build rule for target.
-proxemics: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 proxemics
-.PHONY : proxemics
+proxemics_obs: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 proxemics_obs
+.PHONY : proxemics_obs
 
 # fast build rule for target.
-proxemics/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/proxemics.dir/build.make CMakeFiles/proxemics.dir/build
-.PHONY : proxemics/fast
+proxemics_obs/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/proxemics_obs.dir/build.make CMakeFiles/proxemics_obs.dir/build
+.PHONY : proxemics_obs/fast
 
 src/proxemics_node.o: src/proxemics_node.cpp.o
 .PHONY : src/proxemics_node.o
 
 # target to build an object file
 src/proxemics_node.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/proxemics.dir/build.make CMakeFiles/proxemics.dir/src/proxemics_node.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/proxemics_obs.dir/build.make CMakeFiles/proxemics_obs.dir/src/proxemics_node.cpp.o
 .PHONY : src/proxemics_node.cpp.o
 
 src/proxemics_node.i: src/proxemics_node.cpp.i
@@ -223,7 +223,7 @@ src/proxemics_node.i: src/proxemics_node.cpp.i
 
 # target to preprocess a source file
 src/proxemics_node.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/proxemics.dir/build.make CMakeFiles/proxemics.dir/src/proxemics_node.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/proxemics_obs.dir/build.make CMakeFiles/proxemics_obs.dir/src/proxemics_node.cpp.i
 .PHONY : src/proxemics_node.cpp.i
 
 src/proxemics_node.s: src/proxemics_node.cpp.s
@@ -231,7 +231,7 @@ src/proxemics_node.s: src/proxemics_node.cpp.s
 
 # target to generate assembly for a file
 src/proxemics_node.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/proxemics.dir/build.make CMakeFiles/proxemics.dir/src/proxemics_node.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/proxemics_obs.dir/build.make CMakeFiles/proxemics_obs.dir/src/proxemics_node.cpp.s
 .PHONY : src/proxemics_node.cpp.s
 
 # Help Target
@@ -249,7 +249,7 @@ help:
 	@echo "... test"
 	@echo "... obstacle_path_virtual_wall_uninstall"
 	@echo "... uninstall"
-	@echo "... proxemics"
+	@echo "... proxemics_obs"
 	@echo "... src/proxemics_node.o"
 	@echo "... src/proxemics_node.i"
 	@echo "... src/proxemics_node.s"

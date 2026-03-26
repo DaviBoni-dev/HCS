@@ -63,7 +63,7 @@ CMAKE_BINARY_DIR = /home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path
 # Directory level rules for the build root directory
 
 # The main recursive "all" target.
-all: CMakeFiles/proxemics.dir/all
+all: CMakeFiles/proxemics_obs.dir/all
 .PHONY : all
 
 # The main recursive "preinstall" target.
@@ -73,7 +73,7 @@ preinstall:
 # The main recursive "clean" target.
 clean: CMakeFiles/uninstall.dir/clean
 clean: CMakeFiles/obstacle_path_virtual_wall_uninstall.dir/clean
-clean: CMakeFiles/proxemics.dir/clean
+clean: CMakeFiles/proxemics_obs.dir/clean
 .PHONY : clean
 
 #=============================================================================
@@ -129,30 +129,30 @@ CMakeFiles/obstacle_path_virtual_wall_uninstall.dir/clean:
 .PHONY : CMakeFiles/obstacle_path_virtual_wall_uninstall.dir/clean
 
 #=============================================================================
-# Target rules for target CMakeFiles/proxemics.dir
+# Target rules for target CMakeFiles/proxemics_obs.dir
 
 # All Build rule for target.
-CMakeFiles/proxemics.dir/all:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/proxemics.dir/build.make CMakeFiles/proxemics.dir/depend
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/proxemics.dir/build.make CMakeFiles/proxemics.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall/CMakeFiles --progress-num=1,2 "Built target proxemics"
-.PHONY : CMakeFiles/proxemics.dir/all
+CMakeFiles/proxemics_obs.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/proxemics_obs.dir/build.make CMakeFiles/proxemics_obs.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/proxemics_obs.dir/build.make CMakeFiles/proxemics_obs.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall/CMakeFiles --progress-num=1,2 "Built target proxemics_obs"
+.PHONY : CMakeFiles/proxemics_obs.dir/all
 
 # Build rule for subdir invocation for target.
-CMakeFiles/proxemics.dir/rule: cmake_check_build_system
+CMakeFiles/proxemics_obs.dir/rule: cmake_check_build_system
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall/CMakeFiles 2
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/proxemics.dir/all
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/proxemics_obs.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall/CMakeFiles 0
-.PHONY : CMakeFiles/proxemics.dir/rule
+.PHONY : CMakeFiles/proxemics_obs.dir/rule
 
 # Convenience name for target.
-proxemics: CMakeFiles/proxemics.dir/rule
-.PHONY : proxemics
+proxemics_obs: CMakeFiles/proxemics_obs.dir/rule
+.PHONY : proxemics_obs
 
 # clean rule for target.
-CMakeFiles/proxemics.dir/clean:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/proxemics.dir/build.make CMakeFiles/proxemics.dir/clean
-.PHONY : CMakeFiles/proxemics.dir/clean
+CMakeFiles/proxemics_obs.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/proxemics_obs.dir/build.make CMakeFiles/proxemics_obs.dir/clean
+.PHONY : CMakeFiles/proxemics_obs.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.

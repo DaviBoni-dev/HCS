@@ -1,0 +1,22 @@
+[35m[1mConsolidate compiler generated dependencies of target proxemics_obs[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/proxemics_obs.dir/src/proxemics_node.cpp.o[0m
+[100%] [32m[1mLinking CXX executable proxemics_obs[0m
+[100%] Built target proxemics_obs
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/lib/obstacle_path_virtual_wall/proxemics_obs
+-- Up-to-date symlink: /home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/ament_index/resource_index/package_run_dependencies/obstacle_path_virtual_wall
+-- Up-to-date symlink: /home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/ament_index/resource_index/parent_prefix_path/obstacle_path_virtual_wall
+-- Up-to-date symlink: /home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/environment/path.sh
+-- Up-to-date symlink: /home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/environment/path.dsv
+-- Up-to-date symlink: /home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/local_setup.bash
+-- Up-to-date symlink: /home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/local_setup.sh
+-- Up-to-date symlink: /home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/local_setup.zsh
+-- Up-to-date symlink: /home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/local_setup.dsv
+-- Symlinking: /home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/package.dsv
+-- Up-to-date symlink: /home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/ament_index/resource_index/packages/obstacle_path_virtual_wall
+-- Up-to-date symlink: /home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/cmake/obstacle_path_virtual_wallConfig.cmake
+-- Up-to-date symlink: /home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/cmake/obstacle_path_virtual_wallConfig-version.cmake
+-- Up-to-date symlink: /home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/package.xml

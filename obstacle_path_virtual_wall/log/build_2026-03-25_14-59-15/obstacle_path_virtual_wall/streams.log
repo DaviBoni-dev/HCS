@@ -1,0 +1,11 @@
+[0.019s] Invoking command in '/home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall -- -j12 -l12
+[0.087s] [35m[1mConsolidate compiler generated dependencies of target proxemics_obs[0m
+[0.118s] [ 50%] [32mBuilding CXX object CMakeFiles/proxemics_obs.dir/src/proxemics_node.cpp.o[0m
+[9.927s] [01m[K/home/hcs/Davi/obstacle_path_virtual_wall/src/proxemics_node.cpp:[m[K In member function ‘[01m[Kvoid SubscriberNode::publish_data()[m[K’:
+[9.927s] [01m[K/home/hcs/Davi/obstacle_path_virtual_wall/src/proxemics_node.cpp:199:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kmarker_[m[K’ was not declared in this scope
+[9.927s]   199 |         [01;31m[Kmarker_[m[K.desejado.color.b = 0.0; // AZUL
+[9.928s]       |         [01;31m[K^~~~~~~[m[K
+[20.045s] gmake[2]: *** [CMakeFiles/proxemics_obs.dir/build.make:76: CMakeFiles/proxemics_obs.dir/src/proxemics_node.cpp.o] Error 1
+[20.045s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/proxemics_obs.dir/all] Error 2
+[20.046s] gmake: *** [Makefile:146: all] Error 2
+[20.049s] Invoked command in '/home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall -- -j12 -l12

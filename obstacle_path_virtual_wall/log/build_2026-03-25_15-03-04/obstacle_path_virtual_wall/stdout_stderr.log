@@ -1,0 +1,6 @@
+[35m[1mConsolidate compiler generated dependencies of target proxemics_obs[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/proxemics_obs.dir/src/proxemics_node.cpp.o[0m
+gmake[2]: *** Deleting file 'CMakeFiles/proxemics_obs.dir/src/proxemics_node.cpp.o'
+gmake[2]: *** [CMakeFiles/proxemics_obs.dir/build.make:76: CMakeFiles/proxemics_obs.dir/src/proxemics_node.cpp.o] Interrupt
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/proxemics_obs.dir/all] Interrupt
+gmake: *** [Makefile:146: all] Interrupt

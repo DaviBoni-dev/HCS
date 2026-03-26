@@ -8,7 +8,7 @@
 #include <cmath>
 
 //#define A 1.2
-#define A 1.8
+#define A 1.2
 #define B 0.8
 #define Gaussian 0.7
 
@@ -16,18 +16,18 @@ class SubscriberNode : public rclcpp::Node {
 
 	public:
 
-		SubscriberNode() : Node("proxemics_node") , theta_desejado(0.0), theta_obstaculo(0.0), theta_erro(0.0), dv(0.0) {
+		SubscriberNode() : Node("proxemics_node_obs") , theta_desejado(0.0), theta_obstaculo(0.0), theta_erro(0.0), dv(0.0) {
 
 			sub_scan = this->create_subscription<sensor_msgs::msg::LaserScan>(
 
 			"/scan", 10, std::bind(&SubscriberNode::topic_callback, this, std::placeholders::_1));
 
 			sub_odom_ = this->create_subscription<nav_msgs::msg::Odometry>(
-            "/odom", 10, std::bind(&SubscriberNode::odom_callback, this, std::placeholders::_1));
+            "/odom_fusion", 10, std::bind(&SubscriberNode::odom_callback, this, std::placeholders::_1));
 
-			pub_resultado_ = this->create_publisher<geometry_msgs::msg::Vector3>("orientation_correction", 10);
+			pub_resultado_ = this->create_publisher<geometry_msgs::msg::Vector3>("orientation_correction_obs", 10);
 
-			pub_markers_ = this->create_publisher<visualization_msgs::msg::Marker>("direction_marker", 10);
+			pub_markers_ = this->create_publisher<visualization_msgs::msg::Marker>("direction_marker_obs", 10);
 			
 			timer_ = this->create_wall_timer(std::chrono::milliseconds(500), std::bind(&SubscriberNode::publish_data, this));
 
@@ -184,7 +184,7 @@ this->alfas.insert(this->alfas.end(), fake_alfas.begin(), fake_alfas.end());
     marker_desejado.header.frame_id = "odom";
     marker_desejado.header.stamp = this->now();
     marker_desejado.ns = "desejado";
-    marker_desejado.id = 0; // ID ZERO
+    marker_desejado.id = 3; // ID ZERO
     marker_desejado.type = visualization_msgs::msg::Marker::ARROW;
     marker_desejado.action = visualization_msgs::msg::Marker::ADD;
     
@@ -195,14 +195,15 @@ this->alfas.insert(this->alfas.end(), fake_alfas.begin(), fake_alfas.end());
     marker_desejado.scale.y = 0.04; // Largura
     marker_desejado.scale.z = 0.04;
     marker_desejado.color.a = 1.0;
-    marker_desejado.color.g = 1.0; // VERDE
+    marker_desejado.color.g = 0.0; //
+	marker_desejado.color.b = 1.0; // AZUL
 
     // --- SETA 2: OBSTÁCULO (LARANJA) ---
     auto marker_obs = visualization_msgs::msg::Marker();
     marker_obs.header.frame_id = "odom";
     marker_obs.header.stamp = this->now();
     marker_obs.ns = "obstaculo";
-    marker_obs.id = 1; // ID UM (Diferente para não apagar a outra)
+    marker_obs.id = 4; // ID UM (Diferente para não apagar a outra)
     marker_obs.type = visualization_msgs::msg::Marker::ARROW;
     marker_obs.action = visualization_msgs::msg::Marker::ADD;
     

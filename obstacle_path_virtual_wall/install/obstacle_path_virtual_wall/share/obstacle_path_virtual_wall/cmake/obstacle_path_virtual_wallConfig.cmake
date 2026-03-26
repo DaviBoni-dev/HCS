@@ -1,0 +1,1 @@
+/home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall/ament_cmake_core/obstacle_path_virtual_wallConfig.cmake

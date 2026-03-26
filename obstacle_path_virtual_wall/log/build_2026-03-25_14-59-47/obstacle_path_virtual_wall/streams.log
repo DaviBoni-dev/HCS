@@ -1,0 +1,26 @@
+[0.018s] Invoking command in '/home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall -- -j12 -l12
+[0.095s] [35m[1mConsolidate compiler generated dependencies of target proxemics_obs[0m
+[0.128s] [ 50%] [32mBuilding CXX object CMakeFiles/proxemics_obs.dir/src/proxemics_node.cpp.o[0m
+[35.675s] [100%] [32m[1mLinking CXX executable proxemics_obs[0m
+[36.685s] [100%] Built target proxemics_obs
+[36.710s] Invoked command in '/home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall -- -j12 -l12
+[36.730s] Invoking command in '/home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall
+[36.743s] -- Install configuration: ""
+[36.744s] -- Execute custom install script
+[36.745s] -- Up-to-date symlink: /home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/lib/obstacle_path_virtual_wall/proxemics_obs
+[36.746s] -- Up-to-date symlink: /home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/ament_index/resource_index/package_run_dependencies/obstacle_path_virtual_wall
+[36.746s] -- Up-to-date symlink: /home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/ament_index/resource_index/parent_prefix_path/obstacle_path_virtual_wall
+[36.746s] -- Up-to-date symlink: /home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/environment/ament_prefix_path.sh
+[36.747s] -- Up-to-date symlink: /home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/environment/ament_prefix_path.dsv
+[36.747s] -- Up-to-date symlink: /home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/environment/path.sh
+[36.748s] -- Up-to-date symlink: /home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/environment/path.dsv
+[36.748s] -- Up-to-date symlink: /home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/local_setup.bash
+[36.748s] -- Up-to-date symlink: /home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/local_setup.sh
+[36.749s] -- Up-to-date symlink: /home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/local_setup.zsh
+[36.749s] -- Up-to-date symlink: /home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/local_setup.dsv
+[36.749s] -- Symlinking: /home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/package.dsv
+[36.766s] -- Up-to-date symlink: /home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/ament_index/resource_index/packages/obstacle_path_virtual_wall
+[36.767s] -- Up-to-date symlink: /home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/cmake/obstacle_path_virtual_wallConfig.cmake
+[36.767s] -- Up-to-date symlink: /home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/cmake/obstacle_path_virtual_wallConfig-version.cmake
+[36.767s] -- Up-to-date symlink: /home/hcs/Davi/obstacle_path_virtual_wall/install/obstacle_path_virtual_wall/share/obstacle_path_virtual_wall/package.xml
+[36.773s] Invoked command in '/home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/hcs/Davi/obstacle_path_virtual_wall/build/obstacle_path_virtual_wall
